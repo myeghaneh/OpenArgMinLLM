@@ -7,19 +7,19 @@ Language Models in Argumentation Mining"
 
 on usage of open source foundational models to solve Argumetation Mining subtasks.
 
--Context aware prompt has been written
--The zeroshot results on  Llama 2, mistral, Mixtral, Phi has been done
--The fewshots results (0-2-4-8-10-12) on Llama 2, mistral has been done!
--Eval code is there
+- Context aware prompt has been written
+- The zeroshot results on  Llama 2, mistral, Mixtral, Phi has been done
+- The fewshots results (0-2-4-8-10-12) on Llama 2, mistral has been done!
+- Eval code is there
 
 #TODO
 
 Should: 
--Get the result of Mixtral (0,2,4,8,10,12 shots)
--Add more corpra (Part 2 Microtext, Persuasive EssayPE,...)
--Have another prompt (e.g solve the whole task, on all pragraph, first function, add linguitic hint ot prompt, change input format like BIO, AMR)
+- Get the result of Mixtral (0,2,4,8,10,12 shots)
+- Add more corpra (Part 2 Microtext, Persuasive EssayPE,...)
+- Have another prompt (e.g solve the whole task, on all pragraph, first function, add linguitic hint ot prompt, change input format like BIO, AMR)
 
 Good to have:
--Solve other subtask of AM (attack,support...)
+- Solve other subtask of AM (attack,support...)
 
 Error analyis
