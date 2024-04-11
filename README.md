@@ -20,6 +20,6 @@ Should:
 - Have another prompt (e.g solve the whole task, on all pragraph, first function, add linguitic hint ot prompt, change input format like BIO, AMR)
 
 Good to have:
-- Solve other subtask of AM (attack,support...)
+- Solve other subtask of AM (attack, support...)
 
 Error analyis
