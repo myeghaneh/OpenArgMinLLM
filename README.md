@@ -6,7 +6,7 @@ Analyzing the Reasoning Ability of Large
 Language Models in Argumentation Mining"
 
 on usage of open source foundational models to solve Argumetation Mining subtasks.
-#DONE
+### DONE
 
 - Data pre-procssing to get ADU
 - Context aware prompt has been written
@@ -14,7 +14,7 @@ on usage of open source foundational models to solve Argumetation Mining subtask
 - The fewshots results (0-2-4-8-10-12) on Llama 2, mistral has been done!
 - Eval code is there
 
-#TODO
+### TODO
 
 Should: 
 - Get the result of Mixtral (0,2,4,8,10,12 shots)
