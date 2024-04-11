@@ -24,4 +24,4 @@ Should:
 
 Good to have:
 - Solve other subtask of AM (attack, support...)
-- Error analyis
+- Error analysis
