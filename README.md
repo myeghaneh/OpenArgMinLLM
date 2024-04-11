@@ -6,6 +6,7 @@ Analyzing the Reasoning Ability of Large
 Language Models in Argumentation Mining"
 
 on usage of open source foundational models to solve Argumetation Mining subtasks.
+#DONE
 
 - Data pre-procssing to get ADU
 - Context aware prompt has been written
