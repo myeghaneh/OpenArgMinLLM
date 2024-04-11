@@ -7,6 +7,7 @@ Language Models in Argumentation Mining"
 
 on usage of open source foundational models to solve Argumetation Mining subtasks.
 
+- Data pre-procssing to get ADU
 - Context aware prompt has been written
 - The zeroshot results on  Llama 2, mistral, Mixtral, Phi has been done
 - The fewshots results (0-2-4-8-10-12) on Llama 2, mistral has been done!
