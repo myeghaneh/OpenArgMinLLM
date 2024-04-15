@@ -1,0 +1,150 @@
+import pandas as pd
+from pandas import DataFrame
+from transformers import AutoTokenizer, AutoConfig, AutoModelForCausalLM, BitsAndBytesConfig,TrainingArguments, DataCollatorWithPadding, HfArgumentParser
+import json
+import numpy as np
+import os
+import xml.etree.ElementTree as ET
+from warnings import filterwarnings
+import re
+import yaml
+filterwarnings('ignore')
+#import spacy
+#from spacy.lang.fa import Persian
+from __future__ import unicode_literals
+from langchain_openai import ChatOpenAI
+from langchain.callbacks.streaming_stdout import StreamingStdOutCallbackHandler
+from langchain.prompts import PromptTemplate
+from langchain import LLMChain
+from langchain_community.llms import OpenAI, cohere
+from langchain import HuggingFaceHub
+from langchain.llms import HuggingFacePipeline, gpt4all
+from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline, AutoModelForSeq2SeqLM
+from langchain_community.llms import HuggingFaceEndpoint, GPT4All
+#from gpt4all import GPT4All
+from langchain_community.llms import ollama
+import json 
+from sklearn.metrics  import classification_report
+from sklearn.metrics import precision_recall_fscore_support, f1_score, accuracy_score
+from sklearn.metrics import confusion_matrix
+import matplotlib.pyplot as plt
+import seaborn as sns
+import plotly.graph_objects as go
+import plotly.express as px
+import matplotlib.pyplot as plt
+import numpy as np
+import ipywidgets as widgets
+from IPython.display import display
+from typing import Optional, List
+from dataclasses import dataclass, field
+work_dir = os.getcwd()
+with open(os.path.join(work_dir,'data/prompt.yaml'), 'r') as file:
+    Prompt = yaml.safe_load(file)
+
+demo_list = [Prompt["p1"], Prompt["p2"], Prompt["p3"], Prompt["p4"], Prompt["p5"], Prompt["p6"], Prompt["p7"], Prompt["p8"], Prompt["p9"], Prompt["p10"], Prompt["p11"], Prompt["p12"]]
+
+
+# Define and parse arguments.
+@dataclass
+class ScriptArguments:
+
+    model_name: Optional[str] = field(default="mistralai/Mistral-7B-v0.1", metadata={"help": "the model name"})
+    output_name: Optional[str] = field(default="argmin", metadata={"help": "the output directory"})
+    dataset_name: Optional[str] = field(
+        default="dfMT_PC.json", metadata={"help": "the dataset name"}
+    )
+    shot_num: Optional[int] = field(default=1, metadata={"help": "the number of shots. Could be 0-12"})
+
+
+
+def format_prompt(shot_num):
+    """
+    format the input prompt for the model based on the numebr of shots
+    
+    #NOTE: input variables are hard coded for now
+    #TODO: make the input variables dynamic
+
+    Input: shot_num
+    Output: prompt
+    """
+    prompt_temp = ""
+    if shot_num > 0:
+        prompt_temp += "Consdiering these examples:\n"
+        for i in range(shot_num):
+            prompt_temp += f"Example:{demo_list[i]["text"]}\nCategory:{demo_list[i]["annotations"]}\n\n"
+        
+    prompt_temp += "Example:{text}\nCategory:" 
+
+    prompt = PromptTemplate(template=prompt_temp, input_variables=["text"])
+    return prompt
+
+def format_data(data):
+    """
+    format the input data to fit the prompting templates: <1>xxxx <2>xxxx ...
+    """
+    txt = ""
+    for i in len(data):
+        txt+= f"<{i+1}>" + data[i]
+    return txt
+
+def adu_classifer(model, df, seed, shot_num, num_predict =-1):        #model = ["mistral", "mixtral", "llama2", "Phi"]
+    """
+    This function takes in the model, the dataframe, the seed, the number of shots, and the number of predictions to make
+    It returns the predicted labels for the ADU
+    """
+    seed_value = seed    
+    np.random.seed(seed_value)
+    all_label=[]
+    for j in range(len(df)):
+        
+        text = format_data(df.ADU[j])
+        prompt = format_prompt(shot_num)
+        llm_chain = LLMChain ( prompt=prompt, llm = model, verbose=True)
+        c = llm_chain.run({"text": text})
+        print(c)
+        all_label.append(c)
+    return(all_label) 
+
+
+
+
+
+def main():
+    parser = HfArgumentParser(ScriptArguments)
+    args = parser.parse_args_into_dataclasses()[0]
+
+    # prepare model
+    model_id = args.model_name
+    tokenizer = AutoTokenizer.from_pretrained(model_id)
+    model = AutoModelForCausalLM.from_pretrained(model_id,
+                                                device_map="auto",
+                                                use_cache=False,
+                                                load_in_8_bit=True)
+
+    pipe = pipeline(
+        "text-generation", 
+        model=model, 
+        tokenizer=tokenizer, 
+        max_length=100
+    )
+
+
+    # prepare dataset:
+    df =pd.read_json(os.path.join(work_dir,f'data/{args.dataset_name}'))
+    df = df[12:]
+
+    # run Langchain
+    llm = HuggingFacePipeline(pipeline=pipe)
+    all_labels = adu_classifer(llm, df, 42, args.shot_num)
+
+
+    # saving results
+    output_path = os.path.join(work_dir, f'results/{args.output_name}.json')
+
+    with open(output_path, "w") as fp:
+        json.dump(all_labels , fp)
+
+    
+
+if __name__ == "__main__":
+        main()
