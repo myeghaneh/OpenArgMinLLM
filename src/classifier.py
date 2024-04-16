@@ -96,6 +96,27 @@ def format_prompt(shot_num):
     prompt = PromptTemplate(template=prompt_temp, input_variables=["text"])
     return prompt
 
+def format_prompt2(shot_num):
+    """
+    format the input prompt for the model based on the numebr of shots
+    
+    #NOTE: input variables are hard coded for now
+    #TODO: make the input variables dynamic
+
+    Input: shot_num
+    Output: prompt
+    """
+    prompt_temp = "Your task is to find 'Claim' from the given text. Provide the index of the claim in the text with < >. There is only one right index."
+    if shot_num > 0:
+        prompt_temp += "Consdiering these examples:\n"
+        for i in range(shot_num):
+            prompt_temp += f"Example:{demo_list[i]['text']}\nThe answer is:{demo_list[i]['label']}\n\n"
+        
+    prompt_temp += "Example:{text}\nCategory:" 
+
+    prompt = PromptTemplate(template=prompt_temp, input_variables=["text"])
+    return prompt
+
 def format_data(data):
     """
     format the input data to fit the prompting templates: <1>xxxx <2>xxxx ...
@@ -119,7 +140,7 @@ def adu_classifer(model, df, seed, shot_num, num_predict =-1):        #model = [
         
         text = format_data(df.EDU[j])
         print("current example:", text)
-        prompt = format_prompt(shot_num)
+        prompt = format_prompt2(shot_num)
         llm_chain = LLMChain ( prompt=prompt, llm = model, verbose=True)
 
         #llm_chain = prompt | model.bind(stop=["\n"])
