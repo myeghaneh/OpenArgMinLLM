@@ -107,7 +107,7 @@ def format_prompt2(shot_num):
     Input: shot_num
     Output: prompt
     """
-    prompt_temp = "Your task is to find 'Claim' from the given text. Provide the index of the claim in the text with < >. There is only one right index."
+    prompt_temp = "You are given a paragraph with indexs. Each sub-text is either the claim or premise. Your task is to find the claim in the paragraph. Provide the index of the claim in the text with < >. There is only one right index."
     if shot_num > 0:
         prompt_temp += "Consdiering these examples:\n"
         for i in range(shot_num):
@@ -141,10 +141,10 @@ def adu_classifer(model, df, seed, shot_num, num_predict =-1):        #model = [
     for j in range(len(df)):
         
         text = format_data(df.EDU[j])
-        # gt is a list of 0 or 1, find the index where 1 is present:
-        for i, val in df.label[j]:
-            if val == 1:
-                gt = i
+        labels = df.Label[j]#.strip('][').split(', ')
+        for i, val in enumerate(labels):
+            if int(val) == 1:
+                gt = i+1
                 break
         gts.append(gt)
         print("current example:", text)
@@ -152,15 +152,16 @@ def adu_classifer(model, df, seed, shot_num, num_predict =-1):        #model = [
         llm_chain = LLMChain ( prompt=prompt, llm = model, verbose=True)
 
         #llm_chain = prompt | model.bind(stop=["\n"])
-        c = llm_chain.invoke({"text": text})
+        output = llm_chain.invoke({"text": text})
+        output = output["text"]
         # use regex to extract a singel digit between "<" and ">" and convert to int, if not found return -1:
-        c = re.findall(r'<(\d+)>', c)
-        if c:
-            c = int(c[0])
+        find = re.findall(r'<(\d+)>', output)
+        if find:
+            pred = int(find[0])
         else:
-            c = -1
-        ans.append(c)
-        print("predicted:", c, "gt:", gt)
+            pred = -1
+        ans.append(pred)
+        print("output:",output, "predicted:", pred, "gt:", gt)
 
     return(ans, gts) 
 
