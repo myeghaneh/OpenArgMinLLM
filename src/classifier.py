@@ -11,7 +11,7 @@ import yaml
 filterwarnings('ignore')
 #import spacy
 #from spacy.lang.fa import Persian
-from __future__ import unicode_literals
+#from __future__ import unicode_literals
 from langchain_openai import ChatOpenAI
 from langchain.callbacks.streaming_stdout import StreamingStdOutCallbackHandler
 from langchain.prompts import PromptTemplate
@@ -38,7 +38,7 @@ from IPython.display import display
 from typing import Optional, List
 from dataclasses import dataclass, field
 work_dir = os.getcwd()
-with open(os.path.join(work_dir,'data/prompt.yaml'), 'r') as file:
+with open(os.path.join(work_dir,'../data/prompt.yaml'), 'r') as file:
     Prompt = yaml.safe_load(file)
 
 demo_list = [Prompt["p1"], Prompt["p2"], Prompt["p3"], Prompt["p4"], Prompt["p5"], Prompt["p6"], Prompt["p7"], Prompt["p8"], Prompt["p9"], Prompt["p10"], Prompt["p11"], Prompt["p12"]]
@@ -71,7 +71,7 @@ def format_prompt(shot_num):
     if shot_num > 0:
         prompt_temp += "Consdiering these examples:\n"
         for i in range(shot_num):
-            prompt_temp += f"Example:{demo_list[i]["text"]}\nCategory:{demo_list[i]["annotations"]}\n\n"
+            prompt_temp += f"Example:{demo_list[i]['text']}\nCategory:{demo_list[i]['annotations']}\n\n"
         
     prompt_temp += "Example:{text}\nCategory:" 
 
@@ -83,7 +83,7 @@ def format_data(data):
     format the input data to fit the prompting templates: <1>xxxx <2>xxxx ...
     """
     txt = ""
-    for i in len(data):
+    for i in range(len(data)):
         txt+= f"<{i+1}>" + data[i]
     return txt
 
@@ -95,9 +95,11 @@ def adu_classifer(model, df, seed, shot_num, num_predict =-1):        #model = [
     seed_value = seed    
     np.random.seed(seed_value)
     all_label=[]
+    import pdb
+    #pdb.set_trace()
     for j in range(len(df)):
         
-        text = format_data(df.ADU[j])
+        text = format_data(df.EDU[j])
         prompt = format_prompt(shot_num)
         llm_chain = LLMChain ( prompt=prompt, llm = model, verbose=True)
         c = llm_chain.run({"text": text})
@@ -115,23 +117,25 @@ def main():
 
     # prepare model
     model_id = args.model_name
+
     tokenizer = AutoTokenizer.from_pretrained(model_id)
     model = AutoModelForCausalLM.from_pretrained(model_id,
                                                 device_map="auto",
-                                                use_cache=False,
-                                                load_in_8_bit=True)
+                                                use_cache=False
+                                                )
 
     pipe = pipeline(
         "text-generation", 
         model=model, 
         tokenizer=tokenizer, 
-        max_length=100
+        max_length=2048
     )
 
 
     # prepare dataset:
-    df =pd.read_json(os.path.join(work_dir,f'data/{args.dataset_name}'))
+    df =pd.read_json(os.path.join(work_dir,f'../data/{args.dataset_name}'))
     df = df[12:]
+    df = df.reset_index(drop=True)
 
     # run Langchain
     llm = HuggingFacePipeline(pipeline=pipe)
