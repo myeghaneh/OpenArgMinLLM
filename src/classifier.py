@@ -8,10 +8,12 @@ import xml.etree.ElementTree as ET
 from warnings import filterwarnings
 import re
 import yaml
+import torch
 filterwarnings('ignore')
 #import spacy
 #from spacy.lang.fa import Persian
 #from __future__ import unicode_literals
+from transformers import StoppingCriteria, StoppingCriteriaList
 from langchain_openai import ChatOpenAI
 from langchain.callbacks.streaming_stdout import StreamingStdOutCallbackHandler
 from langchain.prompts import PromptTemplate
@@ -54,6 +56,22 @@ class ScriptArguments:
         default="dfMT_PC.json", metadata={"help": "the dataset name"}
     )
     shot_num: Optional[int] = field(default=1, metadata={"help": "the number of shots. Could be 0-12"})
+
+
+class StoppingCriteriaarg(StoppingCriteria):
+
+    def __init__(self, stops = []):
+        super().__init__()
+        self.stops = [stop.to("cuda") for stop in stops]
+
+    def __call__(self, input_ids: torch.LongTensor, scores: torch.FloatTensor, **kwargs) -> bool:
+        for seq in input_ids:
+            for stop in self.stops:
+                if len(seq) >= len(stop) and torch.all((stop == seq[-len(stop):])).item():
+                    #print(stop, seq[-len(stop):])
+                    return True
+        return False
+
 
 
 
@@ -126,12 +144,15 @@ def main():
                                                 device_map="auto",
                                                 use_cache=False
                                                 )
-
+    stop_words = ["\n\n", "\n"]
+    stop_words_ids = [tokenizer(stop_word, return_tensors='pt')['input_ids'].squeeze()[2:] for stop_word in stop_words]
+    stopping_criteria = StoppingCriteriaList([StoppingCriteriaarg(stops=stop_words_ids)])
     pipe = pipeline(
         "text-generation", 
         model=model, 
         tokenizer=tokenizer, 
-        max_length=2048
+        max_length=2048,
+        stopping_criteria=stopping_criteria,
     )
 
 
