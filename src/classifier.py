@@ -109,11 +109,11 @@ def format_prompt2(shot_num):
     """
     prompt_temp = "You are given a paragraph with indexs. Each sub-text is either the claim or premise. Your task is to find the claim in the paragraph. Provide the index of the claim in the text with < >. There is only one right index."
     if shot_num > 0:
-        prompt_temp += "Consdiering these examples:\n"
+        prompt_temp += "Consider the following examples:\n"
         for i in range(shot_num):
-            prompt_temp += f"Example:{demo_list[i]['text']}\nThe answer is:{demo_list[i]['label']}\n\n"
+            prompt_temp += f"Paragraph:{demo_list[i]['text']}\nThe answer is:{demo_list[i]['label']}\n\n"
         
-    prompt_temp += "Example:{text}\nThe answer is:" 
+    prompt_temp += "Paragraph:{text}\nThe answer is:" 
 
     prompt = PromptTemplate(template=prompt_temp, input_variables=["text"])
     return prompt
@@ -201,6 +201,9 @@ def main():
     # run Langchain
     llm = HuggingFacePipeline(pipeline=pipe)
     predictions, ground_truth = adu_classifer(llm, df, 42, args.shot_num)
+
+    #calculate the accuracy:
+    print("accuracy:", accuracy_score(ground_truth, predictions))
 
     # create a dataframe with the predictions and the ground truth:
     all_labels = {"predictions": predictions, "ground_truth": ground_truth}
