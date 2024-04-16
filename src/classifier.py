@@ -40,7 +40,8 @@ from IPython.display import display
 from typing import Optional, List
 from dataclasses import dataclass, field
 work_dir = os.getcwd()
-with open(os.path.join(work_dir,'../data/prompt.yaml'), 'r') as file:
+root_dir = os.path.dirname(work_dir)
+with open(os.path.join(root_dir,'data/prompt.yaml'), 'r') as file:
     Prompt = yaml.safe_load(file)
 
 demo_list = [Prompt["p1"], Prompt["p2"], Prompt["p3"], Prompt["p4"], Prompt["p5"], Prompt["p6"], Prompt["p7"], Prompt["p8"], Prompt["p9"], Prompt["p10"], Prompt["p11"], Prompt["p12"]]
@@ -178,7 +179,7 @@ def main():
 
 
     # prepare dataset:
-    df =pd.read_json(os.path.join(work_dir,f'../data/{args.dataset_name}'))
+    df =pd.read_json(os.path.join(root_dir,f'data/{args.dataset_name}'))
     df = df[12:]
     df = df.reset_index(drop=True)
 
@@ -188,9 +189,9 @@ def main():
 
 
     # saving results
-    output_path = os.path.join(work_dir, f'results/{args.output_name}.json')
+    output_path = os.path.join(root_dir, f'results/{args.output_name}.json')
 
-    with open(output_path, "w") as fp:
+    with open(output_path, "w+") as fp:
         json.dump(all_labels , fp)
 
     
