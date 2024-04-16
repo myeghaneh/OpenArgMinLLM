@@ -100,9 +100,12 @@ def adu_classifer(model, df, seed, shot_num, num_predict =-1):        #model = [
     for j in range(len(df)):
         
         text = format_data(df.EDU[j])
+        print("current example:", text)
         prompt = format_prompt(shot_num)
         llm_chain = LLMChain ( prompt=prompt, llm = model, verbose=True)
-        c = llm_chain.run({"text": text})
+
+        #llm_chain = prompt | model.bind(stop=["\n"])
+        c = llm_chain.invoke({"text": text})
         print(c)
         all_label.append(c)
     return(all_label) 
