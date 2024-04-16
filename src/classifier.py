@@ -130,25 +130,39 @@ def format_data(data):
 def adu_classifer(model, df, seed, shot_num, num_predict =-1):        #model = ["mistral", "mixtral", "llama2", "Phi"]
     """
     This function takes in the model, the dataframe, the seed, the number of shots, and the number of predictions to make
-    It returns the predicted labels for the ADU
+    It returns the predicted labels and the true labels
     """
     seed_value = seed    
     np.random.seed(seed_value)
-    all_label=[]
+    ans = []
+    gts = []
     import pdb
     #pdb.set_trace()
     for j in range(len(df)):
         
         text = format_data(df.EDU[j])
+        # gt is a list of 0 or 1, find the index where 1 is present:
+        for i, val in df.label[j]:
+            if val == 1:
+                gt = i
+                break
+        gts.append(gt)
         print("current example:", text)
         prompt = format_prompt2(shot_num)
         llm_chain = LLMChain ( prompt=prompt, llm = model, verbose=True)
 
         #llm_chain = prompt | model.bind(stop=["\n"])
         c = llm_chain.invoke({"text": text})
-        print(c)
-        all_label.append(c)
-    return(all_label) 
+        # use regex to extract a singel digit between "<" and ">" and convert to int, if not found return -1:
+        c = re.findall(r'<(\d+)>', c)
+        if c:
+            c = int(c[0])
+        else:
+            c = -1
+        ans.append(c)
+        print("predicted:", c, "gt:", gt)
+
+    return(ans, gts) 
 
 
 
@@ -185,14 +199,14 @@ def main():
 
     # run Langchain
     llm = HuggingFacePipeline(pipeline=pipe)
-    all_labels = adu_classifer(llm, df, 42, args.shot_num)
+    predictions, ground_truth = adu_classifer(llm, df, 42, args.shot_num)
 
+    # create a dataframe with the predictions and the ground truth:
+    all_labels = {"predictions": predictions, "ground_truth": ground_truth}
+    df_labels = pd.DataFrame(all_labels)
 
     # saving results
-    output_path = os.path.join(root_dir, f'results/{args.output_name}.json')
-
-    with open(output_path, "w+") as fp:
-        json.dump(all_labels , fp)
+    df_labels.to_csv(os.path.join(root_dir,f'data/{args.output_name}.csv'), index=False)
 
     
 
