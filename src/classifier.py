@@ -112,7 +112,7 @@ def format_prompt2(shot_num):
         for i in range(shot_num):
             prompt_temp += f"Example:{demo_list[i]['text']}\nThe answer is:{demo_list[i]['label']}\n\n"
         
-    prompt_temp += "Example:{text}\nCategory:" 
+    prompt_temp += "Example:{text}\nThe answer is:" 
 
     prompt = PromptTemplate(template=prompt_temp, input_variables=["text"])
     return prompt
