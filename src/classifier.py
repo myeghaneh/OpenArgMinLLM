@@ -45,7 +45,7 @@ with open(os.path.join(root_dir,'data/prompt.yaml'), 'r') as file:
     Prompt = yaml.safe_load(file)
 
 demo_list = [Prompt["p1"], Prompt["p2"], Prompt["p3"], Prompt["p4"], Prompt["p5"], Prompt["p6"], Prompt["p7"], Prompt["p8"], Prompt["p9"], Prompt["p10"], Prompt["p11"], Prompt["p12"]]
-
+template_10 = Prompt["template_10"]
 
 # Define and parse arguments.
 @dataclass
@@ -166,7 +166,47 @@ def adu_classifer(model, df, seed, shot_num, num_predict =-1):        #model = [
     return(ans, gts) 
 
 
+def adu_classifer_moha(model, template, temperature, df, seed, num_predict =-1):        #model = ["mistral", "mixtral", "llama2"]
+    seed_value = seed    
+    np.random.seed(seed_value)
+    all_label=[]
+    for j in range(len(df)):
+        label=[]
+        sents  = df.EDU[j]
+        context = ' '.join( df.EDU[j])
+        for adu in sents:
+            input = ["adu", "context"]
+            prompt = PromptTemplate(template=template, input_variables=input)
+            callbacks = [StreamingStdOutCallbackHandler()]
+            llm= ollama.Ollama(model=model, temperature=temperature)
+            llm_chain = LLMChain ( prompt=prompt, llm = llm, verbose=True)
+            c = llm_chain.run({"adu": adu, "context": context})
+            label.append(c)
+            print(label)
+        all_label.append(label)
+    return(all_label) 
 
+
+def replace_with_numbers(lst):
+    new_list = []
+    for inner_list in lst:
+        new_inner_list = []
+        for item in inner_list:
+            if re.match(r'^\s*0\.?', item) or 'Premise' in item:
+                new_inner_list.append(0)  # If the element starts with '  1.' or contains 'Premise', append 0
+            elif re.match(r'^\s*1\.?', item) or 'Claim' in item:
+                new_inner_list.append(1)  # If the element starts with '  2.' or contains 'Claim', append 1
+            else:
+                new_inner_list.append(3)  # If neither '1.' nor '2.' is found, append 3
+        new_list.append(new_inner_list)
+    return new_list
+
+def remove_extra_label(x):
+    for i, lists in enumerate(x):
+        for j, element in enumerate(lists):
+            if element not in [0, 1]:
+                x[i][j] = 0
+    return x
 
 
 def main():
@@ -176,10 +216,12 @@ def main():
     # prepare model
     model_id = args.model_name
 
+    """
     tokenizer = AutoTokenizer.from_pretrained(model_id)
     model = AutoModelForCausalLM.from_pretrained(model_id,
                                                 device_map="auto",
-                                                use_cache=False
+                                                use_cache=False,
+                                                load_in_4bit=True
                                                 )
     stop_words = ["\n\n", "\n"]
     stop_words_ids = [tokenizer(stop_word, return_tensors='pt')['input_ids'].squeeze()[2:] for stop_word in stop_words]
@@ -211,8 +253,30 @@ def main():
 
     # saving results
     df_labels.to_csv(os.path.join(root_dir,f'data/{args.output_name}.csv'), index=False)
+    """
+    # prepare dataset:
+    df =pd.read_json(os.path.join(root_dir,f'data/{args.dataset_name}'))
+    df = df[12:]
+    df = df.reset_index(drop=True)
 
+    # prepare model
+    model_name = args.model_name
+    shot_num = args.shot_num
+    template = Prompt[str(shot_num)]
+    res = adu_classifer(model_name, template, .8, df, 43 )
+    res_path = os.path.join(root_dir,f'results/{args.output_name}')
+    with open(res_path, "w") as fp:      #temp03
+     json.dump(res , fp)
+
+    # calculate the accuracy:
+    ParaY= (df.Label.tolist())
+    transformed_res = replace_with_numbers(res)
+    transformed_res_W = remove_extra_label(transformed_res)
+    accuracy_res = accuracy_score(np.concatenate(ParaY), np.concatenate(transformed_res_W) )
+    f1_macro__mixtral_0shot = f1_score(np.concatenate(ParaY), np.concatenate(transformed_res_W), average="macro" )
+
+    print("accuracy:", accuracy_res)
+    print("f1_macro:", f1_macro__mixtral_0shot)
     
-
 if __name__ == "__main__":
         main()
