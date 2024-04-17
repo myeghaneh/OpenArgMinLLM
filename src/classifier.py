@@ -52,13 +52,11 @@ Category: [0 Premise,0 Premise,0 Premise,0 Premise,1 Claim]
 Example:[One can hardly move in Friedrichshain or Neukölln these days without permanently scanning the ground for dog dirt., And when bad luck does strike and you step into one of the many 'land mines' you have to painstakingly scrape the remains off your soles., Higher fines are therefore the right measure against negligent, lazy or simply thoughtless dog owners., Of course, first they'd actually need to be caught in the act by public order officers,, but once they have to dig into their pockets, their laziness will sure vanish!
 Category: [0 Premise, 0 Premise, 1 Claim, 0 Premise, 0 Premise]
 
-
 Example:[Health insurance companies should not cover treatment in complementary medicine, unless the promised effect and its medical benefit have been concretely proven., Yet this very proof is lacking in most cases., Patients do often report relief of their complaints after such treatments., But as long as it is unclear as to how this works, the funds should rather be spent on therapies where one knows with certainty.]
 Category: [1 Claim, 0 Premise, 0 Premise, 0 Premise, 0 Premise]
 
 Example:[Of course there are a number of programmes in public broadcasting that are not worth the licencing fee,, and others, such as “Musikantenstadl” and soap operas, are only interesting to certain audiences., Nevertheless, everybody should contribute to the funding of the public broadcasters in equal measure,, for we need general and independent media., After all we want to get our view of the world neither through the lens of the government nor through that of rich media entrepreneurs.]
 Category: [0 Premise, 0 Premise, 1 Claim, 0 Premise, 0 Premise]
-
 
 Example:[Intelligence services must urgently be regulated more tightly by parliament;, this should be clear to everyone after the disclosures of Edward Snowden., Granted, those concern primarily the British and American intelligence services,, but the German services evidently do collaborate with them closely., Their tools, data and expertise have been used to keep us under surveillance for a long time.]
 Category: [1 Claim, 0 Premise, 0 Premise, 0 Premise, 0 Premise]
@@ -252,7 +250,7 @@ def main():
     # prepare model
     model_id = args.model_name
 
-    """
+    
     tokenizer = AutoTokenizer.from_pretrained(model_id)
     model = AutoModelForCausalLM.from_pretrained(model_id,
                                                 device_map="auto",
@@ -289,6 +287,7 @@ def main():
 
     # saving results
     df_labels.to_csv(os.path.join(root_dir,f'data/{args.output_name}.csv'), index=False)
+    
     """
 
     tokenizer = AutoTokenizer.from_pretrained(model_id)
@@ -333,6 +332,7 @@ def main():
 
     print("accuracy:", accuracy_res)
     print("f1_macro:", f1_macro__mixtral_0shot)
+    """
 
 if __name__ == "__main__":
         main()
