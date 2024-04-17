@@ -305,9 +305,9 @@ def main():
         model=model, 
         tokenizer=tokenizer, 
         max_length=2048,
-        stopping_criteria=stopping_criteria,
-        temperature=0.8
+        #stopping_criteria=stopping_criteria
     )
+    llm = HuggingFacePipeline(pipeline=pipe)
 
 
     # prepare dataset:
@@ -319,7 +319,7 @@ def main():
     
     shot_num = args.shot_num
     template = template_10
-    res = adu_classifer_moha(pipe, template, df, 43 )
+    res = adu_classifer_moha(llm, template, df, 43 )
     res_path = os.path.join(root_dir,f'results/{args.output_name}')
     with open(res_path, "w") as fp:      #temp03
      json.dump(res , fp)
