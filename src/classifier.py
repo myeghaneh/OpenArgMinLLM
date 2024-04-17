@@ -203,7 +203,7 @@ def adu_classifer(model, df, seed, shot_num, num_predict =-1):        #model = [
     return(ans, gts) 
 
 
-def adu_classifer_moha(model, template, temperature, df, seed, num_predict =-1):        #model = ["mistral", "mixtral", "llama2"]
+def adu_classifer_moha(model, template, df, seed, num_predict =-1):        #model = ["mistral", "mixtral", "llama2"]
     seed_value = seed    
     np.random.seed(seed_value)
     all_label=[]
@@ -215,8 +215,7 @@ def adu_classifer_moha(model, template, temperature, df, seed, num_predict =-1):
             input = ["adu", "context"]
             prompt = PromptTemplate(template=template, input_variables=input)
             callbacks = [StreamingStdOutCallbackHandler()]
-            llm= ollama.Ollama(model=model, temperature=temperature)
-            llm_chain = LLMChain ( prompt=prompt, llm = llm, verbose=True)
+            llm_chain = LLMChain ( prompt=prompt, llm = model, verbose=True)
             c = llm_chain.run({"adu": adu, "context": context})
             label.append(c)
             print(label)
@@ -291,16 +290,36 @@ def main():
     # saving results
     df_labels.to_csv(os.path.join(root_dir,f'data/{args.output_name}.csv'), index=False)
     """
+
+    tokenizer = AutoTokenizer.from_pretrained(model_id)
+    model = AutoModelForCausalLM.from_pretrained(model_id,
+                                                device_map="auto",
+                                                use_cache=False,
+                                                load_in_4bit=True
+                                                )
+    stop_words = ["\n\n", "\n"]
+    stop_words_ids = [tokenizer(stop_word, return_tensors='pt')['input_ids'].squeeze()[2:] for stop_word in stop_words]
+    stopping_criteria = StoppingCriteriaList([StoppingCriteriaarg(stops=stop_words_ids)])
+    pipe = pipeline(
+        "text-generation", 
+        model=model, 
+        tokenizer=tokenizer, 
+        max_length=2048,
+        stopping_criteria=stopping_criteria,
+        temperature=0.8
+    )
+
+
     # prepare dataset:
     df =pd.read_json(os.path.join(root_dir,f'data/{args.dataset_name}'))
     df = df[12:]
     df = df.reset_index(drop=True)
 
     # prepare model
-    model_name = args.model_name
+    
     shot_num = args.shot_num
     template = template_10
-    res = adu_classifer(model_name, template, .8, df, 43 )
+    res = adu_classifer_moha(pipe, template, df, 43 )
     res_path = os.path.join(root_dir,f'results/{args.output_name}')
     with open(res_path, "w") as fp:      #temp03
      json.dump(res , fp)
