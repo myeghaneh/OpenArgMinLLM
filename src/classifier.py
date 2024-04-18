@@ -251,14 +251,16 @@ def main():
     model_id = args.model_name
 
     
-    tokenizer = AutoTokenizer.from_pretrained(model_id)
+    tokenizer = AutoTokenizer.from_pretrained(model_id,token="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")
     model = AutoModelForCausalLM.from_pretrained(model_id,
                                                 device_map="auto",
                                                 use_cache=False,
-                                                load_in_4bit=True
+                                                load_in_8bit=True,
+                                                token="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"
                                                 )
     stop_words = ["\n\n", "\n"]
-    stop_words_ids = [tokenizer(stop_word, return_tensors='pt')['input_ids'].squeeze()[2:] for stop_word in stop_words]
+    stop_words_ids = [tokenizer(stop_word, return_tensors='pt')['input_ids'].squeeze()[1:] for stop_word in stop_words]
+    print("stop_word_ids: ",stop_words_ids)
     stopping_criteria = StoppingCriteriaList([StoppingCriteriaarg(stops=stop_words_ids)])
     pipe = pipeline(
         "text-generation", 
@@ -286,7 +288,7 @@ def main():
     df_labels = pd.DataFrame(all_labels)
 
     # saving results
-    df_labels.to_csv(os.path.join(root_dir,f'data/{args.output_name}.csv'), index=False)
+    df_labels.to_csv(os.path.join(root_dir,f'results/{args.output_name}.csv'), index=False)
     
     """
 
