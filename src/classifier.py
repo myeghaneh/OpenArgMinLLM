@@ -91,7 +91,7 @@ class ScriptArguments:
     dataset_name: Optional[str] = field(
         default="dfMT_PC.json", metadata={"help": "the dataset name"}
     )
-    shot_num: Optional[List[int]] = field(default=[1], metadata={"help": "the number of shots in a list. Could be 0-12"})
+    shot_num: Optional[int] = field(default=int, metadata={"help": "the number of shots. Could be 0-12"})
 
 class StoppingCriteriaarg(StoppingCriteria):
 
@@ -246,6 +246,7 @@ def main():
     parser = HfArgumentParser(ScriptArguments)
     args = parser.parse_args_into_dataclasses()[0]
     shot_numbers = args.shot_num
+    shot_numbers = [i for i in range(shot_numbers+1)]
 
     # prepare model
     model_id = args.model_name
@@ -259,7 +260,7 @@ def main():
                                                 token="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"
                                                 )
     stop_words = ["\n\n", "\n"]
-    stop_words_ids = [tokenizer(stop_word, return_tensors='pt')['input_ids'].squeeze()[1:] for stop_word in stop_words]
+    stop_words_ids = [tokenizer(stop_word, return_tensors='pt')['input_ids'].squeeze()[2:] for stop_word in stop_words]
     print("stop_word_ids: ",stop_words_ids)
     stopping_criteria = StoppingCriteriaList([StoppingCriteriaarg(stops=stop_words_ids)])
     pipe = pipeline(
