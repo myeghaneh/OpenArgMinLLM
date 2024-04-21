@@ -91,8 +91,7 @@ class ScriptArguments:
     dataset_name: Optional[str] = field(
         default="dfMT_PC.json", metadata={"help": "the dataset name"}
     )
-    shot_num: Optional[int] = field(default=1, metadata={"help": "the number of shots. Could be 0-12"})
-
+    shot_num: Optional[List[int]] = field(default=[1], metadata={"help": "the number of shots in a list. Could be 0-12"})
 
 class StoppingCriteriaarg(StoppingCriteria):
 
@@ -213,7 +212,7 @@ def adu_classifer_moha(model, template, df, seed, num_predict =-1):        #mode
             input = ["adu", "context"]
             prompt = PromptTemplate(template=template, input_variables=input)
             callbacks = [StreamingStdOutCallbackHandler()]
-            llm_chain = LLMChain ( prompt=prompt, llm = model, verbose=True)
+            llm_chain = LLMChain ( prompt=prompt, llm = model, verbose=False)
             c = llm_chain.run({"adu": adu, "context": context})
             label.append(c)
             print(label)
@@ -246,6 +245,7 @@ def remove_extra_label(x):
 def main():
     parser = HfArgumentParser(ScriptArguments)
     args = parser.parse_args_into_dataclasses()[0]
+    shot_numbers = args.shot_num
 
     # prepare model
     model_id = args.model_name
@@ -275,66 +275,27 @@ def main():
     df =pd.read_json(os.path.join(root_dir,f'data/{args.dataset_name}'))
     df = df[12:]
     df = df.reset_index(drop=True)
+    res = {}
+    for shot_num in shot_numbers:
+        print(f"---------------------running with {shot_num} shots---------------------")
+        # run Langchain
+        llm = HuggingFacePipeline(pipeline=pipe)
+        predictions, ground_truth = adu_classifer(llm, df, 42, shot_num)
 
-    # run Langchain
-    llm = HuggingFacePipeline(pipeline=pipe)
-    predictions, ground_truth = adu_classifer(llm, df, 42, args.shot_num)
+        #calculate the accuracy:
+        print("accuracy:", accuracy_score(ground_truth, predictions))
 
-    #calculate the accuracy:
-    print("accuracy:", accuracy_score(ground_truth, predictions))
+        # create a dataframe with the predictions and the ground truth:
+        all_labels = {"predictions": predictions, "ground_truth": ground_truth}
+        res[str(shot_num)] = all_labels
 
-    # create a dataframe with the predictions and the ground truth:
-    all_labels = {"predictions": predictions, "ground_truth": ground_truth}
-    df_labels = pd.DataFrame(all_labels)
+        # saving results
+        #df_labels.to_csv(os.path.join(root_dir,f'results/{args.output_name}.csv'), index=False)
+    with open(os.path.join(root_dir,f'results/{args.output_name}.json'), 'w') as f:
+        json.dump(res, f)
 
-    # saving results
-    df_labels.to_csv(os.path.join(root_dir,f'results/{args.output_name}.csv'), index=False)
+
     
-    """
-
-    tokenizer = AutoTokenizer.from_pretrained(model_id)
-    model = AutoModelForCausalLM.from_pretrained(model_id,
-                                                device_map="auto",
-                                                use_cache=False,
-                                                load_in_4bit=True
-                                                )
-    stop_words = ["\n\n", "\n"]
-    stop_words_ids = [tokenizer(stop_word, return_tensors='pt')['input_ids'].squeeze()[2:] for stop_word in stop_words]
-    stopping_criteria = StoppingCriteriaList([StoppingCriteriaarg(stops=stop_words_ids)])
-    pipe = pipeline(
-        "text-generation", 
-        model=model, 
-        tokenizer=tokenizer, 
-        max_length=2048,
-        #stopping_criteria=stopping_criteria
-    )
-    llm = HuggingFacePipeline(pipeline=pipe)
-
-
-    # prepare dataset:
-    df =pd.read_json(os.path.join(root_dir,f'data/{args.dataset_name}'))
-    df = df[12:]
-    df = df.reset_index(drop=True)
-
-    # prepare model
-    
-    shot_num = args.shot_num
-    template = template_10
-    res = adu_classifer_moha(llm, template, df, 43 )
-    res_path = os.path.join(root_dir,f'results/{args.output_name}')
-    with open(res_path, "w") as fp:      #temp03
-     json.dump(res , fp)
-
-    # calculate the accuracy:
-    ParaY= (df.Label.tolist())
-    transformed_res = replace_with_numbers(res)
-    transformed_res_W = remove_extra_label(transformed_res)
-    accuracy_res = accuracy_score(np.concatenate(ParaY), np.concatenate(transformed_res_W) )
-    f1_macro__mixtral_0shot = f1_score(np.concatenate(ParaY), np.concatenate(transformed_res_W), average="macro" )
-
-    print("accuracy:", accuracy_res)
-    print("f1_macro:", f1_macro__mixtral_0shot)
-    """
 
 if __name__ == "__main__":
         main()
