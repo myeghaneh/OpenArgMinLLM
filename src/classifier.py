@@ -141,7 +141,7 @@ def format_prompt2(shot_num):
     Input: shot_num
     Output: prompt
     """
-    prompt_temp = "You are given a paragraph with indexs. Each sub-text is either the claim or premise. Your task is to find the claim in the paragraph. Provide the index of the claim in the text with < >. There is only one right index."
+    prompt_temp = "You are given a paragraph with indexs. Each sub-text is either the claim or premise. Your task is to find the claim in the paragraph. Provide the index of the claim in the text with < >. There is only one correct index."
     if shot_num > 0:
         prompt_temp += "Consider the following examples:\n"
         for i in range(shot_num):
@@ -170,7 +170,6 @@ def adu_classifer(model, df, seed, shot_num, num_predict =-1):        #model = [
     np.random.seed(seed_value)
     ans = []
     gts = []
-    import pdb
     #pdb.set_trace()
     for j in range(len(df)):
         
@@ -188,12 +187,12 @@ def adu_classifer(model, df, seed, shot_num, num_predict =-1):        #model = [
         #llm_chain = prompt | model.bind(stop=["\n"])
         output = llm_chain.invoke({"text": text})
         output = output["text"]
-        # use regex to extract a singel digit between "<" and ">" and convert to int, if not found return -1:
-        find = re.findall(r'<(\d+)>', output)
-        if find:
-            pred = int(find[0])
-        else:
+        # use regex to extract a singel digit between "<" and ">" and convert to int, if not found return -1, if find multiple return also -1:
+        find = re.findall(r'<(\d)>', output)
+        if len(find) != 1:
             pred = -1
+        else:
+            pred = int(find[0])
         ans.append(pred)
         print("output:",output, "predicted:", pred, "gt:", gt)
 
