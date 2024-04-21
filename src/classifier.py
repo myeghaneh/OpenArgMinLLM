@@ -256,7 +256,7 @@ def main():
     model = AutoModelForCausalLM.from_pretrained(model_id,
                                                 device_map="auto",
                                                 use_cache=False,
-                                                load_in_8bit=True,
+                                                load_in_4bit=True,
                                                 token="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"
                                                 )
     stop_words = ["\n\n", "\n"]
