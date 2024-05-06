@@ -39,6 +39,8 @@ import ipywidgets as widgets
 from IPython.display import display
 from typing import Optional, List
 from dataclasses import dataclass, field
+from huggingface_hub import login
+login(token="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")
 work_dir = os.getcwd()
 root_dir = os.path.dirname(work_dir)
 with open(os.path.join(root_dir,'data/prompt.yaml'), 'r') as file:
