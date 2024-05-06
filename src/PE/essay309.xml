@@ -1,0 +1,592 @@
+<document source="essay309">
+  <sentences>
+    <sentence id="s.0" start="0" end="24">
+      <word start="0" end="9" id="s.0.w.0">Dormitory</word>
+      <word start="10" end="12" id="s.0.w.1">or</word>
+      <word start="13" end="23" id="s.0.w.2">apartment?</word>
+    </sentence>
+    <sentence id="s.1" start="24" end="25"/>
+    <sentence id="s.2" start="25" end="320">
+      <word start="25" end="29" id="s.2.w.0">When</word>
+      <word start="30" end="32" id="s.2.w.1">it</word>
+      <word start="33" end="38" id="s.2.w.2">comes</word>
+      <word start="39" end="41" id="s.2.w.3">to</word>
+      <word start="42" end="45" id="s.2.w.4">the</word>
+      <word start="46" end="51" id="s.2.w.5">issue</word>
+      <word start="52" end="54" id="s.2.w.6">of</word>
+      <word start="55" end="63" id="s.2.w.7">choosing</word>
+      <word start="64" end="66" id="s.2.w.8">an</word>
+      <word start="67" end="80" id="s.2.w.9">accommodation</word>
+      <word start="81" end="86" id="s.2.w.10">after</word>
+      <word start="87" end="97" id="s.2.w.11">completion</word>
+      <word start="98" end="100" id="s.2.w.12">of</word>
+      <word start="101" end="106" id="s.2.w.13">their</word>
+      <word start="107" end="111" id="s.2.w.14">high</word>
+      <word start="112" end="119" id="s.2.w.15">school,</word>
+      <word start="120" end="124" id="s.2.w.16">most</word>
+      <word start="125" end="133" id="s.2.w.17">students</word>
+      <word start="134" end="140" id="s.2.w.18">always</word>
+      <word start="141" end="144" id="s.2.w.19">get</word>
+      <word start="145" end="153" id="s.2.w.20">confused</word>
+      <word start="154" end="161" id="s.2.w.21">between</word>
+      <word start="162" end="167" id="s.2.w.22">these</word>
+      <word start="168" end="171" id="s.2.w.23">two</word>
+      <word start="172" end="180" id="s.2.w.24">options:</word>
+      <word start="181" end="187" id="s.2.w.25">living</word>
+      <word start="188" end="190" id="s.2.w.26">in</word>
+      <word start="191" end="193" id="s.2.w.27">an</word>
+      <word start="194" end="204" id="s.2.w.28">apartment,</word>
+      <word start="205" end="207" id="s.2.w.29">or</word>
+      <word start="208" end="210" id="s.2.w.30">in</word>
+      <word start="211" end="221" id="s.2.w.31">university</word>
+      <word start="222" end="234" id="s.2.w.32">dormitories.</word>
+      <word start="235" end="237" id="s.2.w.33">As</word>
+      <word start="238" end="241" id="s.2.w.34">far</word>
+      <word start="242" end="244" id="s.2.w.35">as</word>
+      <word start="245" end="246" id="s.2.w.36">I</word>
+      <word start="247" end="249" id="s.2.w.37">am</word>
+      <word start="250" end="260" id="s.2.w.38">concerned,</word>
+      <word start="261" end="265" id="s.2.w.39">both</word>
+      <word start="266" end="273" id="s.2.w.40">choices</word>
+      <word start="274" end="278" id="s.2.w.41">have</word>
+      <word start="279" end="284" id="s.2.w.42">their</word>
+      <word start="285" end="288" id="s.2.w.43">own</word>
+      <word start="289" end="299" id="s.2.w.44">advantages</word>
+      <word start="300" end="303" id="s.2.w.45">and</word>
+      <word start="304" end="318" id="s.2.w.46">disadvantages.</word>
+    </sentence>
+    <sentence id="s.3" start="320" end="995">
+      <word start="320" end="322" id="s.3.w.0">On</word>
+      <word start="323" end="326" id="s.3.w.1">the</word>
+      <word start="327" end="330" id="s.3.w.2">one</word>
+      <word start="331" end="336" id="s.3.w.3">hand,</word>
+      <word start="337" end="343" id="s.3.w.4">living</word>
+      <word start="344" end="346" id="s.3.w.5">in</word>
+      <word start="347" end="348" id="s.3.w.6">a</word>
+      <word start="349" end="358" id="s.3.w.7">dormitory</word>
+      <word start="359" end="364" id="s.3.w.8">helps</word>
+      <word start="365" end="373" id="s.3.w.9">students</word>
+      <word start="374" end="376" id="s.3.w.10">to</word>
+      <word start="377" end="388" id="s.3.w.11">familiarize</word>
+      <word start="389" end="399" id="s.3.w.12">themselves</word>
+      <word start="400" end="404" id="s.3.w.13">with</word>
+      <word start="405" end="408" id="s.3.w.14">the</word>
+      <word start="409" end="417" id="s.3.w.15">academic</word>
+      <word start="418" end="429" id="s.3.w.16">environment</word>
+      <word start="430" end="432" id="s.3.w.17">of</word>
+      <word start="433" end="436" id="s.3.w.18">the</word>
+      <word start="437" end="448" id="s.3.w.19">university.</word>
+      <word start="449" end="452" id="s.3.w.20">For</word>
+      <word start="453" end="462" id="s.3.w.21">instance,</word>
+      <word start="463" end="471" id="s.3.w.22">students</word>
+      <word start="472" end="475" id="s.3.w.23">can</word>
+      <word start="476" end="480" id="s.3.w.24">have</word>
+      <word start="481" end="483" id="s.3.w.25">an</word>
+      <word start="484" end="495" id="s.3.w.26">opportunity</word>
+      <word start="496" end="498" id="s.3.w.27">to</word>
+      <word start="499" end="503" id="s.3.w.28">take</word>
+      <word start="504" end="508" id="s.3.w.29">part</word>
+      <word start="509" end="511" id="s.3.w.30">in</word>
+      <word start="512" end="516" id="s.3.w.31">many</word>
+      <word start="517" end="521" id="s.3.w.32">kind</word>
+      <word start="522" end="524" id="s.3.w.33">of</word>
+      <word start="525" end="540" id="s.3.w.34">extracurricular</word>
+      <word start="541" end="551" id="s.3.w.35">activities</word>
+      <word start="552" end="559" id="s.3.w.36">happing</word>
+      <word start="560" end="566" id="s.3.w.37">around</word>
+      <word start="567" end="570" id="s.3.w.38">the</word>
+      <word start="571" end="577" id="s.3.w.39">campus</word>
+      <word start="578" end="582" id="s.3.w.40">such</word>
+      <word start="583" end="585" id="s.3.w.41">as</word>
+      <word start="586" end="595" id="s.3.w.42">attending</word>
+      <word start="596" end="608" id="s.3.w.43">conversation</word>
+      <word start="609" end="614" id="s.3.w.44">club,</word>
+      <word start="615" end="617" id="s.3.w.45">or</word>
+      <word start="618" end="625" id="s.3.w.46">joining</word>
+      <word start="626" end="632" id="s.3.w.47">sports</word>
+      <word start="633" end="638" id="s.3.w.48">club.</word>
+      <word start="639" end="647" id="s.3.w.49">Students</word>
+      <word start="648" end="651" id="s.3.w.50">can</word>
+      <word start="652" end="656" id="s.3.w.51">also</word>
+      <word start="657" end="661" id="s.3.w.52">have</word>
+      <word start="662" end="666" id="s.3.w.53">more</word>
+      <word start="667" end="673" id="s.3.w.54">chance</word>
+      <word start="674" end="676" id="s.3.w.55">of</word>
+      <word start="677" end="688" id="s.3.w.56">interaction</word>
+      <word start="689" end="693" id="s.3.w.57">with</word>
+      <word start="694" end="699" id="s.3.w.58">their</word>
+      <word start="700" end="708" id="s.3.w.59">teachers</word>
+      <word start="709" end="712" id="s.3.w.60">and</word>
+      <word start="713" end="724" id="s.3.w.61">classmates.</word>
+      <word start="725" end="727" id="s.3.w.62">In</word>
+      <word start="728" end="737" id="s.3.w.63">addition,</word>
+      <word start="738" end="740" id="s.3.w.64">it</word>
+      <word start="741" end="743" id="s.3.w.65">is</word>
+      <word start="744" end="750" id="s.3.w.66">easier</word>
+      <word start="751" end="754" id="s.3.w.67">for</word>
+      <word start="755" end="763" id="s.3.w.68">students</word>
+      <word start="764" end="766" id="s.3.w.69">to</word>
+      <word start="767" end="770" id="s.3.w.70">get</word>
+      <word start="771" end="775" id="s.3.w.71">help</word>
+      <word start="776" end="780" id="s.3.w.72">when</word>
+      <word start="781" end="787" id="s.3.w.73">facing</word>
+      <word start="788" end="795" id="s.3.w.74">problem</word>
+      <word start="796" end="800" id="s.3.w.75">such</word>
+      <word start="801" end="803" id="s.3.w.76">as</word>
+      <word start="804" end="806" id="s.3.w.77">if</word>
+      <word start="807" end="815" id="s.3.w.78">students</word>
+      <word start="816" end="820" id="s.3.w.79">have</word>
+      <word start="821" end="828" id="s.3.w.80">problem</word>
+      <word start="829" end="831" id="s.3.w.81">in</word>
+      <word start="832" end="839" id="s.3.w.82">solving</word>
+      <word start="840" end="845" id="s.3.w.83">their</word>
+      <word start="846" end="850" id="s.3.w.84">math</word>
+      <word start="851" end="860" id="s.3.w.85">question,</word>
+      <word start="861" end="865" id="s.3.w.86">they</word>
+      <word start="866" end="869" id="s.3.w.87">can</word>
+      <word start="870" end="876" id="s.3.w.88">easily</word>
+      <word start="877" end="880" id="s.3.w.89">ask</word>
+      <word start="881" end="884" id="s.3.w.90">for</word>
+      <word start="885" end="889" id="s.3.w.91">help</word>
+      <word start="890" end="892" id="s.3.w.92">to</word>
+      <word start="893" end="898" id="s.3.w.93">their</word>
+      <word start="899" end="909" id="s.3.w.94">roommates,</word>
+      <word start="910" end="921" id="s.3.w.95">classmates,</word>
+      <word start="922" end="924" id="s.3.w.96">or</word>
+      <word start="925" end="934" id="s.3.w.97">teachers.</word>
+      <word start="935" end="936" id="s.3.w.98">I</word>
+      <word start="937" end="942" id="s.3.w.99">think</word>
+      <word start="943" end="949" id="s.3.w.100">living</word>
+      <word start="950" end="952" id="s.3.w.101">in</word>
+      <word start="953" end="962" id="s.3.w.102">dormitory</word>
+      <word start="963" end="965" id="s.3.w.103">is</word>
+      <word start="966" end="972" id="s.3.w.104">always</word>
+      <word start="973" end="980" id="s.3.w.105">helpful</word>
+      <word start="981" end="983" id="s.3.w.106">to</word>
+      <word start="984" end="993" id="s.3.w.107">students.</word>
+    </sentence>
+    <sentence id="s.4" start="995" end="1650">
+      <word start="995" end="997" id="s.4.w.0">On</word>
+      <word start="998" end="1001" id="s.4.w.1">the</word>
+      <word start="1002" end="1007" id="s.4.w.2">other</word>
+      <word start="1008" end="1013" id="s.4.w.3">hand,</word>
+      <word start="1014" end="1020" id="s.4.w.4">living</word>
+      <word start="1021" end="1024" id="s.4.w.5">off</word>
+      <word start="1025" end="1031" id="s.4.w.6">campus</word>
+      <word start="1032" end="1040" id="s.4.w.7">prepares</word>
+      <word start="1041" end="1049" id="s.4.w.8">students</word>
+      <word start="1050" end="1053" id="s.4.w.9">for</word>
+      <word start="1054" end="1057" id="s.4.w.10">the</word>
+      <word start="1058" end="1062" id="s.4.w.11">real</word>
+      <word start="1063" end="1068" id="s.4.w.12">life.</word>
+      <word start="1069" end="1072" id="s.4.w.13">For</word>
+      <word start="1073" end="1081" id="s.4.w.14">example,</word>
+      <word start="1082" end="1090" id="s.4.w.15">students</word>
+      <word start="1091" end="1094" id="s.4.w.16">can</word>
+      <word start="1095" end="1100" id="s.4.w.17">learn</word>
+      <word start="1101" end="1105" id="s.4.w.18">many</word>
+      <word start="1106" end="1109" id="s.4.w.19">new</word>
+      <word start="1110" end="1116" id="s.4.w.20">things</word>
+      <word start="1117" end="1121" id="s.4.w.21">such</word>
+      <word start="1122" end="1124" id="s.4.w.22">as</word>
+      <word start="1125" end="1128" id="s.4.w.23">how</word>
+      <word start="1129" end="1131" id="s.4.w.24">to</word>
+      <word start="1132" end="1138" id="s.4.w.25">become</word>
+      <word start="1139" end="1151" id="s.4.w.26">responsible,</word>
+      <word start="1152" end="1164" id="s.4.w.27">independent,</word>
+      <word start="1165" end="1174" id="s.4.w.28">punctual,</word>
+      <word start="1175" end="1187" id="s.4.w.29">co-operative</word>
+      <word start="1188" end="1196" id="s.4.w.30">compared</word>
+      <word start="1197" end="1199" id="s.4.w.31">to</word>
+      <word start="1200" end="1206" id="s.4.w.32">living</word>
+      <word start="1207" end="1209" id="s.4.w.33">in</word>
+      <word start="1210" end="1220" id="s.4.w.34">university</word>
+      <word start="1221" end="1233" id="s.4.w.35">dormitories.</word>
+      <word start="1234" end="1238" id="s.4.w.36">They</word>
+      <word start="1239" end="1242" id="s.4.w.37">are</word>
+      <word start="1243" end="1254" id="s.4.w.38">responsible</word>
+      <word start="1255" end="1257" id="s.4.w.39">to</word>
+      <word start="1258" end="1262" id="s.4.w.40">take</word>
+      <word start="1263" end="1267" id="s.4.w.41">care</word>
+      <word start="1268" end="1270" id="s.4.w.42">of</word>
+      <word start="1271" end="1281" id="s.4.w.43">everything</word>
+      <word start="1282" end="1291" id="s.4.w.44">including</word>
+      <word start="1292" end="1298" id="s.4.w.45">paying</word>
+      <word start="1299" end="1304" id="s.4.w.46">their</word>
+      <word start="1305" end="1314" id="s.4.w.47">apartment</word>
+      <word start="1315" end="1319" id="s.4.w.48">rent</word>
+      <word start="1320" end="1322" id="s.4.w.49">on</word>
+      <word start="1323" end="1328" id="s.4.w.50">time,</word>
+      <word start="1329" end="1332" id="s.4.w.51">and</word>
+      <word start="1333" end="1340" id="s.4.w.52">dealing</word>
+      <word start="1341" end="1345" id="s.4.w.53">with</word>
+      <word start="1346" end="1349" id="s.4.w.54">the</word>
+      <word start="1350" end="1357" id="s.4.w.55">utility</word>
+      <word start="1358" end="1364" id="s.4.w.56">bills.</word>
+      <word start="1365" end="1367" id="s.4.w.57">In</word>
+      <word start="1368" end="1377" id="s.4.w.58">addition,</word>
+      <word start="1378" end="1386" id="s.4.w.59">students</word>
+      <word start="1387" end="1391" id="s.4.w.60">also</word>
+      <word start="1392" end="1396" id="s.4.w.61">have</word>
+      <word start="1397" end="1399" id="s.4.w.62">to</word>
+      <word start="1400" end="1405" id="s.4.w.63">focus</word>
+      <word start="1406" end="1408" id="s.4.w.64">on</word>
+      <word start="1409" end="1414" id="s.4.w.65">their</word>
+      <word start="1415" end="1421" id="s.4.w.66">study,</word>
+      <word start="1422" end="1425" id="s.4.w.67">and</word>
+      <word start="1426" end="1429" id="s.4.w.68">try</word>
+      <word start="1430" end="1432" id="s.4.w.69">to</word>
+      <word start="1433" end="1441" id="s.4.w.70">maintain</word>
+      <word start="1442" end="1447" id="s.4.w.71">their</word>
+      <word start="1448" end="1454" id="s.4.w.72">grades</word>
+      <word start="1455" end="1462" id="s.4.w.73">higher.</word>
+      <word start="1463" end="1475" id="s.4.w.74">Furthermore,</word>
+      <word start="1476" end="1484" id="s.4.w.75">students</word>
+      <word start="1485" end="1489" id="s.4.w.76">also</word>
+      <word start="1490" end="1494" id="s.4.w.77">have</word>
+      <word start="1495" end="1496" id="s.4.w.78">a</word>
+      <word start="1497" end="1503" id="s.4.w.79">chance</word>
+      <word start="1504" end="1506" id="s.4.w.80">to</word>
+      <word start="1507" end="1511" id="s.4.w.81">know</word>
+      <word start="1512" end="1517" id="s.4.w.82">about</word>
+      <word start="1518" end="1521" id="s.4.w.83">the</word>
+      <word start="1522" end="1531" id="s.4.w.84">community</word>
+      <word start="1532" end="1538" id="s.4.w.85">around</word>
+      <word start="1539" end="1544" id="s.4.w.86">them.</word>
+      <word start="1545" end="1556" id="s.4.w.87">Interacting</word>
+      <word start="1557" end="1561" id="s.4.w.88">with</word>
+      <word start="1562" end="1565" id="s.4.w.89">the</word>
+      <word start="1566" end="1573" id="s.4.w.90">people,</word>
+      <word start="1574" end="1577" id="s.4.w.91">and</word>
+      <word start="1578" end="1589" id="s.4.w.92">socializing</word>
+      <word start="1590" end="1594" id="s.4.w.93">with</word>
+      <word start="1595" end="1599" id="s.4.w.94">them</word>
+      <word start="1600" end="1608" id="s.4.w.95">prepares</word>
+      <word start="1609" end="1617" id="s.4.w.96">students</word>
+      <word start="1618" end="1621" id="s.4.w.97">for</word>
+      <word start="1622" end="1625" id="s.4.w.98">the</word>
+      <word start="1626" end="1630" id="s.4.w.99">life</word>
+      <word start="1631" end="1636" id="s.4.w.100">after</word>
+      <word start="1637" end="1648" id="s.4.w.101">graduation.</word>
+    </sentence>
+    <sentence id="s.5" start="1650" end="2081">
+      <word start="1650" end="1654" id="s.5.w.0">From</word>
+      <word start="1655" end="1660" id="s.5.w.1">given</word>
+      <word start="1661" end="1664" id="s.5.w.2">the</word>
+      <word start="1665" end="1675" id="s.5.w.3">evidences,</word>
+      <word start="1676" end="1678" id="s.5.w.4">it</word>
+      <word start="1679" end="1684" id="s.5.w.5">seems</word>
+      <word start="1685" end="1687" id="s.5.w.6">to</word>
+      <word start="1688" end="1690" id="s.5.w.7">me</word>
+      <word start="1691" end="1695" id="s.5.w.8">that</word>
+      <word start="1696" end="1698" id="s.5.w.9">it</word>
+      <word start="1699" end="1706" id="s.5.w.10">becomes</word>
+      <word start="1707" end="1711" id="s.5.w.11">hard</word>
+      <word start="1712" end="1715" id="s.5.w.12">for</word>
+      <word start="1716" end="1724" id="s.5.w.13">students</word>
+      <word start="1725" end="1727" id="s.5.w.14">to</word>
+      <word start="1728" end="1734" id="s.5.w.15">choose</word>
+      <word start="1735" end="1742" id="s.5.w.16">between</word>
+      <word start="1743" end="1748" id="s.5.w.17">their</word>
+      <word start="1749" end="1755" id="s.5.w.18">living</word>
+      <word start="1756" end="1763" id="s.5.w.19">options</word>
+      <word start="1764" end="1769" id="s.5.w.20">since</word>
+      <word start="1770" end="1774" id="s.5.w.21">both</word>
+      <word start="1775" end="1781" id="s.5.w.22">living</word>
+      <word start="1782" end="1795" id="s.5.w.23">accommodation</word>
+      <word start="1796" end="1800" id="s.5.w.24">have</word>
+      <word start="1801" end="1804" id="s.5.w.25">its</word>
+      <word start="1805" end="1808" id="s.5.w.26">own</word>
+      <word start="1809" end="1818" id="s.5.w.27">benefits.</word>
+      <word start="1819" end="1821" id="s.5.w.28">If</word>
+      <word start="1822" end="1823" id="s.5.w.29">I</word>
+      <word start="1824" end="1828" id="s.5.w.30">have</word>
+      <word start="1829" end="1831" id="s.5.w.31">to</word>
+      <word start="1832" end="1839" id="s.5.w.32">choose,</word>
+      <word start="1840" end="1841" id="s.5.w.33">I</word>
+      <word start="1842" end="1847" id="s.5.w.34">would</word>
+      <word start="1848" end="1858" id="s.5.w.35">definitely</word>
+      <word start="1859" end="1865" id="s.5.w.36">choose</word>
+      <word start="1866" end="1869" id="s.5.w.37">the</word>
+      <word start="1870" end="1876" id="s.5.w.38">second</word>
+      <word start="1877" end="1884" id="s.5.w.39">option:</word>
+      <word start="1885" end="1891" id="s.5.w.40">living</word>
+      <word start="1892" end="1894" id="s.5.w.41">in</word>
+      <word start="1895" end="1897" id="s.5.w.42">an</word>
+      <word start="1898" end="1908" id="s.5.w.43">apartment.</word>
+      <word start="1909" end="1910" id="s.5.w.44">I</word>
+      <word start="1911" end="1916" id="s.5.w.45">think</word>
+      <word start="1917" end="1921" id="s.5.w.46">that</word>
+      <word start="1922" end="1924" id="s.5.w.47">it</word>
+      <word start="1925" end="1932" id="s.5.w.48">teaches</word>
+      <word start="1933" end="1935" id="s.5.w.49">me</word>
+      <word start="1936" end="1946" id="s.5.w.50">everything</word>
+      <word start="1947" end="1951" id="s.5.w.51">that</word>
+      <word start="1952" end="1953" id="s.5.w.52">I</word>
+      <word start="1954" end="1963" id="s.5.w.53">certainly</word>
+      <word start="1964" end="1969" id="s.5.w.54">wants</word>
+      <word start="1970" end="1972" id="s.5.w.55">to</word>
+      <word start="1973" end="1978" id="s.5.w.56">learn</word>
+      <word start="1979" end="1981" id="s.5.w.57">in</word>
+      <word start="1982" end="1984" id="s.5.w.58">my</word>
+      <word start="1985" end="1989" id="s.5.w.59">life</word>
+      <word start="1990" end="1997" id="s.5.w.60">because</word>
+      <word start="1998" end="2006" id="s.5.w.61">learning</word>
+      <word start="2007" end="2010" id="s.5.w.62">all</word>
+      <word start="2011" end="2016" id="s.5.w.63">those</word>
+      <word start="2017" end="2032" id="s.5.w.64">characteristics</word>
+      <word start="2033" end="2038" id="s.5.w.65">would</word>
+      <word start="2039" end="2045" id="s.5.w.66">really</word>
+      <word start="2046" end="2050" id="s.5.w.67">help</word>
+      <word start="2051" end="2053" id="s.5.w.68">me</word>
+      <word start="2054" end="2056" id="s.5.w.69">in</word>
+      <word start="2057" end="2064" id="s.5.w.70">leading</word>
+      <word start="2065" end="2075" id="s.5.w.71">successful</word>
+      <word start="2076" end="2081" id="s.5.w.72">life.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann1" words="s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46" repr="both choices have their own advantages and disadvantages" spans="261|317" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46" repr="both choices have their own advantages and disadvantages" spans="261|317" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46" repr="both choices have their own advantages and disadvantages" spans="261|317" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46" repr="both choices have their own advantages and disadvantages" spans="261|317" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46" repr="both choices have their own advantages and disadvantages" spans="261|317" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46" repr="both choices have their own advantages and disadvantages" spans="261|317" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46" repr="both choices have their own advantages and disadvantages" spans="261|317" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46" repr="both choices have their own advantages and disadvantages" spans="261|317" MajorClaim=""/>
+    <annotation id="ann8" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19" repr="living in a dormitory helps students to familiarize themselves with the academic environment of the university" spans="337|447" Premise=""/>
+    <annotation id="ann8" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19" repr="living in a dormitory helps students to familiarize themselves with the academic environment of the university" spans="337|447" Premise=""/>
+    <annotation id="ann8" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19" repr="living in a dormitory helps students to familiarize themselves with the academic environment of the university" spans="337|447" Premise=""/>
+    <annotation id="ann8" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19" repr="living in a dormitory helps students to familiarize themselves with the academic environment of the university" spans="337|447" Premise=""/>
+    <annotation id="ann8" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19" repr="living in a dormitory helps students to familiarize themselves with the academic environment of the university" spans="337|447" Premise=""/>
+    <annotation id="ann8" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19" repr="living in a dormitory helps students to familiarize themselves with the academic environment of the university" spans="337|447" Premise=""/>
+    <annotation id="ann8" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19" repr="living in a dormitory helps students to familiarize themselves with the academic environment of the university" spans="337|447" Premise=""/>
+    <annotation id="ann8" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19" repr="living in a dormitory helps students to familiarize themselves with the academic environment of the university" spans="337|447" Premise=""/>
+    <annotation id="ann8" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19" repr="living in a dormitory helps students to familiarize themselves with the academic environment of the university" spans="337|447" Premise=""/>
+    <annotation id="ann8" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19" repr="living in a dormitory helps students to familiarize themselves with the academic environment of the university" spans="337|447" Premise=""/>
+    <annotation id="ann8" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19" repr="living in a dormitory helps students to familiarize themselves with the academic environment of the university" spans="337|447" Premise=""/>
+    <annotation id="ann8" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19" repr="living in a dormitory helps students to familiarize themselves with the academic environment of the university" spans="337|447" Premise=""/>
+    <annotation id="ann8" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19" repr="living in a dormitory helps students to familiarize themselves with the academic environment of the university" spans="337|447" Premise=""/>
+    <annotation id="ann8" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19" repr="living in a dormitory helps students to familiarize themselves with the academic environment of the university" spans="337|447" Premise=""/>
+    <annotation id="ann8" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19" repr="living in a dormitory helps students to familiarize themselves with the academic environment of the university" spans="337|447" Premise=""/>
+    <annotation id="ann8" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19" repr="living in a dormitory helps students to familiarize themselves with the academic environment of the university" spans="337|447" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="students can have an opportunity to take part in many kind of extracurricular activities happing around the campus such as attending conversation club, or joining sports club" spans="463|637" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61" repr="Students can also have more chance of interaction with their teachers and classmates" spans="639|723" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61" repr="Students can also have more chance of interaction with their teachers and classmates" spans="639|723" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61" repr="Students can also have more chance of interaction with their teachers and classmates" spans="639|723" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61" repr="Students can also have more chance of interaction with their teachers and classmates" spans="639|723" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61" repr="Students can also have more chance of interaction with their teachers and classmates" spans="639|723" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61" repr="Students can also have more chance of interaction with their teachers and classmates" spans="639|723" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61" repr="Students can also have more chance of interaction with their teachers and classmates" spans="639|723" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61" repr="Students can also have more chance of interaction with their teachers and classmates" spans="639|723" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61" repr="Students can also have more chance of interaction with their teachers and classmates" spans="639|723" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61" repr="Students can also have more chance of interaction with their teachers and classmates" spans="639|723" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61" repr="Students can also have more chance of interaction with their teachers and classmates" spans="639|723" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61" repr="Students can also have more chance of interaction with their teachers and classmates" spans="639|723" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61" repr="Students can also have more chance of interaction with their teachers and classmates" spans="639|723" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97" repr="it is easier for students to get help when facing problem such as if students have problem in solving their math question, they can easily ask for help to their roommates, classmates, or teachers" spans="738|933" Premise=""/>
+    <annotation id="ann10" words="s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107" repr="living in dormitory is always helpful to students" spans="943|992" Claim="" Stance="For" link.supports="ann7 ann6 ann5 ann8"/>
+    <annotation id="ann10" words="s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107" repr="living in dormitory is always helpful to students" spans="943|992" Claim="" Stance="For" link.supports="ann7 ann6 ann5 ann8"/>
+    <annotation id="ann10" words="s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107" repr="living in dormitory is always helpful to students" spans="943|992" Claim="" Stance="For" link.supports="ann7 ann6 ann5 ann8"/>
+    <annotation id="ann10" words="s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107" repr="living in dormitory is always helpful to students" spans="943|992" Claim="" Stance="For" link.supports="ann7 ann6 ann5 ann8"/>
+    <annotation id="ann10" words="s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107" repr="living in dormitory is always helpful to students" spans="943|992" Claim="" Stance="For" link.supports="ann7 ann6 ann5 ann8"/>
+    <annotation id="ann10" words="s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107" repr="living in dormitory is always helpful to students" spans="943|992" Claim="" Stance="For" link.supports="ann7 ann6 ann5 ann8"/>
+    <annotation id="ann10" words="s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107" repr="living in dormitory is always helpful to students" spans="943|992" Claim="" Stance="For" link.supports="ann7 ann6 ann5 ann8"/>
+    <annotation id="ann10" words="s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107" repr="living in dormitory is always helpful to students" spans="943|992" Claim="" Stance="For" link.supports="ann7 ann6 ann5 ann8"/>
+    <annotation id="ann16" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="living off campus prepares students for the real life" spans="1014|1067" Claim="" Stance="For" link.supports="ann11 ann12 ann14 ann13 ann15"/>
+    <annotation id="ann16" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="living off campus prepares students for the real life" spans="1014|1067" Claim="" Stance="For" link.supports="ann11 ann12 ann14 ann13 ann15"/>
+    <annotation id="ann16" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="living off campus prepares students for the real life" spans="1014|1067" Claim="" Stance="For" link.supports="ann11 ann12 ann14 ann13 ann15"/>
+    <annotation id="ann16" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="living off campus prepares students for the real life" spans="1014|1067" Claim="" Stance="For" link.supports="ann11 ann12 ann14 ann13 ann15"/>
+    <annotation id="ann16" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="living off campus prepares students for the real life" spans="1014|1067" Claim="" Stance="For" link.supports="ann11 ann12 ann14 ann13 ann15"/>
+    <annotation id="ann16" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="living off campus prepares students for the real life" spans="1014|1067" Claim="" Stance="For" link.supports="ann11 ann12 ann14 ann13 ann15"/>
+    <annotation id="ann16" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="living off campus prepares students for the real life" spans="1014|1067" Claim="" Stance="For" link.supports="ann11 ann12 ann14 ann13 ann15"/>
+    <annotation id="ann16" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="living off campus prepares students for the real life" spans="1014|1067" Claim="" Stance="For" link.supports="ann11 ann12 ann14 ann13 ann15"/>
+    <annotation id="ann16" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="living off campus prepares students for the real life" spans="1014|1067" Claim="" Stance="For" link.supports="ann11 ann12 ann14 ann13 ann15"/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann11" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35" repr="students can learn many new things such as how to become responsible, independent, punctual, co-operative compared to living in university dormitories" spans="1082|1232" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann12" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56" repr="They are responsible to take care of everything including paying their apartment rent on time, and dealing with the utility bills" spans="1234|1363" Premise=""/>
+    <annotation id="ann13" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73" repr="students also have to focus on their study, and try to maintain their grades higher" spans="1378|1461" Premise=""/>
+    <annotation id="ann13" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73" repr="students also have to focus on their study, and try to maintain their grades higher" spans="1378|1461" Premise=""/>
+    <annotation id="ann13" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73" repr="students also have to focus on their study, and try to maintain their grades higher" spans="1378|1461" Premise=""/>
+    <annotation id="ann13" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73" repr="students also have to focus on their study, and try to maintain their grades higher" spans="1378|1461" Premise=""/>
+    <annotation id="ann13" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73" repr="students also have to focus on their study, and try to maintain their grades higher" spans="1378|1461" Premise=""/>
+    <annotation id="ann13" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73" repr="students also have to focus on their study, and try to maintain their grades higher" spans="1378|1461" Premise=""/>
+    <annotation id="ann13" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73" repr="students also have to focus on their study, and try to maintain their grades higher" spans="1378|1461" Premise=""/>
+    <annotation id="ann13" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73" repr="students also have to focus on their study, and try to maintain their grades higher" spans="1378|1461" Premise=""/>
+    <annotation id="ann13" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73" repr="students also have to focus on their study, and try to maintain their grades higher" spans="1378|1461" Premise=""/>
+    <annotation id="ann13" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73" repr="students also have to focus on their study, and try to maintain their grades higher" spans="1378|1461" Premise=""/>
+    <annotation id="ann13" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73" repr="students also have to focus on their study, and try to maintain their grades higher" spans="1378|1461" Premise=""/>
+    <annotation id="ann13" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73" repr="students also have to focus on their study, and try to maintain their grades higher" spans="1378|1461" Premise=""/>
+    <annotation id="ann13" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73" repr="students also have to focus on their study, and try to maintain their grades higher" spans="1378|1461" Premise=""/>
+    <annotation id="ann13" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73" repr="students also have to focus on their study, and try to maintain their grades higher" spans="1378|1461" Premise=""/>
+    <annotation id="ann13" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73" repr="students also have to focus on their study, and try to maintain their grades higher" spans="1378|1461" Premise=""/>
+    <annotation id="ann14" words="s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="students also have a chance to know about the community around them" spans="1476|1543" Premise=""/>
+    <annotation id="ann14" words="s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="students also have a chance to know about the community around them" spans="1476|1543" Premise=""/>
+    <annotation id="ann14" words="s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="students also have a chance to know about the community around them" spans="1476|1543" Premise=""/>
+    <annotation id="ann14" words="s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="students also have a chance to know about the community around them" spans="1476|1543" Premise=""/>
+    <annotation id="ann14" words="s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="students also have a chance to know about the community around them" spans="1476|1543" Premise=""/>
+    <annotation id="ann14" words="s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="students also have a chance to know about the community around them" spans="1476|1543" Premise=""/>
+    <annotation id="ann14" words="s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="students also have a chance to know about the community around them" spans="1476|1543" Premise=""/>
+    <annotation id="ann14" words="s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="students also have a chance to know about the community around them" spans="1476|1543" Premise=""/>
+    <annotation id="ann14" words="s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="students also have a chance to know about the community around them" spans="1476|1543" Premise=""/>
+    <annotation id="ann14" words="s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="students also have a chance to know about the community around them" spans="1476|1543" Premise=""/>
+    <annotation id="ann14" words="s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="students also have a chance to know about the community around them" spans="1476|1543" Premise=""/>
+    <annotation id="ann14" words="s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="students also have a chance to know about the community around them" spans="1476|1543" Premise=""/>
+    <annotation id="ann15" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101" repr="Interacting with the people, and socializing with them prepares students for the life after graduation" spans="1545|1647" Premise=""/>
+    <annotation id="ann15" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101" repr="Interacting with the people, and socializing with them prepares students for the life after graduation" spans="1545|1647" Premise=""/>
+    <annotation id="ann15" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101" repr="Interacting with the people, and socializing with them prepares students for the life after graduation" spans="1545|1647" Premise=""/>
+    <annotation id="ann15" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101" repr="Interacting with the people, and socializing with them prepares students for the life after graduation" spans="1545|1647" Premise=""/>
+    <annotation id="ann15" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101" repr="Interacting with the people, and socializing with them prepares students for the life after graduation" spans="1545|1647" Premise=""/>
+    <annotation id="ann15" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101" repr="Interacting with the people, and socializing with them prepares students for the life after graduation" spans="1545|1647" Premise=""/>
+    <annotation id="ann15" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101" repr="Interacting with the people, and socializing with them prepares students for the life after graduation" spans="1545|1647" Premise=""/>
+    <annotation id="ann15" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101" repr="Interacting with the people, and socializing with them prepares students for the life after graduation" spans="1545|1647" Premise=""/>
+    <annotation id="ann15" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101" repr="Interacting with the people, and socializing with them prepares students for the life after graduation" spans="1545|1647" Premise=""/>
+    <annotation id="ann15" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101" repr="Interacting with the people, and socializing with them prepares students for the life after graduation" spans="1545|1647" Premise=""/>
+    <annotation id="ann15" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101" repr="Interacting with the people, and socializing with them prepares students for the life after graduation" spans="1545|1647" Premise=""/>
+    <annotation id="ann15" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101" repr="Interacting with the people, and socializing with them prepares students for the life after graduation" spans="1545|1647" Premise=""/>
+    <annotation id="ann15" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101" repr="Interacting with the people, and socializing with them prepares students for the life after graduation" spans="1545|1647" Premise=""/>
+    <annotation id="ann15" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101" repr="Interacting with the people, and socializing with them prepares students for the life after graduation" spans="1545|1647" Premise=""/>
+    <annotation id="ann15" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101" repr="Interacting with the people, and socializing with them prepares students for the life after graduation" spans="1545|1647" Premise=""/>
+    <annotation id="ann9" words="s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="both living accommodation have its own benefits" spans="1770|1817" MajorClaim=""/>
+    <annotation id="ann9" words="s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="both living accommodation have its own benefits" spans="1770|1817" MajorClaim=""/>
+    <annotation id="ann9" words="s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="both living accommodation have its own benefits" spans="1770|1817" MajorClaim=""/>
+    <annotation id="ann9" words="s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="both living accommodation have its own benefits" spans="1770|1817" MajorClaim=""/>
+    <annotation id="ann9" words="s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="both living accommodation have its own benefits" spans="1770|1817" MajorClaim=""/>
+    <annotation id="ann9" words="s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="both living accommodation have its own benefits" spans="1770|1817" MajorClaim=""/>
+    <annotation id="ann9" words="s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="both living accommodation have its own benefits" spans="1770|1817" MajorClaim=""/>
+    <annotation id="ann3" words="s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="I would definitely choose the second option: living in an apartment" spans="1840|1907" MajorClaim=""/>
+    <annotation id="ann3" words="s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="I would definitely choose the second option: living in an apartment" spans="1840|1907" MajorClaim=""/>
+    <annotation id="ann3" words="s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="I would definitely choose the second option: living in an apartment" spans="1840|1907" MajorClaim=""/>
+    <annotation id="ann3" words="s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="I would definitely choose the second option: living in an apartment" spans="1840|1907" MajorClaim=""/>
+    <annotation id="ann3" words="s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="I would definitely choose the second option: living in an apartment" spans="1840|1907" MajorClaim=""/>
+    <annotation id="ann3" words="s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="I would definitely choose the second option: living in an apartment" spans="1840|1907" MajorClaim=""/>
+    <annotation id="ann3" words="s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="I would definitely choose the second option: living in an apartment" spans="1840|1907" MajorClaim=""/>
+    <annotation id="ann3" words="s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="I would definitely choose the second option: living in an apartment" spans="1840|1907" MajorClaim=""/>
+    <annotation id="ann3" words="s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="I would definitely choose the second option: living in an apartment" spans="1840|1907" MajorClaim=""/>
+    <annotation id="ann3" words="s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="I would definitely choose the second option: living in an apartment" spans="1840|1907" MajorClaim=""/>
+    <annotation id="ann3" words="s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="I would definitely choose the second option: living in an apartment" spans="1840|1907" MajorClaim=""/>
+    <annotation id="ann4" words="s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59" repr="it teaches me everything that I certainly wants to learn in my life" spans="1922|1989" Claim="" Stance="For" link.supports="ann2"/>
+    <annotation id="ann4" words="s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59" repr="it teaches me everything that I certainly wants to learn in my life" spans="1922|1989" Claim="" Stance="For" link.supports="ann2"/>
+    <annotation id="ann4" words="s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59" repr="it teaches me everything that I certainly wants to learn in my life" spans="1922|1989" Claim="" Stance="For" link.supports="ann2"/>
+    <annotation id="ann4" words="s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59" repr="it teaches me everything that I certainly wants to learn in my life" spans="1922|1989" Claim="" Stance="For" link.supports="ann2"/>
+    <annotation id="ann4" words="s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59" repr="it teaches me everything that I certainly wants to learn in my life" spans="1922|1989" Claim="" Stance="For" link.supports="ann2"/>
+    <annotation id="ann4" words="s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59" repr="it teaches me everything that I certainly wants to learn in my life" spans="1922|1989" Claim="" Stance="For" link.supports="ann2"/>
+    <annotation id="ann4" words="s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59" repr="it teaches me everything that I certainly wants to learn in my life" spans="1922|1989" Claim="" Stance="For" link.supports="ann2"/>
+    <annotation id="ann4" words="s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59" repr="it teaches me everything that I certainly wants to learn in my life" spans="1922|1989" Claim="" Stance="For" link.supports="ann2"/>
+    <annotation id="ann4" words="s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59" repr="it teaches me everything that I certainly wants to learn in my life" spans="1922|1989" Claim="" Stance="For" link.supports="ann2"/>
+    <annotation id="ann4" words="s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59" repr="it teaches me everything that I certainly wants to learn in my life" spans="1922|1989" Claim="" Stance="For" link.supports="ann2"/>
+    <annotation id="ann4" words="s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59" repr="it teaches me everything that I certainly wants to learn in my life" spans="1922|1989" Claim="" Stance="For" link.supports="ann2"/>
+    <annotation id="ann4" words="s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59" repr="it teaches me everything that I certainly wants to learn in my life" spans="1922|1989" Claim="" Stance="For" link.supports="ann2"/>
+    <annotation id="ann4" words="s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59" repr="it teaches me everything that I certainly wants to learn in my life" spans="1922|1989" Claim="" Stance="For" link.supports="ann2"/>
+    <annotation id="ann2" words="s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72" repr="learning all those characteristics would really help me in leading successful life" spans="1998|2080" Premise=""/>
+    <annotation id="ann2" words="s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72" repr="learning all those characteristics would really help me in leading successful life" spans="1998|2080" Premise=""/>
+    <annotation id="ann2" words="s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72" repr="learning all those characteristics would really help me in leading successful life" spans="1998|2080" Premise=""/>
+    <annotation id="ann2" words="s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72" repr="learning all those characteristics would really help me in leading successful life" spans="1998|2080" Premise=""/>
+    <annotation id="ann2" words="s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72" repr="learning all those characteristics would really help me in leading successful life" spans="1998|2080" Premise=""/>
+    <annotation id="ann2" words="s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72" repr="learning all those characteristics would really help me in leading successful life" spans="1998|2080" Premise=""/>
+    <annotation id="ann2" words="s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72" repr="learning all those characteristics would really help me in leading successful life" spans="1998|2080" Premise=""/>
+    <annotation id="ann2" words="s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72" repr="learning all those characteristics would really help me in leading successful life" spans="1998|2080" Premise=""/>
+    <annotation id="ann2" words="s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72" repr="learning all those characteristics would really help me in leading successful life" spans="1998|2080" Premise=""/>
+    <annotation id="ann2" words="s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72" repr="learning all those characteristics would really help me in leading successful life" spans="1998|2080" Premise=""/>
+    <annotation id="ann2" words="s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72" repr="learning all those characteristics would really help me in leading successful life" spans="1998|2080" Premise=""/>
+    <annotation id="ann2" words="s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72" repr="learning all those characteristics would really help me in leading successful life" spans="1998|2080" Premise=""/>
+  </annotations>
+</document>

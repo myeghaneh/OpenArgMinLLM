@@ -1,0 +1,538 @@
+<document source="essay055">
+  <sentences>
+    <sentence id="s.0" start="0" end="64">
+      <word start="0" end="6" id="s.0.w.0">Should</word>
+      <word start="7" end="16" id="s.0.w.1">teenagers</word>
+      <word start="17" end="22" id="s.0.w.2">learn</word>
+      <word start="23" end="26" id="s.0.w.3">all</word>
+      <word start="27" end="33" id="s.0.w.4">school</word>
+      <word start="34" end="48" id="s.0.w.5">subjects/focus</word>
+      <word start="49" end="51" id="s.0.w.6">on</word>
+      <word start="52" end="55" id="s.0.w.7">one</word>
+      <word start="56" end="63" id="s.0.w.8">subject</word>
+    </sentence>
+    <sentence id="s.1" start="64" end="65"/>
+    <sentence id="s.2" start="65" end="475">
+      <word start="65" end="75" id="s.2.w.0">Presently,</word>
+      <word start="76" end="78" id="s.2.w.1">it</word>
+      <word start="79" end="81" id="s.2.w.2">is</word>
+      <word start="82" end="90" id="s.2.w.3">commonly</word>
+      <word start="91" end="99" id="s.2.w.4">accepted</word>
+      <word start="100" end="104" id="s.2.w.5">that</word>
+      <word start="105" end="113" id="s.2.w.6">students</word>
+      <word start="114" end="118" id="s.2.w.7">have</word>
+      <word start="119" end="121" id="s.2.w.8">to</word>
+      <word start="122" end="127" id="s.2.w.9">learn</word>
+      <word start="128" end="132" id="s.2.w.10">over</word>
+      <word start="133" end="138" id="s.2.w.11">eight</word>
+      <word start="139" end="147" id="s.2.w.12">subjects</word>
+      <word start="148" end="150" id="s.2.w.13">in</word>
+      <word start="151" end="158" id="s.2.w.14">school.</word>
+      <word start="159" end="165" id="s.2.w.15">Public</word>
+      <word start="166" end="172" id="s.2.w.16">retain</word>
+      <word start="173" end="182" id="s.2.w.17">differing</word>
+      <word start="183" end="188" id="s.2.w.18">views</word>
+      <word start="189" end="191" id="s.2.w.19">on</word>
+      <word start="192" end="199" id="s.2.w.20">whether</word>
+      <word start="200" end="202" id="s.2.w.21">to</word>
+      <word start="203" end="208" id="s.2.w.22">teach</word>
+      <word start="209" end="217" id="s.2.w.23">students</word>
+      <word start="218" end="221" id="s.2.w.24">all</word>
+      <word start="222" end="230" id="s.2.w.25">subjects</word>
+      <word start="231" end="233" id="s.2.w.26">or</word>
+      <word start="234" end="238" id="s.2.w.27">just</word>
+      <word start="239" end="244" id="s.2.w.28">focus</word>
+      <word start="245" end="247" id="s.2.w.29">on</word>
+      <word start="248" end="251" id="s.2.w.30">one</word>
+      <word start="252" end="260" id="s.2.w.31">subject.</word>
+      <word start="261" end="265" id="s.2.w.32">Some</word>
+      <word start="266" end="273" id="s.2.w.33">parents</word>
+      <word start="274" end="277" id="s.2.w.34">are</word>
+      <word start="278" end="287" id="s.2.w.35">satisfied</word>
+      <word start="288" end="292" id="s.2.w.36">with</word>
+      <word start="293" end="296" id="s.2.w.37">the</word>
+      <word start="297" end="301" id="s.2.w.38">full</word>
+      <word start="302" end="307" id="s.2.w.39">class</word>
+      <word start="308" end="316" id="s.2.w.40">schedule</word>
+      <word start="317" end="319" id="s.2.w.41">of</word>
+      <word start="320" end="325" id="s.2.w.42">their</word>
+      <word start="326" end="335" id="s.2.w.43">children.</word>
+      <word start="336" end="342" id="s.2.w.44">While,</word>
+      <word start="343" end="349" id="s.2.w.45">others</word>
+      <word start="350" end="355" id="s.2.w.46">claim</word>
+      <word start="356" end="360" id="s.2.w.47">that</word>
+      <word start="361" end="369" id="s.2.w.48">studying</word>
+      <word start="370" end="374" id="s.2.w.49">only</word>
+      <word start="375" end="378" id="s.2.w.50">one</word>
+      <word start="379" end="386" id="s.2.w.51">subject</word>
+      <word start="387" end="389" id="s.2.w.52">is</word>
+      <word start="390" end="394" id="s.2.w.53">more</word>
+      <word start="395" end="405" id="s.2.w.54">effective.</word>
+      <word start="406" end="412" id="s.2.w.55">Before</word>
+      <word start="413" end="422" id="s.2.w.56">rendering</word>
+      <word start="423" end="425" id="s.2.w.57">my</word>
+      <word start="426" end="429" id="s.2.w.58">own</word>
+      <word start="430" end="438" id="s.2.w.59">opinion,</word>
+      <word start="439" end="440" id="s.2.w.60">I</word>
+      <word start="441" end="445" id="s.2.w.61">will</word>
+      <word start="446" end="453" id="s.2.w.62">explore</word>
+      <word start="454" end="459" id="s.2.w.63">sides</word>
+      <word start="460" end="462" id="s.2.w.64">of</word>
+      <word start="463" end="467" id="s.2.w.65">this</word>
+      <word start="468" end="474" id="s.2.w.66">topic.</word>
+    </sentence>
+    <sentence id="s.3" start="475" end="1179">
+      <word start="475" end="478" id="s.3.w.0">The</word>
+      <word start="479" end="487" id="s.3.w.1">benefits</word>
+      <word start="488" end="490" id="s.3.w.2">of</word>
+      <word start="491" end="499" id="s.3.w.3">teaching</word>
+      <word start="500" end="508" id="s.3.w.4">students</word>
+      <word start="509" end="518" id="s.3.w.5">different</word>
+      <word start="519" end="524" id="s.3.w.6">units</word>
+      <word start="525" end="528" id="s.3.w.7">are</word>
+      <word start="529" end="535" id="s.3.w.8">easily</word>
+      <word start="536" end="547" id="s.3.w.9">recognized.</word>
+      <word start="548" end="550" id="s.3.w.10">In</word>
+      <word start="551" end="554" id="s.3.w.11">the</word>
+      <word start="555" end="560" id="s.3.w.12">first</word>
+      <word start="561" end="567" id="s.3.w.13">place,</word>
+      <word start="568" end="572" id="s.3.w.14">with</word>
+      <word start="573" end="577" id="s.3.w.15">some</word>
+      <word start="578" end="583" id="s.3.w.16">basic</word>
+      <word start="584" end="593" id="s.3.w.17">knowledge</word>
+      <word start="594" end="596" id="s.3.w.18">of</word>
+      <word start="597" end="604" id="s.3.w.19">diverse</word>
+      <word start="605" end="612" id="s.3.w.20">fields,</word>
+      <word start="613" end="621" id="s.3.w.21">students</word>
+      <word start="622" end="626" id="s.3.w.22">have</word>
+      <word start="627" end="631" id="s.3.w.23">more</word>
+      <word start="632" end="639" id="s.3.w.24">options</word>
+      <word start="640" end="642" id="s.3.w.25">in</word>
+      <word start="643" end="651" id="s.3.w.26">choosing</word>
+      <word start="652" end="663" id="s.3.w.27">specialized</word>
+      <word start="664" end="669" id="s.3.w.28">areas</word>
+      <word start="670" end="672" id="s.3.w.29">or</word>
+      <word start="673" end="677" id="s.3.w.30">jobs</word>
+      <word start="678" end="680" id="s.3.w.31">in</word>
+      <word start="681" end="684" id="s.3.w.32">the</word>
+      <word start="685" end="692" id="s.3.w.33">future.</word>
+      <word start="693" end="702" id="s.3.w.34">Teenagers</word>
+      <word start="703" end="706" id="s.3.w.35">are</word>
+      <word start="707" end="712" id="s.3.w.36">still</word>
+      <word start="713" end="716" id="s.3.w.37">too</word>
+      <word start="717" end="722" id="s.3.w.38">young</word>
+      <word start="723" end="726" id="s.3.w.39">and</word>
+      <word start="727" end="735" id="s.3.w.40">immature</word>
+      <word start="736" end="738" id="s.3.w.41">to</word>
+      <word start="739" end="745" id="s.3.w.42">decide</word>
+      <word start="746" end="750" id="s.3.w.43">what</word>
+      <word start="751" end="755" id="s.3.w.44">they</word>
+      <word start="756" end="759" id="s.3.w.45">are</word>
+      <word start="760" end="765" id="s.3.w.46">going</word>
+      <word start="766" end="768" id="s.3.w.47">to</word>
+      <word start="769" end="778" id="s.3.w.48">dedicate.</word>
+      <word start="779" end="781" id="s.3.w.49">In</word>
+      <word start="782" end="791" id="s.3.w.50">students'</word>
+      <word start="792" end="797" id="s.3.w.51">point</word>
+      <word start="798" end="800" id="s.3.w.52">of</word>
+      <word start="801" end="806" id="s.3.w.53">view,</word>
+      <word start="807" end="810" id="s.3.w.54">the</word>
+      <word start="811" end="822" id="s.3.w.55">combination</word>
+      <word start="823" end="825" id="s.3.w.56">of</word>
+      <word start="826" end="835" id="s.3.w.57">difficult</word>
+      <word start="836" end="839" id="s.3.w.58">and</word>
+      <word start="840" end="844" id="s.3.w.59">easy</word>
+      <word start="845" end="853" id="s.3.w.60">subjects</word>
+      <word start="854" end="862" id="s.3.w.61">balances</word>
+      <word start="863" end="868" id="s.3.w.62">their</word>
+      <word start="869" end="879" id="s.3.w.63">schoolwork</word>
+      <word start="880" end="886" id="s.3.w.64">stress</word>
+      <word start="887" end="890" id="s.3.w.65">and</word>
+      <word start="891" end="898" id="s.3.w.66">fosters</word>
+      <word start="899" end="904" id="s.3.w.67">their</word>
+      <word start="905" end="915" id="s.3.w.68">enthusiasm</word>
+      <word start="916" end="918" id="s.3.w.69">on</word>
+      <word start="919" end="927" id="s.3.w.70">classes.</word>
+      <word start="928" end="936" id="s.3.w.71">However,</word>
+      <word start="937" end="942" id="s.3.w.72">still</word>
+      <word start="943" end="947" id="s.3.w.73">many</word>
+      <word start="948" end="957" id="s.3.w.74">teenagers</word>
+      <word start="958" end="964" id="s.3.w.75">cannot</word>
+      <word start="965" end="970" id="s.3.w.76">enjoy</word>
+      <word start="971" end="974" id="s.3.w.77">the</word>
+      <word start="975" end="984" id="s.3.w.78">variation</word>
+      <word start="985" end="987" id="s.3.w.79">of</word>
+      <word start="988" end="991" id="s.3.w.80">the</word>
+      <word start="992" end="1003" id="s.3.w.81">curriculum,</word>
+      <word start="1004" end="1012" id="s.3.w.82">instead,</word>
+      <word start="1013" end="1017" id="s.3.w.83">they</word>
+      <word start="1018" end="1022" id="s.3.w.84">feel</word>
+      <word start="1023" end="1027" id="s.3.w.85">more</word>
+      <word start="1028" end="1037" id="s.3.w.86">stressful</word>
+      <word start="1038" end="1042" id="s.3.w.87">with</word>
+      <word start="1043" end="1045" id="s.3.w.88">so</word>
+      <word start="1046" end="1050" id="s.3.w.89">much</word>
+      <word start="1051" end="1059" id="s.3.w.90">homework</word>
+      <word start="1060" end="1063" id="s.3.w.91">and</word>
+      <word start="1064" end="1069" id="s.3.w.92">exams</word>
+      <word start="1070" end="1072" id="s.3.w.93">to</word>
+      <word start="1073" end="1075" id="s.3.w.94">be</word>
+      <word start="1076" end="1081" id="s.3.w.95">done.</word>
+      <word start="1082" end="1090" id="s.3.w.96">Besides,</word>
+      <word start="1091" end="1095" id="s.3.w.97">most</word>
+      <word start="1096" end="1104" id="s.3.w.98">students</word>
+      <word start="1105" end="1111" id="s.3.w.99">regard</word>
+      <word start="1112" end="1115" id="s.3.w.100">the</word>
+      <word start="1116" end="1121" id="s.3.w.101">extra</word>
+      <word start="1122" end="1131" id="s.3.w.102">knowledge</word>
+      <word start="1132" end="1139" id="s.3.w.103">useless</word>
+      <word start="1140" end="1143" id="s.3.w.104">and</word>
+      <word start="1144" end="1155" id="s.3.w.105">impractical</word>
+      <word start="1156" end="1159" id="s.3.w.106">for</word>
+      <word start="1160" end="1165" id="s.3.w.107">their</word>
+      <word start="1166" end="1172" id="s.3.w.108">future</word>
+      <word start="1173" end="1178" id="s.3.w.109">jobs.</word>
+    </sentence>
+    <sentence id="s.4" start="1179" end="1805">
+      <word start="1179" end="1184" id="s.4.w.0">Those</word>
+      <word start="1185" end="1188" id="s.4.w.1">who</word>
+      <word start="1189" end="1197" id="s.4.w.2">advocate</word>
+      <word start="1198" end="1206" id="s.4.w.3">focusing</word>
+      <word start="1207" end="1209" id="s.4.w.4">on</word>
+      <word start="1210" end="1213" id="s.4.w.5">one</word>
+      <word start="1214" end="1221" id="s.4.w.6">subject</word>
+      <word start="1222" end="1229" id="s.4.w.7">believe</word>
+      <word start="1230" end="1234" id="s.4.w.8">that</word>
+      <word start="1235" end="1239" id="s.4.w.9">this</word>
+      <word start="1240" end="1249" id="s.4.w.10">education</word>
+      <word start="1250" end="1255" id="s.4.w.11">model</word>
+      <word start="1256" end="1259" id="s.4.w.12">can</word>
+      <word start="1260" end="1269" id="s.4.w.13">cultivate</word>
+      <word start="1270" end="1274" id="s.4.w.14">more</word>
+      <word start="1275" end="1282" id="s.4.w.15">talents</word>
+      <word start="1283" end="1286" id="s.4.w.16">who</word>
+      <word start="1287" end="1298" id="s.4.w.17">specialized</word>
+      <word start="1299" end="1301" id="s.4.w.18">in</word>
+      <word start="1302" end="1311" id="s.4.w.19">different</word>
+      <word start="1312" end="1317" id="s.4.w.20">areas</word>
+      <word start="1318" end="1321" id="s.4.w.21">and</word>
+      <word start="1322" end="1330" id="s.4.w.22">increase</word>
+      <word start="1331" end="1339" id="s.4.w.23">studying</word>
+      <word start="1340" end="1354" id="s.4.w.24">effectiveness.</word>
+      <word start="1355" end="1359" id="s.4.w.25">This</word>
+      <word start="1360" end="1362" id="s.4.w.26">is</word>
+      <word start="1363" end="1371" id="s.4.w.27">probably</word>
+      <word start="1372" end="1379" id="s.4.w.28">because</word>
+      <word start="1380" end="1388" id="s.4.w.29">students</word>
+      <word start="1389" end="1392" id="s.4.w.30">can</word>
+      <word start="1393" end="1399" id="s.4.w.31">devote</word>
+      <word start="1400" end="1404" id="s.4.w.32">more</word>
+      <word start="1405" end="1409" id="s.4.w.33">time</word>
+      <word start="1410" end="1413" id="s.4.w.34">and</word>
+      <word start="1414" end="1421" id="s.4.w.35">efforts</word>
+      <word start="1422" end="1424" id="s.4.w.36">in</word>
+      <word start="1425" end="1428" id="s.4.w.37">one</word>
+      <word start="1429" end="1436" id="s.4.w.38">subject</word>
+      <word start="1437" end="1440" id="s.4.w.39">and</word>
+      <word start="1441" end="1447" id="s.4.w.40">reduce</word>
+      <word start="1448" end="1456" id="s.4.w.41">pressure</word>
+      <word start="1457" end="1461" id="s.4.w.42">from</word>
+      <word start="1462" end="1467" id="s.4.w.43">other</word>
+      <word start="1468" end="1477" id="s.4.w.44">subjects.</word>
+      <word start="1478" end="1486" id="s.4.w.45">However,</word>
+      <word start="1487" end="1490" id="s.4.w.46">the</word>
+      <word start="1491" end="1500" id="s.4.w.47">drawbacks</word>
+      <word start="1501" end="1503" id="s.4.w.48">of</word>
+      <word start="1504" end="1508" id="s.4.w.49">this</word>
+      <word start="1509" end="1517" id="s.4.w.50">teaching</word>
+      <word start="1518" end="1524" id="s.4.w.51">method</word>
+      <word start="1525" end="1531" id="s.4.w.52">cannot</word>
+      <word start="1532" end="1534" id="s.4.w.53">be</word>
+      <word start="1535" end="1545" id="s.4.w.54">neglected.</word>
+      <word start="1546" end="1550" id="s.4.w.55">Most</word>
+      <word start="1551" end="1563" id="s.4.w.56">importantly,</word>
+      <word start="1564" end="1569" id="s.4.w.57">under</word>
+      <word start="1570" end="1574" id="s.4.w.58">such</word>
+      <word start="1575" end="1590" id="s.4.w.59">target-oriented</word>
+      <word start="1591" end="1600" id="s.4.w.60">education</word>
+      <word start="1601" end="1613" id="s.4.w.61">environment,</word>
+      <word start="1614" end="1623" id="s.4.w.62">teenagers</word>
+      <word start="1624" end="1627" id="s.4.w.63">may</word>
+      <word start="1628" end="1630" id="s.4.w.64">be</word>
+      <word start="1631" end="1635" id="s.4.w.65">hard</word>
+      <word start="1636" end="1638" id="s.4.w.66">to</word>
+      <word start="1639" end="1645" id="s.4.w.67">regret</word>
+      <word start="1646" end="1651" id="s.4.w.68">their</word>
+      <word start="1652" end="1660" id="s.4.w.69">original</word>
+      <word start="1661" end="1667" id="s.4.w.70">choice</word>
+      <word start="1668" end="1671" id="s.4.w.71">and</word>
+      <word start="1672" end="1678" id="s.4.w.72">change</word>
+      <word start="1679" end="1684" id="s.4.w.73">their</word>
+      <word start="1685" end="1696" id="s.4.w.74">specialized</word>
+      <word start="1697" end="1702" id="s.4.w.75">field</word>
+      <word start="1703" end="1705" id="s.4.w.76">in</word>
+      <word start="1706" end="1711" id="s.4.w.77">their</word>
+      <word start="1712" end="1719" id="s.4.w.78">further</word>
+      <word start="1720" end="1726" id="s.4.w.79">study.</word>
+      <word start="1727" end="1736" id="s.4.w.80">Moreover,</word>
+      <word start="1737" end="1740" id="s.4.w.81">the</word>
+      <word start="1741" end="1749" id="s.4.w.82">dullness</word>
+      <word start="1750" end="1752" id="s.4.w.83">of</word>
+      <word start="1753" end="1759" id="s.4.w.84">course</word>
+      <word start="1760" end="1763" id="s.4.w.85">may</word>
+      <word start="1764" end="1770" id="s.4.w.86">deeply</word>
+      <word start="1771" end="1780" id="s.4.w.87">influence</word>
+      <word start="1781" end="1786" id="s.4.w.88">their</word>
+      <word start="1787" end="1794" id="s.4.w.89">passion</word>
+      <word start="1795" end="1797" id="s.4.w.90">on</word>
+      <word start="1798" end="1804" id="s.4.w.91">study.</word>
+    </sentence>
+    <sentence id="s.5" start="1805" end="2057">
+      <word start="1805" end="1807" id="s.5.w.0">It</word>
+      <word start="1808" end="1810" id="s.5.w.1">is</word>
+      <word start="1811" end="1821" id="s.5.w.2">undeniable</word>
+      <word start="1822" end="1826" id="s.5.w.3">that</word>
+      <word start="1827" end="1840" id="s.5.w.4">concentrating</word>
+      <word start="1841" end="1843" id="s.5.w.5">on</word>
+      <word start="1844" end="1847" id="s.5.w.6">one</word>
+      <word start="1848" end="1855" id="s.5.w.7">subject</word>
+      <word start="1856" end="1859" id="s.5.w.8">can</word>
+      <word start="1860" end="1866" id="s.5.w.9">reduce</word>
+      <word start="1867" end="1876" id="s.5.w.10">students'</word>
+      <word start="1877" end="1885" id="s.5.w.11">pressure</word>
+      <word start="1886" end="1889" id="s.5.w.12">and</word>
+      <word start="1890" end="1896" id="s.5.w.13">foster</word>
+      <word start="1897" end="1900" id="s.5.w.14">the</word>
+      <word start="1901" end="1914" id="s.5.w.15">effectiveness</word>
+      <word start="1915" end="1917" id="s.5.w.16">in</word>
+      <word start="1918" end="1926" id="s.5.w.17">training</word>
+      <word start="1927" end="1935" id="s.5.w.18">talents,</word>
+      <word start="1936" end="1941" id="s.5.w.19">while</word>
+      <word start="1942" end="1945" id="s.5.w.20">its</word>
+      <word start="1946" end="1956" id="s.5.w.21">shortfalls</word>
+      <word start="1957" end="1960" id="s.5.w.22">are</word>
+      <word start="1961" end="1963" id="s.5.w.23">so</word>
+      <word start="1964" end="1969" id="s.5.w.24">vital</word>
+      <word start="1970" end="1972" id="s.5.w.25">to</word>
+      <word start="1973" end="1982" id="s.5.w.26">students'</word>
+      <word start="1983" end="1990" id="s.5.w.27">future.</word>
+      <word start="1991" end="2001" id="s.5.w.28">Therefore,</word>
+      <word start="2002" end="2003" id="s.5.w.29">I</word>
+      <word start="2004" end="2006" id="s.5.w.30">do</word>
+      <word start="2007" end="2014" id="s.5.w.31">support</word>
+      <word start="2015" end="2018" id="s.5.w.32">the</word>
+      <word start="2019" end="2023" id="s.5.w.33">view</word>
+      <word start="2024" end="2026" id="s.5.w.34">of</word>
+      <word start="2027" end="2035" id="s.5.w.35">learning</word>
+      <word start="2036" end="2039" id="s.5.w.36">all</word>
+      <word start="2040" end="2046" id="s.5.w.37">school</word>
+      <word start="2047" end="2056" id="s.5.w.38">subjects.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann3" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="The benefits of teaching students different units are easily recognized" spans="475|546" Claim="" Stance="For" link.supports="ann4 ann5 ann6" link.attacks="ann7 ann8"/>
+    <annotation id="ann3" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="The benefits of teaching students different units are easily recognized" spans="475|546" Claim="" Stance="For" link.supports="ann4 ann5 ann6" link.attacks="ann7 ann8"/>
+    <annotation id="ann3" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="The benefits of teaching students different units are easily recognized" spans="475|546" Claim="" Stance="For" link.supports="ann4 ann5 ann6" link.attacks="ann7 ann8"/>
+    <annotation id="ann3" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="The benefits of teaching students different units are easily recognized" spans="475|546" Claim="" Stance="For" link.supports="ann4 ann5 ann6" link.attacks="ann7 ann8"/>
+    <annotation id="ann3" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="The benefits of teaching students different units are easily recognized" spans="475|546" Claim="" Stance="For" link.supports="ann4 ann5 ann6" link.attacks="ann7 ann8"/>
+    <annotation id="ann3" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="The benefits of teaching students different units are easily recognized" spans="475|546" Claim="" Stance="For" link.supports="ann4 ann5 ann6" link.attacks="ann7 ann8"/>
+    <annotation id="ann3" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="The benefits of teaching students different units are easily recognized" spans="475|546" Claim="" Stance="For" link.supports="ann4 ann5 ann6" link.attacks="ann7 ann8"/>
+    <annotation id="ann3" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="The benefits of teaching students different units are easily recognized" spans="475|546" Claim="" Stance="For" link.supports="ann4 ann5 ann6" link.attacks="ann7 ann8"/>
+    <annotation id="ann3" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="The benefits of teaching students different units are easily recognized" spans="475|546" Claim="" Stance="For" link.supports="ann4 ann5 ann6" link.attacks="ann7 ann8"/>
+    <annotation id="ann3" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="The benefits of teaching students different units are easily recognized" spans="475|546" Claim="" Stance="For" link.supports="ann4 ann5 ann6" link.attacks="ann7 ann8"/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann4" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="with some basic knowledge of diverse fields, students have more options in choosing specialized areas or jobs in the future" spans="568|691" Premise=""/>
+    <annotation id="ann5" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Teenagers are still too young and immature to decide what they are going to dedicate" spans="693|777" Premise=""/>
+    <annotation id="ann5" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Teenagers are still too young and immature to decide what they are going to dedicate" spans="693|777" Premise=""/>
+    <annotation id="ann5" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Teenagers are still too young and immature to decide what they are going to dedicate" spans="693|777" Premise=""/>
+    <annotation id="ann5" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Teenagers are still too young and immature to decide what they are going to dedicate" spans="693|777" Premise=""/>
+    <annotation id="ann5" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Teenagers are still too young and immature to decide what they are going to dedicate" spans="693|777" Premise=""/>
+    <annotation id="ann5" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Teenagers are still too young and immature to decide what they are going to dedicate" spans="693|777" Premise=""/>
+    <annotation id="ann5" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Teenagers are still too young and immature to decide what they are going to dedicate" spans="693|777" Premise=""/>
+    <annotation id="ann5" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Teenagers are still too young and immature to decide what they are going to dedicate" spans="693|777" Premise=""/>
+    <annotation id="ann5" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Teenagers are still too young and immature to decide what they are going to dedicate" spans="693|777" Premise=""/>
+    <annotation id="ann5" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Teenagers are still too young and immature to decide what they are going to dedicate" spans="693|777" Premise=""/>
+    <annotation id="ann5" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Teenagers are still too young and immature to decide what they are going to dedicate" spans="693|777" Premise=""/>
+    <annotation id="ann5" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Teenagers are still too young and immature to decide what they are going to dedicate" spans="693|777" Premise=""/>
+    <annotation id="ann5" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Teenagers are still too young and immature to decide what they are going to dedicate" spans="693|777" Premise=""/>
+    <annotation id="ann5" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Teenagers are still too young and immature to decide what they are going to dedicate" spans="693|777" Premise=""/>
+    <annotation id="ann5" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Teenagers are still too young and immature to decide what they are going to dedicate" spans="693|777" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann6" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="In students' point of view, the combination of difficult and easy subjects balances their schoolwork stress and fosters their enthusiasm on classes" spans="779|926" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95" repr="still many teenagers cannot enjoy the variation of the curriculum, instead, they feel more stressful with so much homework and exams to be done" spans="937|1080" Premise=""/>
+    <annotation id="ann8" words="s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109" repr="most students regard the extra knowledge useless and impractical for their future jobs" spans="1091|1177" Premise=""/>
+    <annotation id="ann8" words="s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109" repr="most students regard the extra knowledge useless and impractical for their future jobs" spans="1091|1177" Premise=""/>
+    <annotation id="ann8" words="s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109" repr="most students regard the extra knowledge useless and impractical for their future jobs" spans="1091|1177" Premise=""/>
+    <annotation id="ann8" words="s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109" repr="most students regard the extra knowledge useless and impractical for their future jobs" spans="1091|1177" Premise=""/>
+    <annotation id="ann8" words="s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109" repr="most students regard the extra knowledge useless and impractical for their future jobs" spans="1091|1177" Premise=""/>
+    <annotation id="ann8" words="s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109" repr="most students regard the extra knowledge useless and impractical for their future jobs" spans="1091|1177" Premise=""/>
+    <annotation id="ann8" words="s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109" repr="most students regard the extra knowledge useless and impractical for their future jobs" spans="1091|1177" Premise=""/>
+    <annotation id="ann8" words="s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109" repr="most students regard the extra knowledge useless and impractical for their future jobs" spans="1091|1177" Premise=""/>
+    <annotation id="ann8" words="s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109" repr="most students regard the extra knowledge useless and impractical for their future jobs" spans="1091|1177" Premise=""/>
+    <annotation id="ann8" words="s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109" repr="most students regard the extra knowledge useless and impractical for their future jobs" spans="1091|1177" Premise=""/>
+    <annotation id="ann8" words="s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109" repr="most students regard the extra knowledge useless and impractical for their future jobs" spans="1091|1177" Premise=""/>
+    <annotation id="ann8" words="s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109" repr="most students regard the extra knowledge useless and impractical for their future jobs" spans="1091|1177" Premise=""/>
+    <annotation id="ann8" words="s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109" repr="most students regard the extra knowledge useless and impractical for their future jobs" spans="1091|1177" Premise=""/>
+    <annotation id="ann9" words="s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24" repr="this education model can cultivate more talents who specialized in different areas and increase studying effectiveness" spans="1235|1353" Claim="" Stance="Against" link.attacks="ann11 ann12" link.supports="ann10"/>
+    <annotation id="ann9" words="s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24" repr="this education model can cultivate more talents who specialized in different areas and increase studying effectiveness" spans="1235|1353" Claim="" Stance="Against" link.attacks="ann11 ann12" link.supports="ann10"/>
+    <annotation id="ann9" words="s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24" repr="this education model can cultivate more talents who specialized in different areas and increase studying effectiveness" spans="1235|1353" Claim="" Stance="Against" link.attacks="ann11 ann12" link.supports="ann10"/>
+    <annotation id="ann9" words="s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24" repr="this education model can cultivate more talents who specialized in different areas and increase studying effectiveness" spans="1235|1353" Claim="" Stance="Against" link.attacks="ann11 ann12" link.supports="ann10"/>
+    <annotation id="ann9" words="s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24" repr="this education model can cultivate more talents who specialized in different areas and increase studying effectiveness" spans="1235|1353" Claim="" Stance="Against" link.attacks="ann11 ann12" link.supports="ann10"/>
+    <annotation id="ann9" words="s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24" repr="this education model can cultivate more talents who specialized in different areas and increase studying effectiveness" spans="1235|1353" Claim="" Stance="Against" link.attacks="ann11 ann12" link.supports="ann10"/>
+    <annotation id="ann9" words="s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24" repr="this education model can cultivate more talents who specialized in different areas and increase studying effectiveness" spans="1235|1353" Claim="" Stance="Against" link.attacks="ann11 ann12" link.supports="ann10"/>
+    <annotation id="ann9" words="s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24" repr="this education model can cultivate more talents who specialized in different areas and increase studying effectiveness" spans="1235|1353" Claim="" Stance="Against" link.attacks="ann11 ann12" link.supports="ann10"/>
+    <annotation id="ann9" words="s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24" repr="this education model can cultivate more talents who specialized in different areas and increase studying effectiveness" spans="1235|1353" Claim="" Stance="Against" link.attacks="ann11 ann12" link.supports="ann10"/>
+    <annotation id="ann9" words="s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24" repr="this education model can cultivate more talents who specialized in different areas and increase studying effectiveness" spans="1235|1353" Claim="" Stance="Against" link.attacks="ann11 ann12" link.supports="ann10"/>
+    <annotation id="ann9" words="s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24" repr="this education model can cultivate more talents who specialized in different areas and increase studying effectiveness" spans="1235|1353" Claim="" Stance="Against" link.attacks="ann11 ann12" link.supports="ann10"/>
+    <annotation id="ann9" words="s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24" repr="this education model can cultivate more talents who specialized in different areas and increase studying effectiveness" spans="1235|1353" Claim="" Stance="Against" link.attacks="ann11 ann12" link.supports="ann10"/>
+    <annotation id="ann9" words="s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24" repr="this education model can cultivate more talents who specialized in different areas and increase studying effectiveness" spans="1235|1353" Claim="" Stance="Against" link.attacks="ann11 ann12" link.supports="ann10"/>
+    <annotation id="ann9" words="s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24" repr="this education model can cultivate more talents who specialized in different areas and increase studying effectiveness" spans="1235|1353" Claim="" Stance="Against" link.attacks="ann11 ann12" link.supports="ann10"/>
+    <annotation id="ann9" words="s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24" repr="this education model can cultivate more talents who specialized in different areas and increase studying effectiveness" spans="1235|1353" Claim="" Stance="Against" link.attacks="ann11 ann12" link.supports="ann10"/>
+    <annotation id="ann9" words="s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24" repr="this education model can cultivate more talents who specialized in different areas and increase studying effectiveness" spans="1235|1353" Claim="" Stance="Against" link.attacks="ann11 ann12" link.supports="ann10"/>
+    <annotation id="ann10" words="s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44" repr="students can devote more time and efforts in one subject and reduce pressure from other subjects" spans="1380|1476" Premise=""/>
+    <annotation id="ann10" words="s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44" repr="students can devote more time and efforts in one subject and reduce pressure from other subjects" spans="1380|1476" Premise=""/>
+    <annotation id="ann10" words="s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44" repr="students can devote more time and efforts in one subject and reduce pressure from other subjects" spans="1380|1476" Premise=""/>
+    <annotation id="ann10" words="s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44" repr="students can devote more time and efforts in one subject and reduce pressure from other subjects" spans="1380|1476" Premise=""/>
+    <annotation id="ann10" words="s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44" repr="students can devote more time and efforts in one subject and reduce pressure from other subjects" spans="1380|1476" Premise=""/>
+    <annotation id="ann10" words="s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44" repr="students can devote more time and efforts in one subject and reduce pressure from other subjects" spans="1380|1476" Premise=""/>
+    <annotation id="ann10" words="s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44" repr="students can devote more time and efforts in one subject and reduce pressure from other subjects" spans="1380|1476" Premise=""/>
+    <annotation id="ann10" words="s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44" repr="students can devote more time and efforts in one subject and reduce pressure from other subjects" spans="1380|1476" Premise=""/>
+    <annotation id="ann10" words="s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44" repr="students can devote more time and efforts in one subject and reduce pressure from other subjects" spans="1380|1476" Premise=""/>
+    <annotation id="ann10" words="s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44" repr="students can devote more time and efforts in one subject and reduce pressure from other subjects" spans="1380|1476" Premise=""/>
+    <annotation id="ann10" words="s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44" repr="students can devote more time and efforts in one subject and reduce pressure from other subjects" spans="1380|1476" Premise=""/>
+    <annotation id="ann10" words="s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44" repr="students can devote more time and efforts in one subject and reduce pressure from other subjects" spans="1380|1476" Premise=""/>
+    <annotation id="ann10" words="s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44" repr="students can devote more time and efforts in one subject and reduce pressure from other subjects" spans="1380|1476" Premise=""/>
+    <annotation id="ann10" words="s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44" repr="students can devote more time and efforts in one subject and reduce pressure from other subjects" spans="1380|1476" Premise=""/>
+    <annotation id="ann10" words="s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44" repr="students can devote more time and efforts in one subject and reduce pressure from other subjects" spans="1380|1476" Premise=""/>
+    <annotation id="ann10" words="s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44" repr="students can devote more time and efforts in one subject and reduce pressure from other subjects" spans="1380|1476" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann11" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="under such target-oriented education environment, teenagers may be hard to regret their original choice and change their specialized field in their further study" spans="1564|1725" Premise=""/>
+    <annotation id="ann12" words="s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91" repr="the dullness of course may deeply influence their passion on study" spans="1737|1803" Premise=""/>
+    <annotation id="ann12" words="s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91" repr="the dullness of course may deeply influence their passion on study" spans="1737|1803" Premise=""/>
+    <annotation id="ann12" words="s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91" repr="the dullness of course may deeply influence their passion on study" spans="1737|1803" Premise=""/>
+    <annotation id="ann12" words="s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91" repr="the dullness of course may deeply influence their passion on study" spans="1737|1803" Premise=""/>
+    <annotation id="ann12" words="s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91" repr="the dullness of course may deeply influence their passion on study" spans="1737|1803" Premise=""/>
+    <annotation id="ann12" words="s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91" repr="the dullness of course may deeply influence their passion on study" spans="1737|1803" Premise=""/>
+    <annotation id="ann12" words="s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91" repr="the dullness of course may deeply influence their passion on study" spans="1737|1803" Premise=""/>
+    <annotation id="ann12" words="s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91" repr="the dullness of course may deeply influence their passion on study" spans="1737|1803" Premise=""/>
+    <annotation id="ann12" words="s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91" repr="the dullness of course may deeply influence their passion on study" spans="1737|1803" Premise=""/>
+    <annotation id="ann12" words="s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91" repr="the dullness of course may deeply influence their passion on study" spans="1737|1803" Premise=""/>
+    <annotation id="ann12" words="s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91" repr="the dullness of course may deeply influence their passion on study" spans="1737|1803" Premise=""/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27" repr="concentrating on one subject can reduce students' pressure and foster the effectiveness in training talents, while its shortfalls are so vital to students' future" spans="1827|1989" Claim="" Stance="For"/>
+    <annotation id="ann1" words="s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38" repr="I do support the view of learning all school subjects" spans="2002|2055" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38" repr="I do support the view of learning all school subjects" spans="2002|2055" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38" repr="I do support the view of learning all school subjects" spans="2002|2055" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38" repr="I do support the view of learning all school subjects" spans="2002|2055" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38" repr="I do support the view of learning all school subjects" spans="2002|2055" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38" repr="I do support the view of learning all school subjects" spans="2002|2055" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38" repr="I do support the view of learning all school subjects" spans="2002|2055" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38" repr="I do support the view of learning all school subjects" spans="2002|2055" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38" repr="I do support the view of learning all school subjects" spans="2002|2055" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38" repr="I do support the view of learning all school subjects" spans="2002|2055" MajorClaim=""/>
+  </annotations>
+</document>

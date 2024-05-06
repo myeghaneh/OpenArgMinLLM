@@ -1,0 +1,575 @@
+<document source="essay070">
+  <sentences>
+    <sentence id="s.0" start="0" end="76">
+      <word start="0" end="7" id="s.0.w.0">Growing</word>
+      <word start="8" end="15" id="s.0.w.1">traffic</word>
+      <word start="16" end="19" id="s.0.w.2">and</word>
+      <word start="20" end="29" id="s.0.w.3">pollution</word>
+      <word start="30" end="33" id="s.0.w.4">can</word>
+      <word start="34" end="36" id="s.0.w.5">be</word>
+      <word start="37" end="47" id="s.0.w.6">controlled</word>
+      <word start="48" end="50" id="s.0.w.7">by</word>
+      <word start="51" end="61" id="s.0.w.8">increasing</word>
+      <word start="62" end="68" id="s.0.w.9">petrol</word>
+      <word start="69" end="75" id="s.0.w.10">prices</word>
+    </sentence>
+    <sentence id="s.1" start="76" end="77"/>
+    <sentence id="s.2" start="77" end="514">
+      <word start="77" end="79" id="s.2.w.0">As</word>
+      <word start="80" end="82" id="s.2.w.1">we</word>
+      <word start="83" end="87" id="s.2.w.2">read</word>
+      <word start="88" end="98" id="s.2.w.3">newspapers</word>
+      <word start="99" end="101" id="s.2.w.4">or</word>
+      <word start="102" end="107" id="s.2.w.5">watch</word>
+      <word start="108" end="111" id="s.2.w.6">TV,</word>
+      <word start="112" end="114" id="s.2.w.7">we</word>
+      <word start="115" end="119" id="s.2.w.8">have</word>
+      <word start="120" end="126" id="s.2.w.9">always</word>
+      <word start="127" end="131" id="s.2.w.10">been</word>
+      <word start="132" end="141" id="s.2.w.11">attracted</word>
+      <word start="142" end="144" id="s.2.w.12">by</word>
+      <word start="145" end="158" id="s.2.w.13">environmental</word>
+      <word start="159" end="167" id="s.2.w.14">problems</word>
+      <word start="168" end="172" id="s.2.w.15">such</word>
+      <word start="173" end="175" id="s.2.w.16">as</word>
+      <word start="176" end="183" id="s.2.w.17">traffic</word>
+      <word start="184" end="191" id="s.2.w.18">issues,</word>
+      <word start="192" end="195" id="s.2.w.19">air</word>
+      <word start="196" end="199" id="s.2.w.20">and</word>
+      <word start="200" end="205" id="s.2.w.21">water</word>
+      <word start="206" end="215" id="s.2.w.22">pollution</word>
+      <word start="216" end="226" id="s.2.w.23">questions.</word>
+      <word start="227" end="238" id="s.2.w.24">Initiatives</word>
+      <word start="239" end="245" id="s.2.w.25">should</word>
+      <word start="246" end="248" id="s.2.w.26">be</word>
+      <word start="249" end="254" id="s.2.w.27">taken</word>
+      <word start="255" end="257" id="s.2.w.28">to</word>
+      <word start="258" end="265" id="s.2.w.29">address</word>
+      <word start="266" end="269" id="s.2.w.30">the</word>
+      <word start="270" end="278" id="s.2.w.31">specific</word>
+      <word start="279" end="288" id="s.2.w.32">problems.</word>
+      <word start="289" end="291" id="s.2.w.33">As</word>
+      <word start="292" end="295" id="s.2.w.34">the</word>
+      <word start="296" end="303" id="s.2.w.35">impacts</word>
+      <word start="304" end="307" id="s.2.w.36">for</word>
+      <word start="308" end="313" id="s.2.w.37">those</word>
+      <word start="314" end="323" id="s.2.w.38">pollution</word>
+      <word start="324" end="327" id="s.2.w.39">and</word>
+      <word start="328" end="335" id="s.2.w.40">traffic</word>
+      <word start="336" end="342" id="s.2.w.41">issues</word>
+      <word start="343" end="346" id="s.2.w.42">are</word>
+      <word start="347" end="356" id="s.2.w.43">extremely</word>
+      <word start="357" end="370" id="s.2.w.44">far-reaching,</word>
+      <word start="371" end="373" id="s.2.w.45">it</word>
+      <word start="374" end="376" id="s.2.w.46">is</word>
+      <word start="377" end="389" id="s.2.w.47">insufficient</word>
+      <word start="390" end="392" id="s.2.w.48">to</word>
+      <word start="393" end="401" id="s.2.w.49">increase</word>
+      <word start="402" end="405" id="s.2.w.50">the</word>
+      <word start="406" end="412" id="s.2.w.51">petrol</word>
+      <word start="413" end="418" id="s.2.w.52">price</word>
+      <word start="419" end="423" id="s.2.w.53">only</word>
+      <word start="424" end="426" id="s.2.w.54">to</word>
+      <word start="427" end="432" id="s.2.w.55">solve</word>
+      <word start="433" end="442" id="s.2.w.56">problems,</word>
+      <word start="443" end="449" id="s.2.w.57">though</word>
+      <word start="450" end="452" id="s.2.w.58">it</word>
+      <word start="453" end="455" id="s.2.w.59">is</word>
+      <word start="456" end="457" id="s.2.w.60">a</word>
+      <word start="458" end="467" id="s.2.w.61">promising</word>
+      <word start="468" end="474" id="s.2.w.62">method</word>
+      <word start="475" end="484" id="s.2.w.63">discussed</word>
+      <word start="485" end="487" id="s.2.w.64">in</word>
+      <word start="488" end="491" id="s.2.w.65">the</word>
+      <word start="492" end="504" id="s.2.w.66">contemporary</word>
+      <word start="505" end="513" id="s.2.w.67">society.</word>
+    </sentence>
+    <sentence id="s.3" start="514" end="1254">
+      <word start="514" end="527" id="s.3.w.0">Specifically,</word>
+      <word start="528" end="533" id="s.3.w.1">price</word>
+      <word start="534" end="541" id="s.3.w.2">control</word>
+      <word start="542" end="553" id="s.3.w.3">institution</word>
+      <word start="554" end="557" id="s.3.w.4">has</word>
+      <word start="558" end="562" id="s.3.w.5">been</word>
+      <word start="563" end="567" id="s.3.w.6">used</word>
+      <word start="568" end="570" id="s.3.w.7">in</word>
+      <word start="571" end="577" id="s.3.w.8">plenty</word>
+      <word start="578" end="580" id="s.3.w.9">of</word>
+      <word start="581" end="587" id="s.3.w.10">social</word>
+      <word start="588" end="594" id="s.3.w.11">areas,</word>
+      <word start="595" end="598" id="s.3.w.12">for</word>
+      <word start="599" end="607" id="s.3.w.13">example,</word>
+      <word start="608" end="610" id="s.3.w.14">in</word>
+      <word start="611" end="614" id="s.3.w.15">the</word>
+      <word start="615" end="622" id="s.3.w.16">farming</word>
+      <word start="623" end="631" id="s.3.w.17">products</word>
+      <word start="632" end="635" id="s.3.w.18">and</word>
+      <word start="636" end="638" id="s.3.w.19">in</word>
+      <word start="639" end="642" id="s.3.w.20">the</word>
+      <word start="643" end="647" id="s.3.w.21">real</word>
+      <word start="648" end="654" id="s.3.w.22">estate</word>
+      <word start="655" end="660" id="s.3.w.23">area;</word>
+      <word start="661" end="669" id="s.3.w.24">however,</word>
+      <word start="670" end="677" id="s.3.w.25">whether</word>
+      <word start="678" end="680" id="s.3.w.26">it</word>
+      <word start="681" end="684" id="s.3.w.27">can</word>
+      <word start="685" end="689" id="s.3.w.28">work</word>
+      <word start="690" end="693" id="s.3.w.29">out</word>
+      <word start="694" end="697" id="s.3.w.30">for</word>
+      <word start="698" end="709" id="s.3.w.31">alleviating</word>
+      <word start="710" end="717" id="s.3.w.32">traffic</word>
+      <word start="718" end="721" id="s.3.w.33">and</word>
+      <word start="722" end="731" id="s.3.w.34">pollution</word>
+      <word start="732" end="740" id="s.3.w.35">pressure</word>
+      <word start="741" end="746" id="s.3.w.36">ought</word>
+      <word start="747" end="749" id="s.3.w.37">to</word>
+      <word start="750" end="752" id="s.3.w.38">be</word>
+      <word start="753" end="763" id="s.3.w.39">evaluated.</word>
+      <word start="764" end="766" id="s.3.w.40">On</word>
+      <word start="767" end="770" id="s.3.w.41">one</word>
+      <word start="771" end="776" id="s.3.w.42">hand,</word>
+      <word start="777" end="788" id="s.3.w.43">governments</word>
+      <word start="789" end="793" id="s.3.w.44">have</word>
+      <word start="794" end="795" id="s.3.w.45">a</word>
+      <word start="796" end="810" id="s.3.w.46">macro-economic</word>
+      <word start="811" end="822" id="s.3.w.47">perspective</word>
+      <word start="823" end="825" id="s.3.w.48">to</word>
+      <word start="826" end="833" id="s.3.w.49">control</word>
+      <word start="834" end="839" id="s.3.w.50">price</word>
+      <word start="840" end="842" id="s.3.w.51">in</word>
+      <word start="843" end="850" id="s.3.w.52">various</word>
+      <word start="851" end="856" id="s.3.w.53">areas</word>
+      <word start="857" end="866" id="s.3.w.54">according</word>
+      <word start="867" end="869" id="s.3.w.55">to</word>
+      <word start="870" end="876" id="s.3.w.56">social</word>
+      <word start="877" end="885" id="s.3.w.57">demands.</word>
+      <word start="886" end="899" id="s.3.w.58">Consequently,</word>
+      <word start="900" end="902" id="s.3.w.59">it</word>
+      <word start="903" end="908" id="s.3.w.60">seems</word>
+      <word start="909" end="912" id="s.3.w.61">not</word>
+      <word start="913" end="917" id="s.3.w.62">easy</word>
+      <word start="918" end="920" id="s.3.w.63">to</word>
+      <word start="921" end="929" id="s.3.w.64">increase</word>
+      <word start="930" end="936" id="s.3.w.65">petrol</word>
+      <word start="937" end="942" id="s.3.w.66">price</word>
+      <word start="943" end="953" id="s.3.w.67">instantly.</word>
+      <word start="954" end="956" id="s.3.w.68">On</word>
+      <word start="957" end="960" id="s.3.w.69">the</word>
+      <word start="961" end="966" id="s.3.w.70">other</word>
+      <word start="967" end="972" id="s.3.w.71">hand,</word>
+      <word start="973" end="983" id="s.3.w.72">pollutions</word>
+      <word start="984" end="987" id="s.3.w.73">are</word>
+      <word start="988" end="991" id="s.3.w.74">not</word>
+      <word start="992" end="996" id="s.3.w.75">just</word>
+      <word start="997" end="1003" id="s.3.w.76">caused</word>
+      <word start="1004" end="1006" id="s.3.w.77">by</word>
+      <word start="1007" end="1010" id="s.3.w.78">the</word>
+      <word start="1011" end="1018" id="s.3.w.79">burning</word>
+      <word start="1019" end="1021" id="s.3.w.80">of</word>
+      <word start="1022" end="1026" id="s.3.w.81">oil,</word>
+      <word start="1027" end="1035" id="s.3.w.82">chemical</word>
+      <word start="1036" end="1047" id="s.3.w.83">pollutants,</word>
+      <word start="1048" end="1053" id="s.3.w.84">extra</word>
+      <word start="1054" end="1061" id="s.3.w.85">lights,</word>
+      <word start="1062" end="1066" id="s.3.w.86">also</word>
+      <word start="1067" end="1077" id="s.3.w.87">constitute</word>
+      <word start="1078" end="1090" id="s.3.w.88">considerable</word>
+      <word start="1091" end="1097" id="s.3.w.89">amount</word>
+      <word start="1098" end="1100" id="s.3.w.90">of</word>
+      <word start="1101" end="1111" id="s.3.w.91">pollution.</word>
+      <word start="1112" end="1114" id="s.3.w.92">In</word>
+      <word start="1115" end="1124" id="s.3.w.93">addition,</word>
+      <word start="1125" end="1128" id="s.3.w.94">the</word>
+      <word start="1129" end="1141" id="s.3.w.95">improvements</word>
+      <word start="1142" end="1144" id="s.3.w.96">of</word>
+      <word start="1145" end="1149" id="s.3.w.97">work</word>
+      <word start="1150" end="1160" id="s.3.w.98">efficiency</word>
+      <word start="1161" end="1165" id="s.3.w.99">also</word>
+      <word start="1166" end="1175" id="s.3.w.100">attribute</word>
+      <word start="1176" end="1178" id="s.3.w.101">to</word>
+      <word start="1179" end="1182" id="s.3.w.102">the</word>
+      <word start="1183" end="1191" id="s.3.w.103">speed-up</word>
+      <word start="1192" end="1194" id="s.3.w.104">of</word>
+      <word start="1195" end="1202" id="s.3.w.105">working</word>
+      <word start="1203" end="1208" id="s.3.w.106">pace,</word>
+      <word start="1209" end="1218" id="s.3.w.107">resulting</word>
+      <word start="1219" end="1221" id="s.3.w.108">in</word>
+      <word start="1222" end="1229" id="s.3.w.109">traffic</word>
+      <word start="1230" end="1234" id="s.3.w.110">jams</word>
+      <word start="1235" end="1241" id="s.3.w.111">during</word>
+      <word start="1242" end="1253" id="s.3.w.112">rush-hours.</word>
+    </sentence>
+    <sentence id="s.4" start="1254" end="1944">
+      <word start="1254" end="1256" id="s.4.w.0">As</word>
+      <word start="1257" end="1268" id="s.4.w.1">illustrated</word>
+      <word start="1269" end="1276" id="s.4.w.2">before,</word>
+      <word start="1277" end="1284" id="s.4.w.3">several</word>
+      <word start="1285" end="1290" id="s.4.w.4">other</word>
+      <word start="1291" end="1300" id="s.4.w.5">solutions</word>
+      <word start="1301" end="1304" id="s.4.w.6">can</word>
+      <word start="1305" end="1307" id="s.4.w.7">be</word>
+      <word start="1308" end="1318" id="s.4.w.8">introduced</word>
+      <word start="1319" end="1321" id="s.4.w.9">to</word>
+      <word start="1322" end="1328" id="s.4.w.10">assist</word>
+      <word start="1329" end="1331" id="s.4.w.11">in</word>
+      <word start="1332" end="1340" id="s.4.w.12">reducing</word>
+      <word start="1341" end="1350" id="s.4.w.13">pollution</word>
+      <word start="1351" end="1354" id="s.4.w.14">and</word>
+      <word start="1355" end="1362" id="s.4.w.15">traffic</word>
+      <word start="1363" end="1372" id="s.4.w.16">problems.</word>
+      <word start="1373" end="1383" id="s.4.w.17">Primarily,</word>
+      <word start="1384" end="1395" id="s.4.w.18">authorities</word>
+      <word start="1396" end="1402" id="s.4.w.19">should</word>
+      <word start="1403" end="1408" id="s.4.w.20">spare</word>
+      <word start="1409" end="1411" id="s.4.w.21">no</word>
+      <word start="1412" end="1419" id="s.4.w.22">efforts</word>
+      <word start="1420" end="1422" id="s.4.w.23">in</word>
+      <word start="1423" end="1432" id="s.4.w.24">improving</word>
+      <word start="1433" end="1439" id="s.4.w.25">public</word>
+      <word start="1440" end="1454" id="s.4.w.26">transportation</word>
+      <word start="1455" end="1466" id="s.4.w.27">facilities,</word>
+      <word start="1467" end="1471" id="s.4.w.28">such</word>
+      <word start="1472" end="1474" id="s.4.w.29">as</word>
+      <word start="1475" end="1487" id="s.4.w.30">constructing</word>
+      <word start="1488" end="1492" id="s.4.w.31">more</word>
+      <word start="1493" end="1496" id="s.4.w.32">bus</word>
+      <word start="1497" end="1503" id="s.4.w.33">lines,</word>
+      <word start="1504" end="1506" id="s.4.w.34">in</word>
+      <word start="1507" end="1512" id="s.4.w.35">order</word>
+      <word start="1513" end="1515" id="s.4.w.36">to</word>
+      <word start="1516" end="1524" id="s.4.w.37">reducing</word>
+      <word start="1525" end="1528" id="s.4.w.38">the</word>
+      <word start="1529" end="1534" id="s.4.w.39">usage</word>
+      <word start="1535" end="1537" id="s.4.w.40">of</word>
+      <word start="1538" end="1545" id="s.4.w.41">private</word>
+      <word start="1546" end="1551" id="s.4.w.42">cars.</word>
+      <word start="1552" end="1564" id="s.4.w.43">Furthermore,</word>
+      <word start="1565" end="1576" id="s.4.w.44">temporarily</word>
+      <word start="1577" end="1584" id="s.4.w.45">targets</word>
+      <word start="1585" end="1591" id="s.4.w.46">should</word>
+      <word start="1592" end="1594" id="s.4.w.47">be</word>
+      <word start="1595" end="1599" id="s.4.w.48">set,</word>
+      <word start="1600" end="1604" id="s.4.w.49">with</word>
+      <word start="1605" end="1611" id="s.4.w.50">regard</word>
+      <word start="1612" end="1614" id="s.4.w.51">to</word>
+      <word start="1615" end="1618" id="s.4.w.52">the</word>
+      <word start="1619" end="1630" id="s.4.w.53">limitations</word>
+      <word start="1631" end="1633" id="s.4.w.54">of</word>
+      <word start="1634" end="1644" id="s.4.w.55">pollutants</word>
+      <word start="1645" end="1647" id="s.4.w.56">in</word>
+      <word start="1648" end="1649" id="s.4.w.57">a</word>
+      <word start="1650" end="1657" id="s.4.w.58">certain</word>
+      <word start="1658" end="1664" id="s.4.w.59">period</word>
+      <word start="1665" end="1667" id="s.4.w.60">of</word>
+      <word start="1668" end="1673" id="s.4.w.61">time,</word>
+      <word start="1674" end="1677" id="s.4.w.62">for</word>
+      <word start="1678" end="1686" id="s.4.w.63">example,</word>
+      <word start="1687" end="1688" id="s.4.w.64">a</word>
+      <word start="1689" end="1696" id="s.4.w.65">season.</word>
+      <word start="1697" end="1701" id="s.4.w.66">Plus</word>
+      <word start="1702" end="1706" id="s.4.w.67">with</word>
+      <word start="1707" end="1718" id="s.4.w.68">supervisory</word>
+      <word start="1719" end="1731" id="s.4.w.69">institutions</word>
+      <word start="1732" end="1737" id="s.4.w.70">built</word>
+      <word start="1738" end="1740" id="s.4.w.71">to</word>
+      <word start="1741" end="1745" id="s.4.w.72">find</word>
+      <word start="1746" end="1749" id="s.4.w.73">and</word>
+      <word start="1750" end="1757" id="s.4.w.74">address</word>
+      <word start="1758" end="1767" id="s.4.w.75">problems.</word>
+      <word start="1768" end="1778" id="s.4.w.76">Meanwhile,</word>
+      <word start="1779" end="1790" id="s.4.w.77">cultivating</word>
+      <word start="1791" end="1792" id="s.4.w.78">a</word>
+      <word start="1793" end="1798" id="s.4.w.79">sense</word>
+      <word start="1799" end="1801" id="s.4.w.80">of</word>
+      <word start="1802" end="1815" id="s.4.w.81">environmental</word>
+      <word start="1816" end="1826" id="s.4.w.82">protection</word>
+      <word start="1827" end="1832" id="s.4.w.83">would</word>
+      <word start="1833" end="1837" id="s.4.w.84">also</word>
+      <word start="1838" end="1842" id="s.4.w.85">work</word>
+      <word start="1843" end="1847" id="s.4.w.86">out,</word>
+      <word start="1848" end="1854" id="s.4.w.87">though</word>
+      <word start="1855" end="1857" id="s.4.w.88">it</word>
+      <word start="1858" end="1863" id="s.4.w.89">might</word>
+      <word start="1864" end="1867" id="s.4.w.90">not</word>
+      <word start="1868" end="1870" id="s.4.w.91">be</word>
+      <word start="1871" end="1875" id="s.4.w.92">into</word>
+      <word start="1876" end="1882" id="s.4.w.93">effect</word>
+      <word start="1883" end="1895" id="s.4.w.94">immediately,</word>
+      <word start="1896" end="1899" id="s.4.w.95">but</word>
+      <word start="1900" end="1902" id="s.4.w.96">in</word>
+      <word start="1903" end="1906" id="s.4.w.97">the</word>
+      <word start="1907" end="1911" id="s.4.w.98">long</word>
+      <word start="1912" end="1916" id="s.4.w.99">run,</word>
+      <word start="1917" end="1919" id="s.4.w.100">it</word>
+      <word start="1920" end="1925" id="s.4.w.101">would</word>
+      <word start="1926" end="1928" id="s.4.w.102">be</word>
+      <word start="1929" end="1930" id="s.4.w.103">a</word>
+      <word start="1931" end="1935" id="s.4.w.104">wise</word>
+      <word start="1936" end="1943" id="s.4.w.105">choice.</word>
+    </sentence>
+    <sentence id="s.5" start="1944" end="2211">
+      <word start="1944" end="1946" id="s.5.w.0">In</word>
+      <word start="1947" end="1958" id="s.5.w.1">conclusion,</word>
+      <word start="1959" end="1969" id="s.5.w.2">addressing</word>
+      <word start="1970" end="1979" id="s.5.w.3">pollution</word>
+      <word start="1980" end="1983" id="s.5.w.4">and</word>
+      <word start="1984" end="1991" id="s.5.w.5">traffic</word>
+      <word start="1992" end="1998" id="s.5.w.6">issues</word>
+      <word start="1999" end="2003" id="s.5.w.7">only</word>
+      <word start="2004" end="2006" id="s.5.w.8">by</word>
+      <word start="2007" end="2017" id="s.5.w.9">increasing</word>
+      <word start="2018" end="2021" id="s.5.w.10">oil</word>
+      <word start="2022" end="2027" id="s.5.w.11">price</word>
+      <word start="2028" end="2030" id="s.5.w.12">is</word>
+      <word start="2031" end="2034" id="s.5.w.13">not</word>
+      <word start="2035" end="2044" id="s.5.w.14">adequate,</word>
+      <word start="2045" end="2050" id="s.5.w.15">while</word>
+      <word start="2051" end="2060" id="s.5.w.16">improving</word>
+      <word start="2061" end="2075" id="s.5.w.17">transportation</word>
+      <word start="2076" end="2086" id="s.5.w.18">facilities</word>
+      <word start="2087" end="2090" id="s.5.w.19">and</word>
+      <word start="2091" end="2099" id="s.5.w.20">building</word>
+      <word start="2100" end="2111" id="s.5.w.21">supervisory</word>
+      <word start="2112" end="2123" id="s.5.w.22">institution</word>
+      <word start="2124" end="2129" id="s.5.w.23">would</word>
+      <word start="2130" end="2132" id="s.5.w.24">be</word>
+      <word start="2133" end="2144" id="s.5.w.25">preferable,</word>
+      <word start="2145" end="2149" id="s.5.w.26">plus</word>
+      <word start="2150" end="2154" id="s.5.w.27">with</word>
+      <word start="2155" end="2158" id="s.5.w.28">the</word>
+      <word start="2159" end="2168" id="s.5.w.29">awareness</word>
+      <word start="2169" end="2171" id="s.5.w.30">of</word>
+      <word start="2172" end="2185" id="s.5.w.31">environmental</word>
+      <word start="2186" end="2196" id="s.5.w.32">protection</word>
+      <word start="2197" end="2202" id="s.5.w.33">being</word>
+      <word start="2203" end="2210" id="s.5.w.34">raised.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann1" words="s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56" repr="it is insufficient to increase the petrol price only to solve problems" spans="371|441" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56" repr="it is insufficient to increase the petrol price only to solve problems" spans="371|441" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56" repr="it is insufficient to increase the petrol price only to solve problems" spans="371|441" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56" repr="it is insufficient to increase the petrol price only to solve problems" spans="371|441" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56" repr="it is insufficient to increase the petrol price only to solve problems" spans="371|441" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56" repr="it is insufficient to increase the petrol price only to solve problems" spans="371|441" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56" repr="it is insufficient to increase the petrol price only to solve problems" spans="371|441" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56" repr="it is insufficient to increase the petrol price only to solve problems" spans="371|441" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56" repr="it is insufficient to increase the petrol price only to solve problems" spans="371|441" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56" repr="it is insufficient to increase the petrol price only to solve problems" spans="371|441" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56" repr="it is insufficient to increase the petrol price only to solve problems" spans="371|441" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56" repr="it is insufficient to increase the petrol price only to solve problems" spans="371|441" MajorClaim=""/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="price control institution has been used in plenty of social areas, for example, in the farming products and in the real estate area" spans="528|659" Premise="" link.attacks="ann3"/>
+    <annotation id="ann3" words="s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="whether it can work out for alleviating traffic and pollution pressure ought to be evaluated" spans="670|762" Premise=""/>
+    <annotation id="ann3" words="s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="whether it can work out for alleviating traffic and pollution pressure ought to be evaluated" spans="670|762" Premise=""/>
+    <annotation id="ann3" words="s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="whether it can work out for alleviating traffic and pollution pressure ought to be evaluated" spans="670|762" Premise=""/>
+    <annotation id="ann3" words="s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="whether it can work out for alleviating traffic and pollution pressure ought to be evaluated" spans="670|762" Premise=""/>
+    <annotation id="ann3" words="s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="whether it can work out for alleviating traffic and pollution pressure ought to be evaluated" spans="670|762" Premise=""/>
+    <annotation id="ann3" words="s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="whether it can work out for alleviating traffic and pollution pressure ought to be evaluated" spans="670|762" Premise=""/>
+    <annotation id="ann3" words="s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="whether it can work out for alleviating traffic and pollution pressure ought to be evaluated" spans="670|762" Premise=""/>
+    <annotation id="ann3" words="s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="whether it can work out for alleviating traffic and pollution pressure ought to be evaluated" spans="670|762" Premise=""/>
+    <annotation id="ann3" words="s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="whether it can work out for alleviating traffic and pollution pressure ought to be evaluated" spans="670|762" Premise=""/>
+    <annotation id="ann3" words="s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="whether it can work out for alleviating traffic and pollution pressure ought to be evaluated" spans="670|762" Premise=""/>
+    <annotation id="ann3" words="s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="whether it can work out for alleviating traffic and pollution pressure ought to be evaluated" spans="670|762" Premise=""/>
+    <annotation id="ann3" words="s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="whether it can work out for alleviating traffic and pollution pressure ought to be evaluated" spans="670|762" Premise=""/>
+    <annotation id="ann3" words="s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="whether it can work out for alleviating traffic and pollution pressure ought to be evaluated" spans="670|762" Premise=""/>
+    <annotation id="ann3" words="s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="whether it can work out for alleviating traffic and pollution pressure ought to be evaluated" spans="670|762" Premise=""/>
+    <annotation id="ann3" words="s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="whether it can work out for alleviating traffic and pollution pressure ought to be evaluated" spans="670|762" Premise=""/>
+    <annotation id="ann6" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="governments have a macro-economic perspective to control price in various areas according to social demands" spans="777|884" Premise=""/>
+    <annotation id="ann6" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="governments have a macro-economic perspective to control price in various areas according to social demands" spans="777|884" Premise=""/>
+    <annotation id="ann6" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="governments have a macro-economic perspective to control price in various areas according to social demands" spans="777|884" Premise=""/>
+    <annotation id="ann6" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="governments have a macro-economic perspective to control price in various areas according to social demands" spans="777|884" Premise=""/>
+    <annotation id="ann6" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="governments have a macro-economic perspective to control price in various areas according to social demands" spans="777|884" Premise=""/>
+    <annotation id="ann6" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="governments have a macro-economic perspective to control price in various areas according to social demands" spans="777|884" Premise=""/>
+    <annotation id="ann6" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="governments have a macro-economic perspective to control price in various areas according to social demands" spans="777|884" Premise=""/>
+    <annotation id="ann6" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="governments have a macro-economic perspective to control price in various areas according to social demands" spans="777|884" Premise=""/>
+    <annotation id="ann6" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="governments have a macro-economic perspective to control price in various areas according to social demands" spans="777|884" Premise=""/>
+    <annotation id="ann6" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="governments have a macro-economic perspective to control price in various areas according to social demands" spans="777|884" Premise=""/>
+    <annotation id="ann6" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="governments have a macro-economic perspective to control price in various areas according to social demands" spans="777|884" Premise=""/>
+    <annotation id="ann6" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="governments have a macro-economic perspective to control price in various areas according to social demands" spans="777|884" Premise=""/>
+    <annotation id="ann6" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="governments have a macro-economic perspective to control price in various areas according to social demands" spans="777|884" Premise=""/>
+    <annotation id="ann6" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="governments have a macro-economic perspective to control price in various areas according to social demands" spans="777|884" Premise=""/>
+    <annotation id="ann6" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="governments have a macro-economic perspective to control price in various areas according to social demands" spans="777|884" Premise=""/>
+    <annotation id="ann5" words="s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="it seems not easy to increase petrol price instantly" spans="900|952" Claim="" Stance="For" link.attacks="ann4" link.supports="ann6 ann7 ann8"/>
+    <annotation id="ann5" words="s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="it seems not easy to increase petrol price instantly" spans="900|952" Claim="" Stance="For" link.attacks="ann4" link.supports="ann6 ann7 ann8"/>
+    <annotation id="ann5" words="s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="it seems not easy to increase petrol price instantly" spans="900|952" Claim="" Stance="For" link.attacks="ann4" link.supports="ann6 ann7 ann8"/>
+    <annotation id="ann5" words="s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="it seems not easy to increase petrol price instantly" spans="900|952" Claim="" Stance="For" link.attacks="ann4" link.supports="ann6 ann7 ann8"/>
+    <annotation id="ann5" words="s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="it seems not easy to increase petrol price instantly" spans="900|952" Claim="" Stance="For" link.attacks="ann4" link.supports="ann6 ann7 ann8"/>
+    <annotation id="ann5" words="s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="it seems not easy to increase petrol price instantly" spans="900|952" Claim="" Stance="For" link.attacks="ann4" link.supports="ann6 ann7 ann8"/>
+    <annotation id="ann5" words="s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="it seems not easy to increase petrol price instantly" spans="900|952" Claim="" Stance="For" link.attacks="ann4" link.supports="ann6 ann7 ann8"/>
+    <annotation id="ann5" words="s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="it seems not easy to increase petrol price instantly" spans="900|952" Claim="" Stance="For" link.attacks="ann4" link.supports="ann6 ann7 ann8"/>
+    <annotation id="ann5" words="s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="it seems not easy to increase petrol price instantly" spans="900|952" Claim="" Stance="For" link.attacks="ann4" link.supports="ann6 ann7 ann8"/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann7" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91" repr="pollutions are not just caused by the burning of oil, chemical pollutants, extra lights, also constitute considerable amount of pollution" spans="973|1110" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann8" words="s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112" repr="the improvements of work efficiency also attribute to the speed-up of working pace, resulting in traffic jams during rush-hours" spans="1125|1252" Premise=""/>
+    <annotation id="ann9" words="s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="several other solutions can be introduced to assist in reducing pollution and traffic problems" spans="1277|1371" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="several other solutions can be introduced to assist in reducing pollution and traffic problems" spans="1277|1371" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="several other solutions can be introduced to assist in reducing pollution and traffic problems" spans="1277|1371" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="several other solutions can be introduced to assist in reducing pollution and traffic problems" spans="1277|1371" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="several other solutions can be introduced to assist in reducing pollution and traffic problems" spans="1277|1371" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="several other solutions can be introduced to assist in reducing pollution and traffic problems" spans="1277|1371" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="several other solutions can be introduced to assist in reducing pollution and traffic problems" spans="1277|1371" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="several other solutions can be introduced to assist in reducing pollution and traffic problems" spans="1277|1371" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="several other solutions can be introduced to assist in reducing pollution and traffic problems" spans="1277|1371" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="several other solutions can be introduced to assist in reducing pollution and traffic problems" spans="1277|1371" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="several other solutions can be introduced to assist in reducing pollution and traffic problems" spans="1277|1371" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="several other solutions can be introduced to assist in reducing pollution and traffic problems" spans="1277|1371" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="several other solutions can be introduced to assist in reducing pollution and traffic problems" spans="1277|1371" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="several other solutions can be introduced to assist in reducing pollution and traffic problems" spans="1277|1371" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann10" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="authorities should spare no efforts in improving public transportation facilities, such as constructing more bus lines, in order to reducing the usage of private cars" spans="1384|1550" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann11" words="s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="temporarily targets should be set, with regard to the limitations of pollutants in a certain period of time, for example, a season" spans="1565|1695" Premise=""/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="with supervisory institutions built to find and address problems" spans="1702|1766" Premise=""/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="with supervisory institutions built to find and address problems" spans="1702|1766" Premise=""/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="with supervisory institutions built to find and address problems" spans="1702|1766" Premise=""/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="with supervisory institutions built to find and address problems" spans="1702|1766" Premise=""/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="with supervisory institutions built to find and address problems" spans="1702|1766" Premise=""/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="with supervisory institutions built to find and address problems" spans="1702|1766" Premise=""/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="with supervisory institutions built to find and address problems" spans="1702|1766" Premise=""/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="with supervisory institutions built to find and address problems" spans="1702|1766" Premise=""/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="with supervisory institutions built to find and address problems" spans="1702|1766" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann13" words="s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105" repr="cultivating a sense of environmental protection would also work out, though it might not be into effect immediately, but in the long run, it would be a wise choice" spans="1779|1942" Premise=""/>
+    <annotation id="ann2" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="addressing pollution and traffic issues only by increasing oil price is not adequate" spans="1959|2043" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="addressing pollution and traffic issues only by increasing oil price is not adequate" spans="1959|2043" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="addressing pollution and traffic issues only by increasing oil price is not adequate" spans="1959|2043" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="addressing pollution and traffic issues only by increasing oil price is not adequate" spans="1959|2043" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="addressing pollution and traffic issues only by increasing oil price is not adequate" spans="1959|2043" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="addressing pollution and traffic issues only by increasing oil price is not adequate" spans="1959|2043" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="addressing pollution and traffic issues only by increasing oil price is not adequate" spans="1959|2043" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="addressing pollution and traffic issues only by increasing oil price is not adequate" spans="1959|2043" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="addressing pollution and traffic issues only by increasing oil price is not adequate" spans="1959|2043" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="addressing pollution and traffic issues only by increasing oil price is not adequate" spans="1959|2043" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="addressing pollution and traffic issues only by increasing oil price is not adequate" spans="1959|2043" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="addressing pollution and traffic issues only by increasing oil price is not adequate" spans="1959|2043" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="addressing pollution and traffic issues only by increasing oil price is not adequate" spans="1959|2043" MajorClaim=""/>
+  </annotations>
+</document>

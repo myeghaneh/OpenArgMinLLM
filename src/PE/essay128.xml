@@ -1,0 +1,558 @@
+<document source="essay128">
+  <sentences>
+    <sentence id="s.0" start="0" end="63">
+      <word start="0" end="8" id="s.0.w.0">Educated</word>
+      <word start="9" end="20" id="s.0.w.1">high-school</word>
+      <word start="21" end="29" id="s.0.w.2">students</word>
+      <word start="30" end="34" id="s.0.w.3">with</word>
+      <word start="35" end="41" id="s.0.w.4">bright</word>
+      <word start="42" end="45" id="s.0.w.5">and</word>
+      <word start="46" end="57" id="s.0.w.6">independent</word>
+      <word start="58" end="62" id="s.0.w.7">mind</word>
+    </sentence>
+    <sentence id="s.1" start="63" end="64"/>
+    <sentence id="s.2" start="64" end="415">
+      <word start="64" end="68" id="s.2.w.0">High</word>
+      <word start="69" end="75" id="s.2.w.1">school</word>
+      <word start="76" end="78" id="s.2.w.2">is</word>
+      <word start="79" end="82" id="s.2.w.3">the</word>
+      <word start="83" end="87" id="s.2.w.4">time</word>
+      <word start="88" end="92" id="s.2.w.5">when</word>
+      <word start="93" end="96" id="s.2.w.6">you</word>
+      <word start="97" end="103" id="s.2.w.7">decide</word>
+      <word start="104" end="108" id="s.2.w.8">your</word>
+      <word start="109" end="115" id="s.2.w.9">future</word>
+      <word start="116" end="122" id="s.2.w.10">career</word>
+      <word start="123" end="126" id="s.2.w.11">and</word>
+      <word start="127" end="137" id="s.2.w.12">particular</word>
+      <word start="138" end="143" id="s.2.w.13">field</word>
+      <word start="144" end="147" id="s.2.w.14">you</word>
+      <word start="148" end="152" id="s.2.w.15">want</word>
+      <word start="153" end="155" id="s.2.w.16">to</word>
+      <word start="156" end="167" id="s.2.w.17">concentrate</word>
+      <word start="168" end="171" id="s.2.w.18">and</word>
+      <word start="172" end="182" id="s.2.w.19">interested</word>
+      <word start="183" end="186" id="s.2.w.20">in.</word>
+      <word start="187" end="189" id="s.2.w.21">In</word>
+      <word start="190" end="192" id="s.2.w.22">my</word>
+      <word start="193" end="200" id="s.2.w.23">opinion</word>
+      <word start="201" end="205" id="s.2.w.24">high</word>
+      <word start="206" end="212" id="s.2.w.25">school</word>
+      <word start="213" end="219" id="s.2.w.26">should</word>
+      <word start="220" end="226" id="s.2.w.27">permit</word>
+      <word start="227" end="235" id="s.2.w.28">students</word>
+      <word start="236" end="238" id="s.2.w.29">to</word>
+      <word start="239" end="245" id="s.2.w.30">choose</word>
+      <word start="246" end="253" id="s.2.w.31">courses</word>
+      <word start="254" end="258" id="s.2.w.32">they</word>
+      <word start="259" end="263" id="s.2.w.33">want</word>
+      <word start="264" end="267" id="s.2.w.34">for</word>
+      <word start="268" end="275" id="s.2.w.35">several</word>
+      <word start="276" end="283" id="s.2.w.36">reasons</word>
+      <word start="284" end="289" id="s.2.w.37">which</word>
+      <word start="290" end="293" id="s.2.w.38">are</word>
+      <word start="294" end="301" id="s.2.w.39">freedom</word>
+      <word start="302" end="304" id="s.2.w.40">of</word>
+      <word start="305" end="312" id="s.2.w.41">choice,</word>
+      <word start="313" end="315" id="s.2.w.42">to</word>
+      <word start="316" end="320" id="s.2.w.43">have</word>
+      <word start="321" end="329" id="s.2.w.44">progress</word>
+      <word start="330" end="332" id="s.2.w.45">in</word>
+      <word start="333" end="341" id="s.2.w.46">students</word>
+      <word start="342" end="348" id="s.2.w.47">grades</word>
+      <word start="349" end="352" id="s.2.w.48">and</word>
+      <word start="353" end="362" id="s.2.w.49">knowledge</word>
+      <word start="363" end="365" id="s.2.w.50">as</word>
+      <word start="366" end="370" id="s.2.w.51">well</word>
+      <word start="371" end="373" id="s.2.w.52">as</word>
+      <word start="374" end="376" id="s.2.w.53">to</word>
+      <word start="377" end="381" id="s.2.w.54">help</word>
+      <word start="382" end="390" id="s.2.w.55">students</word>
+      <word start="391" end="398" id="s.2.w.56">explore</word>
+      <word start="399" end="404" id="s.2.w.57">their</word>
+      <word start="405" end="414" id="s.2.w.58">aptitude.</word>
+    </sentence>
+    <sentence id="s.3" start="415" end="735">
+      <word start="415" end="420" id="s.3.w.0">First</word>
+      <word start="421" end="423" id="s.3.w.1">of</word>
+      <word start="424" end="428" id="s.3.w.2">all,</word>
+      <word start="429" end="431" id="s.3.w.3">as</word>
+      <word start="432" end="433" id="s.3.w.4">I</word>
+      <word start="434" end="443" id="s.3.w.5">mentioned</word>
+      <word start="444" end="449" id="s.3.w.6">above</word>
+      <word start="450" end="458" id="s.3.w.7">students</word>
+      <word start="459" end="465" id="s.3.w.8">should</word>
+      <word start="466" end="470" id="s.3.w.9">have</word>
+      <word start="471" end="472" id="s.3.w.10">a</word>
+      <word start="473" end="478" id="s.3.w.11">right</word>
+      <word start="479" end="481" id="s.3.w.12">to</word>
+      <word start="482" end="488" id="s.3.w.13">choose</word>
+      <word start="489" end="493" id="s.3.w.14">what</word>
+      <word start="494" end="498" id="s.3.w.15">they</word>
+      <word start="499" end="503" id="s.3.w.16">want</word>
+      <word start="504" end="506" id="s.3.w.17">to</word>
+      <word start="507" end="513" id="s.3.w.18">study.</word>
+      <word start="514" end="517" id="s.3.w.19">Not</word>
+      <word start="518" end="526" id="s.3.w.20">allowing</word>
+      <word start="527" end="535" id="s.3.w.21">students</word>
+      <word start="536" end="541" id="s.3.w.22">their</word>
+      <word start="542" end="549" id="s.3.w.23">desired</word>
+      <word start="550" end="558" id="s.3.w.24">subjects</word>
+      <word start="559" end="561" id="s.3.w.25">to</word>
+      <word start="562" end="564" id="s.3.w.26">be</word>
+      <word start="565" end="571" id="s.3.w.27">chosen</word>
+      <word start="572" end="574" id="s.3.w.28">is</word>
+      <word start="575" end="576" id="s.3.w.29">a</word>
+      <word start="577" end="588" id="s.3.w.30">restriction</word>
+      <word start="589" end="591" id="s.3.w.31">of</word>
+      <word start="592" end="597" id="s.3.w.32">human</word>
+      <word start="598" end="605" id="s.3.w.33">rights.</word>
+      <word start="606" end="608" id="s.3.w.34">As</word>
+      <word start="609" end="617" id="s.3.w.35">children</word>
+      <word start="618" end="620" id="s.3.w.36">of</word>
+      <word start="621" end="632" id="s.3.w.37">independent</word>
+      <word start="633" end="640" id="s.3.w.38">country</word>
+      <word start="641" end="643" id="s.3.w.39">we</word>
+      <word start="644" end="650" id="s.3.w.40">should</word>
+      <word start="651" end="655" id="s.3.w.41">know</word>
+      <word start="656" end="659" id="s.3.w.42">our</word>
+      <word start="660" end="666" id="s.3.w.43">rights</word>
+      <word start="667" end="670" id="s.3.w.44">and</word>
+      <word start="671" end="684" id="s.3.w.45">opportunities</word>
+      <word start="685" end="687" id="s.3.w.46">we</word>
+      <word start="688" end="692" id="s.3.w.47">have</word>
+      <word start="693" end="695" id="s.3.w.48">in</word>
+      <word start="696" end="701" id="s.3.w.49">order</word>
+      <word start="702" end="704" id="s.3.w.50">to</word>
+      <word start="705" end="712" id="s.3.w.51">achieve</word>
+      <word start="713" end="716" id="s.3.w.52">our</word>
+      <word start="717" end="722" id="s.3.w.53">goals</word>
+      <word start="723" end="726" id="s.3.w.54">and</word>
+      <word start="727" end="734" id="s.3.w.55">dreams.</word>
+    </sentence>
+    <sentence id="s.4" start="735" end="1147">
+      <word start="735" end="740" id="s.4.w.0">Next,</word>
+      <word start="741" end="749" id="s.4.w.1">students</word>
+      <word start="750" end="756" id="s.4.w.2">should</word>
+      <word start="757" end="763" id="s.4.w.3">choose</word>
+      <word start="764" end="769" id="s.4.w.4">their</word>
+      <word start="770" end="777" id="s.4.w.5">classes</word>
+      <word start="778" end="780" id="s.4.w.6">to</word>
+      <word start="781" end="785" id="s.4.w.7">have</word>
+      <word start="786" end="794" id="s.4.w.8">progress</word>
+      <word start="795" end="797" id="s.4.w.9">in</word>
+      <word start="798" end="803" id="s.4.w.10">their</word>
+      <word start="804" end="811" id="s.4.w.11">studies</word>
+      <word start="812" end="815" id="s.4.w.12">and</word>
+      <word start="816" end="823" id="s.4.w.13">grades.</word>
+      <word start="824" end="829" id="s.4.w.14">Also,</word>
+      <word start="830" end="832" id="s.4.w.15">we</word>
+      <word start="833" end="836" id="s.4.w.16">can</word>
+      <word start="837" end="842" id="s.4.w.17">avoid</word>
+      <word start="843" end="852" id="s.4.w.18">conflicts</word>
+      <word start="853" end="858" id="s.4.w.19">among</word>
+      <word start="859" end="867" id="s.4.w.20">students</word>
+      <word start="868" end="871" id="s.4.w.21">and</word>
+      <word start="872" end="880" id="s.4.w.22">teachers</word>
+      <word start="881" end="886" id="s.4.w.23">which</word>
+      <word start="887" end="890" id="s.4.w.24">can</word>
+      <word start="891" end="893" id="s.4.w.25">be</word>
+      <word start="894" end="903" id="s.4.w.26">enjoyable</word>
+      <word start="904" end="907" id="s.4.w.27">and</word>
+      <word start="908" end="918" id="s.4.w.28">productive</word>
+      <word start="919" end="922" id="s.4.w.29">for</word>
+      <word start="923" end="927" id="s.4.w.30">both</word>
+      <word start="928" end="938" id="s.4.w.31">instructor</word>
+      <word start="939" end="942" id="s.4.w.32">and</word>
+      <word start="943" end="952" id="s.4.w.33">students.</word>
+      <word start="953" end="956" id="s.4.w.34">For</word>
+      <word start="957" end="965" id="s.4.w.35">example,</word>
+      <word start="966" end="970" id="s.4.w.36">when</word>
+      <word start="971" end="972" id="s.4.w.37">I</word>
+      <word start="973" end="976" id="s.4.w.38">was</word>
+      <word start="977" end="983" id="s.4.w.39">taking</word>
+      <word start="984" end="987" id="s.4.w.40">art</word>
+      <word start="988" end="993" id="s.4.w.41">class</word>
+      <word start="994" end="1002" id="s.4.w.42">everyone</word>
+      <word start="1003" end="1009" id="s.4.w.43">shared</word>
+      <word start="1010" end="1013" id="s.4.w.44">the</word>
+      <word start="1014" end="1018" id="s.4.w.45">same</word>
+      <word start="1019" end="1028" id="s.4.w.46">interests</word>
+      <word start="1029" end="1032" id="s.4.w.47">and</word>
+      <word start="1033" end="1035" id="s.4.w.48">it</word>
+      <word start="1036" end="1039" id="s.4.w.49">was</word>
+      <word start="1040" end="1044" id="s.4.w.50">easy</word>
+      <word start="1045" end="1047" id="s.4.w.51">to</word>
+      <word start="1048" end="1058" id="s.4.w.52">understand</word>
+      <word start="1059" end="1063" id="s.4.w.53">each</word>
+      <word start="1064" end="1070" id="s.4.w.54">other.</word>
+      <word start="1071" end="1077" id="s.4.w.55">Giving</word>
+      <word start="1078" end="1084" id="s.4.w.56">chance</word>
+      <word start="1085" end="1093" id="s.4.w.57">students</word>
+      <word start="1094" end="1096" id="s.4.w.58">to</word>
+      <word start="1097" end="1103" id="s.4.w.59">choose</word>
+      <word start="1104" end="1109" id="s.4.w.60">their</word>
+      <word start="1110" end="1120" id="s.4.w.61">interested</word>
+      <word start="1121" end="1127" id="s.4.w.62">fields</word>
+      <word start="1128" end="1130" id="s.4.w.63">of</word>
+      <word start="1131" end="1136" id="s.4.w.64">study</word>
+      <word start="1137" end="1139" id="s.4.w.65">is</word>
+      <word start="1140" end="1146" id="s.4.w.66">merit.</word>
+    </sentence>
+    <sentence id="s.5" start="1147" end="1500">
+      <word start="1147" end="1154" id="s.5.w.0">Lastly,</word>
+      <word start="1155" end="1158" id="s.5.w.1">the</word>
+      <word start="1159" end="1163" id="s.5.w.2">most</word>
+      <word start="1164" end="1173" id="s.5.w.3">important</word>
+      <word start="1174" end="1180" id="s.5.w.4">reason</word>
+      <word start="1181" end="1182" id="s.5.w.5">I</word>
+      <word start="1183" end="1190" id="s.5.w.6">support</word>
+      <word start="1191" end="1195" id="s.5.w.7">this</word>
+      <word start="1196" end="1200" id="s.5.w.8">idea</word>
+      <word start="1201" end="1203" id="s.5.w.9">is</word>
+      <word start="1204" end="1206" id="s.5.w.10">he</word>
+      <word start="1207" end="1209" id="s.5.w.11">or</word>
+      <word start="1210" end="1213" id="s.5.w.12">she</word>
+      <word start="1214" end="1217" id="s.5.w.13">can</word>
+      <word start="1218" end="1225" id="s.5.w.14">explore</word>
+      <word start="1226" end="1228" id="s.5.w.15">in</word>
+      <word start="1229" end="1231" id="s.5.w.16">an</word>
+      <word start="1232" end="1236" id="s.5.w.17">area</word>
+      <word start="1237" end="1243" id="s.5.w.18">she/he</word>
+      <word start="1244" end="1247" id="s.5.w.19">has</word>
+      <word start="1248" end="1250" id="s.5.w.20">an</word>
+      <word start="1251" end="1260" id="s.5.w.21">aptitude.</word>
+      <word start="1261" end="1265" id="s.5.w.22">When</word>
+      <word start="1266" end="1273" id="s.5.w.23">schools</word>
+      <word start="1274" end="1277" id="s.5.w.24">can</word>
+      <word start="1278" end="1282" id="s.5.w.25">give</word>
+      <word start="1283" end="1287" id="s.5.w.26">such</word>
+      <word start="1288" end="1292" id="s.5.w.27">kind</word>
+      <word start="1293" end="1295" id="s.5.w.28">of</word>
+      <word start="1296" end="1307" id="s.5.w.29">opportunity</word>
+      <word start="1308" end="1311" id="s.5.w.30">the</word>
+      <word start="1312" end="1320" id="s.5.w.31">students</word>
+      <word start="1321" end="1324" id="s.5.w.32">are</word>
+      <word start="1325" end="1331" id="s.5.w.33">likely</word>
+      <word start="1332" end="1334" id="s.5.w.34">do</word>
+      <word start="1335" end="1340" id="s.5.w.35">their</word>
+      <word start="1341" end="1345" id="s.5.w.36">best</word>
+      <word start="1346" end="1349" id="s.5.w.37">and</word>
+      <word start="1350" end="1357" id="s.5.w.38">succeed</word>
+      <word start="1358" end="1360" id="s.5.w.39">in</word>
+      <word start="1361" end="1366" id="s.5.w.40">their</word>
+      <word start="1367" end="1373" id="s.5.w.41">future</word>
+      <word start="1374" end="1379" id="s.5.w.42">lives</word>
+      <word start="1380" end="1385" id="s.5.w.43">which</word>
+      <word start="1386" end="1388" id="s.5.w.44">is</word>
+      <word start="1389" end="1392" id="s.5.w.45">one</word>
+      <word start="1393" end="1395" id="s.5.w.46">of</word>
+      <word start="1396" end="1399" id="s.5.w.47">the</word>
+      <word start="1400" end="1405" id="s.5.w.48">point</word>
+      <word start="1406" end="1410" id="s.5.w.49">most</word>
+      <word start="1411" end="1417" id="s.5.w.50">people</word>
+      <word start="1418" end="1421" id="s.5.w.51">get</word>
+      <word start="1422" end="1432" id="s.5.w.52">education.</word>
+      <word start="1433" end="1445" id="s.5.w.53">Furthermore,</word>
+      <word start="1446" end="1450" id="s.5.w.54">this</word>
+      <word start="1451" end="1455" id="s.5.w.55">type</word>
+      <word start="1456" end="1458" id="s.5.w.56">of</word>
+      <word start="1459" end="1472" id="s.5.w.57">opportunities</word>
+      <word start="1473" end="1476" id="s.5.w.58">can</word>
+      <word start="1477" end="1482" id="s.5.w.59">raise</word>
+      <word start="1483" end="1489" id="s.5.w.60">future</word>
+      <word start="1490" end="1499" id="s.5.w.61">geniuses.</word>
+    </sentence>
+    <sentence id="s.6" start="1500" end="1815">
+      <word start="1500" end="1502" id="s.6.w.0">In</word>
+      <word start="1503" end="1514" id="s.6.w.1">conclusion,</word>
+      <word start="1515" end="1517" id="s.6.w.2">as</word>
+      <word start="1518" end="1519" id="s.6.w.3">a</word>
+      <word start="1520" end="1525" id="s.6.w.4">young</word>
+      <word start="1526" end="1531" id="s.6.w.5">women</word>
+      <word start="1532" end="1533" id="s.6.w.6">I</word>
+      <word start="1534" end="1538" id="s.6.w.7">want</word>
+      <word start="1539" end="1541" id="s.6.w.8">my</word>
+      <word start="1542" end="1550" id="s.6.w.9">children</word>
+      <word start="1551" end="1553" id="s.6.w.10">to</word>
+      <word start="1554" end="1557" id="s.6.w.11">get</word>
+      <word start="1558" end="1567" id="s.6.w.12">knowledge</word>
+      <word start="1568" end="1572" id="s.6.w.13">they</word>
+      <word start="1573" end="1577" id="s.6.w.14">have</word>
+      <word start="1578" end="1584" id="s.6.w.15">desire</word>
+      <word start="1585" end="1587" id="s.6.w.16">to</word>
+      <word start="1588" end="1593" id="s.6.w.17">study</word>
+      <word start="1594" end="1596" id="s.6.w.18">in</word>
+      <word start="1597" end="1602" id="s.6.w.19">order</word>
+      <word start="1603" end="1605" id="s.6.w.20">to</word>
+      <word start="1606" end="1610" id="s.6.w.21">have</word>
+      <word start="1611" end="1624" id="s.6.w.22">distinguished</word>
+      <word start="1625" end="1636" id="s.6.w.23">achievement</word>
+      <word start="1637" end="1639" id="s.6.w.24">so</word>
+      <word start="1640" end="1642" id="s.6.w.25">it</word>
+      <word start="1643" end="1646" id="s.6.w.26">has</word>
+      <word start="1647" end="1656" id="s.6.w.27">advantage</word>
+      <word start="1657" end="1660" id="s.6.w.28">not</word>
+      <word start="1661" end="1665" id="s.6.w.29">only</word>
+      <word start="1666" end="1669" id="s.6.w.30">for</word>
+      <word start="1670" end="1673" id="s.6.w.31">him</word>
+      <word start="1674" end="1676" id="s.6.w.32">or</word>
+      <word start="1677" end="1680" id="s.6.w.33">her</word>
+      <word start="1681" end="1684" id="s.6.w.34">but</word>
+      <word start="1685" end="1688" id="s.6.w.35">for</word>
+      <word start="1689" end="1696" id="s.6.w.36">society</word>
+      <word start="1697" end="1699" id="s.6.w.37">as</word>
+      <word start="1700" end="1705" id="s.6.w.38">well.</word>
+      <word start="1706" end="1712" id="s.6.w.39">Having</word>
+      <word start="1713" end="1718" id="s.6.w.40">three</word>
+      <word start="1719" end="1726" id="s.6.w.41">reasons</word>
+      <word start="1727" end="1732" id="s.6.w.42">helps</word>
+      <word start="1733" end="1735" id="s.6.w.43">us</word>
+      <word start="1736" end="1738" id="s.6.w.44">to</word>
+      <word start="1739" end="1744" id="s.6.w.45">bring</word>
+      <word start="1745" end="1747" id="s.6.w.46">up</word>
+      <word start="1748" end="1756" id="s.6.w.47">students</word>
+      <word start="1757" end="1760" id="s.6.w.48">who</word>
+      <word start="1761" end="1764" id="s.6.w.49">are</word>
+      <word start="1765" end="1779" id="s.6.w.50">well-educated,</word>
+      <word start="1780" end="1784" id="s.6.w.51">with</word>
+      <word start="1785" end="1786" id="s.6.w.52">a</word>
+      <word start="1787" end="1793" id="s.6.w.53">bright</word>
+      <word start="1794" end="1797" id="s.6.w.54">and</word>
+      <word start="1798" end="1809" id="s.6.w.55">independent</word>
+      <word start="1810" end="1815" id="s.6.w.56">mind.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="high school should permit students to choose courses they want for several reasons which are freedom of choice, to have progress in students grades and knowledge as well as to help students explore their aptitude" spans="201|413" MajorClaim=""/>
+    <annotation id="ann2" words="s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18" repr="students should have a right to choose what they want to study" spans="450|512" Claim="" Stance="For" link.supports="ann3 ann4"/>
+    <annotation id="ann2" words="s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18" repr="students should have a right to choose what they want to study" spans="450|512" Claim="" Stance="For" link.supports="ann3 ann4"/>
+    <annotation id="ann2" words="s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18" repr="students should have a right to choose what they want to study" spans="450|512" Claim="" Stance="For" link.supports="ann3 ann4"/>
+    <annotation id="ann2" words="s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18" repr="students should have a right to choose what they want to study" spans="450|512" Claim="" Stance="For" link.supports="ann3 ann4"/>
+    <annotation id="ann2" words="s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18" repr="students should have a right to choose what they want to study" spans="450|512" Claim="" Stance="For" link.supports="ann3 ann4"/>
+    <annotation id="ann2" words="s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18" repr="students should have a right to choose what they want to study" spans="450|512" Claim="" Stance="For" link.supports="ann3 ann4"/>
+    <annotation id="ann2" words="s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18" repr="students should have a right to choose what they want to study" spans="450|512" Claim="" Stance="For" link.supports="ann3 ann4"/>
+    <annotation id="ann2" words="s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18" repr="students should have a right to choose what they want to study" spans="450|512" Claim="" Stance="For" link.supports="ann3 ann4"/>
+    <annotation id="ann2" words="s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18" repr="students should have a right to choose what they want to study" spans="450|512" Claim="" Stance="For" link.supports="ann3 ann4"/>
+    <annotation id="ann2" words="s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18" repr="students should have a right to choose what they want to study" spans="450|512" Claim="" Stance="For" link.supports="ann3 ann4"/>
+    <annotation id="ann2" words="s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18" repr="students should have a right to choose what they want to study" spans="450|512" Claim="" Stance="For" link.supports="ann3 ann4"/>
+    <annotation id="ann2" words="s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18" repr="students should have a right to choose what they want to study" spans="450|512" Claim="" Stance="For" link.supports="ann3 ann4"/>
+    <annotation id="ann3" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="Not allowing students their desired subjects to be chosen is a restriction of human rights" spans="514|604" Premise=""/>
+    <annotation id="ann3" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="Not allowing students their desired subjects to be chosen is a restriction of human rights" spans="514|604" Premise=""/>
+    <annotation id="ann3" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="Not allowing students their desired subjects to be chosen is a restriction of human rights" spans="514|604" Premise=""/>
+    <annotation id="ann3" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="Not allowing students their desired subjects to be chosen is a restriction of human rights" spans="514|604" Premise=""/>
+    <annotation id="ann3" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="Not allowing students their desired subjects to be chosen is a restriction of human rights" spans="514|604" Premise=""/>
+    <annotation id="ann3" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="Not allowing students their desired subjects to be chosen is a restriction of human rights" spans="514|604" Premise=""/>
+    <annotation id="ann3" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="Not allowing students their desired subjects to be chosen is a restriction of human rights" spans="514|604" Premise=""/>
+    <annotation id="ann3" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="Not allowing students their desired subjects to be chosen is a restriction of human rights" spans="514|604" Premise=""/>
+    <annotation id="ann3" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="Not allowing students their desired subjects to be chosen is a restriction of human rights" spans="514|604" Premise=""/>
+    <annotation id="ann3" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="Not allowing students their desired subjects to be chosen is a restriction of human rights" spans="514|604" Premise=""/>
+    <annotation id="ann3" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="Not allowing students their desired subjects to be chosen is a restriction of human rights" spans="514|604" Premise=""/>
+    <annotation id="ann3" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="Not allowing students their desired subjects to be chosen is a restriction of human rights" spans="514|604" Premise=""/>
+    <annotation id="ann3" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="Not allowing students their desired subjects to be chosen is a restriction of human rights" spans="514|604" Premise=""/>
+    <annotation id="ann3" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="Not allowing students their desired subjects to be chosen is a restriction of human rights" spans="514|604" Premise=""/>
+    <annotation id="ann3" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33" repr="Not allowing students their desired subjects to be chosen is a restriction of human rights" spans="514|604" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann4" words="s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55" repr="As children of independent country we should know our rights and opportunities we have in order to achieve our goals and dreams" spans="606|733" Premise=""/>
+    <annotation id="ann5" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13" repr="students should choose their classes to have progress in their studies and grades" spans="741|822" Premise=""/>
+    <annotation id="ann5" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13" repr="students should choose their classes to have progress in their studies and grades" spans="741|822" Premise=""/>
+    <annotation id="ann5" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13" repr="students should choose their classes to have progress in their studies and grades" spans="741|822" Premise=""/>
+    <annotation id="ann5" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13" repr="students should choose their classes to have progress in their studies and grades" spans="741|822" Premise=""/>
+    <annotation id="ann5" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13" repr="students should choose their classes to have progress in their studies and grades" spans="741|822" Premise=""/>
+    <annotation id="ann5" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13" repr="students should choose their classes to have progress in their studies and grades" spans="741|822" Premise=""/>
+    <annotation id="ann5" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13" repr="students should choose their classes to have progress in their studies and grades" spans="741|822" Premise=""/>
+    <annotation id="ann5" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13" repr="students should choose their classes to have progress in their studies and grades" spans="741|822" Premise=""/>
+    <annotation id="ann5" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13" repr="students should choose their classes to have progress in their studies and grades" spans="741|822" Premise=""/>
+    <annotation id="ann5" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13" repr="students should choose their classes to have progress in their studies and grades" spans="741|822" Premise=""/>
+    <annotation id="ann5" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13" repr="students should choose their classes to have progress in their studies and grades" spans="741|822" Premise=""/>
+    <annotation id="ann5" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13" repr="students should choose their classes to have progress in their studies and grades" spans="741|822" Premise=""/>
+    <annotation id="ann5" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13" repr="students should choose their classes to have progress in their studies and grades" spans="741|822" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann6" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="we can avoid conflicts among students and teachers which can be enjoyable and productive for both instructor and students" spans="830|951" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann7" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="when I was taking art class everyone shared the same interests and it was easy to understand each other" spans="966|1069" Premise=""/>
+    <annotation id="ann8" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66" repr="Giving chance students to choose their interested fields of study is merit" spans="1071|1145" Claim="" Stance="For" link.supports="ann5 ann6 ann7"/>
+    <annotation id="ann8" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66" repr="Giving chance students to choose their interested fields of study is merit" spans="1071|1145" Claim="" Stance="For" link.supports="ann5 ann6 ann7"/>
+    <annotation id="ann8" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66" repr="Giving chance students to choose their interested fields of study is merit" spans="1071|1145" Claim="" Stance="For" link.supports="ann5 ann6 ann7"/>
+    <annotation id="ann8" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66" repr="Giving chance students to choose their interested fields of study is merit" spans="1071|1145" Claim="" Stance="For" link.supports="ann5 ann6 ann7"/>
+    <annotation id="ann8" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66" repr="Giving chance students to choose their interested fields of study is merit" spans="1071|1145" Claim="" Stance="For" link.supports="ann5 ann6 ann7"/>
+    <annotation id="ann8" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66" repr="Giving chance students to choose their interested fields of study is merit" spans="1071|1145" Claim="" Stance="For" link.supports="ann5 ann6 ann7"/>
+    <annotation id="ann8" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66" repr="Giving chance students to choose their interested fields of study is merit" spans="1071|1145" Claim="" Stance="For" link.supports="ann5 ann6 ann7"/>
+    <annotation id="ann8" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66" repr="Giving chance students to choose their interested fields of study is merit" spans="1071|1145" Claim="" Stance="For" link.supports="ann5 ann6 ann7"/>
+    <annotation id="ann8" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66" repr="Giving chance students to choose their interested fields of study is merit" spans="1071|1145" Claim="" Stance="For" link.supports="ann5 ann6 ann7"/>
+    <annotation id="ann8" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66" repr="Giving chance students to choose their interested fields of study is merit" spans="1071|1145" Claim="" Stance="For" link.supports="ann5 ann6 ann7"/>
+    <annotation id="ann8" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66" repr="Giving chance students to choose their interested fields of study is merit" spans="1071|1145" Claim="" Stance="For" link.supports="ann5 ann6 ann7"/>
+    <annotation id="ann8" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66" repr="Giving chance students to choose their interested fields of study is merit" spans="1071|1145" Claim="" Stance="For" link.supports="ann5 ann6 ann7"/>
+    <annotation id="ann11" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21" repr="he or she can explore in an area she/he has an aptitude" spans="1204|1259" Premise=""/>
+    <annotation id="ann11" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21" repr="he or she can explore in an area she/he has an aptitude" spans="1204|1259" Premise=""/>
+    <annotation id="ann11" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21" repr="he or she can explore in an area she/he has an aptitude" spans="1204|1259" Premise=""/>
+    <annotation id="ann11" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21" repr="he or she can explore in an area she/he has an aptitude" spans="1204|1259" Premise=""/>
+    <annotation id="ann11" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21" repr="he or she can explore in an area she/he has an aptitude" spans="1204|1259" Premise=""/>
+    <annotation id="ann11" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21" repr="he or she can explore in an area she/he has an aptitude" spans="1204|1259" Premise=""/>
+    <annotation id="ann11" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21" repr="he or she can explore in an area she/he has an aptitude" spans="1204|1259" Premise=""/>
+    <annotation id="ann11" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21" repr="he or she can explore in an area she/he has an aptitude" spans="1204|1259" Premise=""/>
+    <annotation id="ann11" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21" repr="he or she can explore in an area she/he has an aptitude" spans="1204|1259" Premise=""/>
+    <annotation id="ann11" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21" repr="he or she can explore in an area she/he has an aptitude" spans="1204|1259" Premise=""/>
+    <annotation id="ann11" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21" repr="he or she can explore in an area she/he has an aptitude" spans="1204|1259" Premise=""/>
+    <annotation id="ann11" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21" repr="he or she can explore in an area she/he has an aptitude" spans="1204|1259" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann9" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="When schools can give such kind of opportunity the students are likely do their best and succeed in their future lives which is one of the point most people get education" spans="1261|1431" Premise=""/>
+    <annotation id="ann10" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61" repr="this type of opportunities can raise future geniuses" spans="1446|1498" Claim="" Stance="For" link.supports="ann9 ann11"/>
+    <annotation id="ann10" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61" repr="this type of opportunities can raise future geniuses" spans="1446|1498" Claim="" Stance="For" link.supports="ann9 ann11"/>
+    <annotation id="ann10" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61" repr="this type of opportunities can raise future geniuses" spans="1446|1498" Claim="" Stance="For" link.supports="ann9 ann11"/>
+    <annotation id="ann10" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61" repr="this type of opportunities can raise future geniuses" spans="1446|1498" Claim="" Stance="For" link.supports="ann9 ann11"/>
+    <annotation id="ann10" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61" repr="this type of opportunities can raise future geniuses" spans="1446|1498" Claim="" Stance="For" link.supports="ann9 ann11"/>
+    <annotation id="ann10" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61" repr="this type of opportunities can raise future geniuses" spans="1446|1498" Claim="" Stance="For" link.supports="ann9 ann11"/>
+    <annotation id="ann10" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61" repr="this type of opportunities can raise future geniuses" spans="1446|1498" Claim="" Stance="For" link.supports="ann9 ann11"/>
+    <annotation id="ann10" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61" repr="this type of opportunities can raise future geniuses" spans="1446|1498" Claim="" Stance="For" link.supports="ann9 ann11"/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann12" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23" repr="I want my children to get knowledge they have desire to study in order to have distinguished achievement" spans="1532|1636" MajorClaim=""/>
+    <annotation id="ann13" words="s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38" repr="it has advantage not only for him or her but for society as well" spans="1640|1704" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38" repr="it has advantage not only for him or her but for society as well" spans="1640|1704" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38" repr="it has advantage not only for him or her but for society as well" spans="1640|1704" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38" repr="it has advantage not only for him or her but for society as well" spans="1640|1704" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38" repr="it has advantage not only for him or her but for society as well" spans="1640|1704" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38" repr="it has advantage not only for him or her but for society as well" spans="1640|1704" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38" repr="it has advantage not only for him or her but for society as well" spans="1640|1704" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38" repr="it has advantage not only for him or her but for society as well" spans="1640|1704" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38" repr="it has advantage not only for him or her but for society as well" spans="1640|1704" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38" repr="it has advantage not only for him or her but for society as well" spans="1640|1704" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38" repr="it has advantage not only for him or her but for society as well" spans="1640|1704" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38" repr="it has advantage not only for him or her but for society as well" spans="1640|1704" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38" repr="it has advantage not only for him or her but for society as well" spans="1640|1704" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38" repr="it has advantage not only for him or her but for society as well" spans="1640|1704" Claim="" Stance="For"/>
+  </annotations>
+</document>

@@ -1,0 +1,567 @@
+<document source="essay304">
+  <sentences>
+    <sentence id="s.0" start="0" end="50">
+      <word start="0" end="5" id="s.0.w.0">Human</word>
+      <word start="6" end="11" id="s.0.w.1">needs</word>
+      <word start="12" end="14" id="s.0.w.2">vs</word>
+      <word start="15" end="21" id="s.0.w.3">saving</word>
+      <word start="22" end="26" id="s.0.w.4">land</word>
+      <word start="27" end="30" id="s.0.w.5">for</word>
+      <word start="31" end="41" id="s.0.w.6">endangered</word>
+      <word start="42" end="49" id="s.0.w.7">animals</word>
+    </sentence>
+    <sentence id="s.1" start="50" end="51"/>
+    <sentence id="s.2" start="51" end="485">
+      <word start="51" end="53" id="s.2.w.0">In</word>
+      <word start="54" end="57" id="s.2.w.1">the</word>
+      <word start="58" end="62" id="s.2.w.2">past</word>
+      <word start="63" end="72" id="s.2.w.3">centuries</word>
+      <word start="73" end="76" id="s.2.w.4">the</word>
+      <word start="77" end="87" id="s.2.w.5">population</word>
+      <word start="88" end="96" id="s.2.w.6">steadily</word>
+      <word start="97" end="101" id="s.2.w.7">grew</word>
+      <word start="102" end="105" id="s.2.w.8">and</word>
+      <word start="106" end="110" id="s.2.w.9">now,</word>
+      <word start="111" end="114" id="s.2.w.10">for</word>
+      <word start="115" end="118" id="s.2.w.11">the</word>
+      <word start="119" end="124" id="s.2.w.12">first</word>
+      <word start="125" end="129" id="s.2.w.13">time</word>
+      <word start="130" end="132" id="s.2.w.14">in</word>
+      <word start="133" end="141" id="s.2.w.15">history,</word>
+      <word start="142" end="144" id="s.2.w.16">is</word>
+      <word start="145" end="154" id="s.2.w.17">exceeding</word>
+      <word start="155" end="160" id="s.2.w.18">seven</word>
+      <word start="161" end="169" id="s.2.w.19">billion.</word>
+      <word start="170" end="172" id="s.2.w.20">As</word>
+      <word start="173" end="174" id="s.2.w.21">a</word>
+      <word start="175" end="181" id="s.2.w.22">result</word>
+      <word start="182" end="186" id="s.2.w.23">more</word>
+      <word start="187" end="190" id="s.2.w.24">and</word>
+      <word start="191" end="195" id="s.2.w.25">more</word>
+      <word start="196" end="203" id="s.2.w.26">natural</word>
+      <word start="204" end="215" id="s.2.w.27">environment</word>
+      <word start="216" end="219" id="s.2.w.28">had</word>
+      <word start="220" end="222" id="s.2.w.29">to</word>
+      <word start="223" end="225" id="s.2.w.30">be</word>
+      <word start="226" end="234" id="s.2.w.31">vanished</word>
+      <word start="235" end="237" id="s.2.w.32">to</word>
+      <word start="238" end="242" id="s.2.w.33">make</word>
+      <word start="243" end="247" id="s.2.w.34">room</word>
+      <word start="248" end="251" id="s.2.w.35">for</word>
+      <word start="252" end="260" id="s.2.w.36">housing,</word>
+      <word start="261" end="268" id="s.2.w.37">feeding</word>
+      <word start="269" end="272" id="s.2.w.38">and</word>
+      <word start="273" end="282" id="s.2.w.39">industry.</word>
+      <word start="283" end="286" id="s.2.w.40">But</word>
+      <word start="287" end="292" id="s.2.w.41">isn't</word>
+      <word start="293" end="295" id="s.2.w.42">it</word>
+      <word start="296" end="305" id="s.2.w.43">important</word>
+      <word start="306" end="308" id="s.2.w.44">to</word>
+      <word start="309" end="317" id="s.2.w.45">preserve</word>
+      <word start="318" end="321" id="s.2.w.46">the</word>
+      <word start="322" end="326" id="s.2.w.47">land</word>
+      <word start="327" end="329" id="s.2.w.48">to</word>
+      <word start="330" end="338" id="s.2.w.49">maintain</word>
+      <word start="339" end="342" id="s.2.w.50">the</word>
+      <word start="343" end="348" id="s.2.w.51">other</word>
+      <word start="349" end="356" id="s.2.w.52">species</word>
+      <word start="357" end="363" id="s.2.w.53">living</word>
+      <word start="364" end="366" id="s.2.w.54">on</word>
+      <word start="367" end="370" id="s.2.w.55">our</word>
+      <word start="371" end="378" id="s.2.w.56">planet?</word>
+      <word start="379" end="381" id="s.2.w.57">In</word>
+      <word start="382" end="384" id="s.2.w.58">my</word>
+      <word start="385" end="393" id="s.2.w.59">opinion,</word>
+      <word start="394" end="396" id="s.2.w.60">we</word>
+      <word start="397" end="404" id="s.2.w.61">clearly</word>
+      <word start="405" end="409" id="s.2.w.62">have</word>
+      <word start="410" end="412" id="s.2.w.63">to</word>
+      <word start="413" end="419" id="s.2.w.64">change</word>
+      <word start="420" end="423" id="s.2.w.65">our</word>
+      <word start="424" end="432" id="s.2.w.66">attitude</word>
+      <word start="433" end="440" id="s.2.w.67">towards</word>
+      <word start="441" end="444" id="s.2.w.68">the</word>
+      <word start="445" end="456" id="s.2.w.69">environment</word>
+      <word start="457" end="464" id="s.2.w.70">because</word>
+      <word start="465" end="467" id="s.2.w.71">of</word>
+      <word start="468" end="475" id="s.2.w.72">several</word>
+      <word start="476" end="484" id="s.2.w.73">reasons.</word>
+    </sentence>
+    <sentence id="s.3" start="485" end="1143">
+      <word start="485" end="491" id="s.3.w.0">First,</word>
+      <word start="492" end="495" id="s.3.w.1">the</word>
+      <word start="496" end="503" id="s.3.w.2">natural</word>
+      <word start="504" end="513" id="s.3.w.3">diversity</word>
+      <word start="514" end="516" id="s.3.w.4">is</word>
+      <word start="517" end="521" id="s.3.w.5">very</word>
+      <word start="522" end="531" id="s.3.w.6">important</word>
+      <word start="532" end="535" id="s.3.w.7">for</word>
+      <word start="536" end="543" id="s.3.w.8">further</word>
+      <word start="544" end="556" id="s.3.w.9">generations.</word>
+      <word start="557" end="559" id="s.3.w.10">If</word>
+      <word start="560" end="562" id="s.3.w.11">we</word>
+      <word start="563" end="568" id="s.3.w.12">don't</word>
+      <word start="569" end="575" id="s.3.w.13">change</word>
+      <word start="576" end="579" id="s.3.w.14">our</word>
+      <word start="580" end="588" id="s.3.w.15">behavior</word>
+      <word start="589" end="591" id="s.3.w.16">we</word>
+      <word start="592" end="596" id="s.3.w.17">will</word>
+      <word start="597" end="604" id="s.3.w.18">extinct</word>
+      <word start="605" end="609" id="s.3.w.19">many</word>
+      <word start="610" end="617" id="s.3.w.20">species</word>
+      <word start="618" end="624" id="s.3.w.21">living</word>
+      <word start="625" end="628" id="s.3.w.22">for</word>
+      <word start="629" end="637" id="s.3.w.23">millions</word>
+      <word start="638" end="640" id="s.3.w.24">of</word>
+      <word start="641" end="646" id="s.3.w.25">years</word>
+      <word start="647" end="649" id="s.3.w.26">on</word>
+      <word start="650" end="653" id="s.3.w.27">the</word>
+      <word start="654" end="661" id="s.3.w.28">planet.</word>
+      <word start="662" end="664" id="s.3.w.29">As</word>
+      <word start="665" end="667" id="s.3.w.30">we</word>
+      <word start="668" end="675" id="s.3.w.31">destroy</word>
+      <word start="676" end="679" id="s.3.w.32">the</word>
+      <word start="680" end="687" id="s.3.w.33">natural</word>
+      <word start="688" end="696" id="s.3.w.34">habitat,</word>
+      <word start="697" end="701" id="s.3.w.35">like</word>
+      <word start="702" end="710" id="s.3.w.36">forests,</word>
+      <word start="711" end="718" id="s.3.w.37">jungles</word>
+      <word start="719" end="722" id="s.3.w.38">and</word>
+      <word start="723" end="729" id="s.3.w.39">lakes,</word>
+      <word start="730" end="732" id="s.3.w.40">to</word>
+      <word start="733" end="737" id="s.3.w.41">make</word>
+      <word start="738" end="743" id="s.3.w.42">place</word>
+      <word start="744" end="747" id="s.3.w.43">for</word>
+      <word start="748" end="751" id="s.3.w.44">our</word>
+      <word start="752" end="760" id="s.3.w.45">industry</word>
+      <word start="761" end="764" id="s.3.w.46">and</word>
+      <word start="765" end="774" id="s.3.w.47">farmland,</word>
+      <word start="775" end="777" id="s.3.w.48">we</word>
+      <word start="778" end="781" id="s.3.w.49">rob</word>
+      <word start="782" end="785" id="s.3.w.50">the</word>
+      <word start="786" end="796" id="s.3.w.51">ecosystem.</word>
+      <word start="797" end="799" id="s.3.w.52">To</word>
+      <word start="800" end="811" id="s.3.w.53">illustrate,</word>
+      <word start="812" end="817" id="s.3.w.54">every</word>
+      <word start="818" end="821" id="s.3.w.55">day</word>
+      <word start="822" end="823" id="s.3.w.56">a</word>
+      <word start="824" end="831" id="s.3.w.57">massive</word>
+      <word start="832" end="836" id="s.3.w.58">part</word>
+      <word start="837" end="839" id="s.3.w.59">of</word>
+      <word start="840" end="843" id="s.3.w.60">the</word>
+      <word start="844" end="854" id="s.3.w.61">Rainforest</word>
+      <word start="855" end="857" id="s.3.w.62">in</word>
+      <word start="858" end="863" id="s.3.w.63">South</word>
+      <word start="864" end="871" id="s.3.w.64">America</word>
+      <word start="872" end="874" id="s.3.w.65">is</word>
+      <word start="875" end="884" id="s.3.w.66">destroyed</word>
+      <word start="885" end="887" id="s.3.w.67">to</word>
+      <word start="888" end="895" id="s.3.w.68">provide</word>
+      <word start="896" end="900" id="s.3.w.69">wood</word>
+      <word start="901" end="904" id="s.3.w.70">and</word>
+      <word start="905" end="914" id="s.3.w.71">farmland.</word>
+      <word start="915" end="917" id="s.3.w.72">If</word>
+      <word start="918" end="920" id="s.3.w.73">we</word>
+      <word start="921" end="926" id="s.3.w.74">don't</word>
+      <word start="927" end="935" id="s.3.w.75">preserve</word>
+      <word start="936" end="940" id="s.3.w.76">this</word>
+      <word start="941" end="950" id="s.3.w.77">important</word>
+      <word start="951" end="955" id="s.3.w.78">part</word>
+      <word start="956" end="958" id="s.3.w.79">of</word>
+      <word start="959" end="962" id="s.3.w.80">our</word>
+      <word start="963" end="972" id="s.3.w.81">ecosystem</word>
+      <word start="973" end="977" id="s.3.w.82">many</word>
+      <word start="978" end="988" id="s.3.w.83">endangered</word>
+      <word start="989" end="996" id="s.3.w.84">animals</word>
+      <word start="997" end="1001" id="s.3.w.85">will</word>
+      <word start="1002" end="1007" id="s.3.w.86">loose</word>
+      <word start="1008" end="1013" id="s.3.w.87">their</word>
+      <word start="1014" end="1021" id="s.3.w.88">natural</word>
+      <word start="1022" end="1029" id="s.3.w.89">habitat</word>
+      <word start="1030" end="1033" id="s.3.w.90">and</word>
+      <word start="1034" end="1036" id="s.3.w.91">go</word>
+      <word start="1037" end="1045" id="s.3.w.92">extinct.</word>
+      <word start="1046" end="1048" id="s.3.w.93">As</word>
+      <word start="1049" end="1050" id="s.3.w.94">a</word>
+      <word start="1051" end="1058" id="s.3.w.95">result,</word>
+      <word start="1059" end="1066" id="s.3.w.96">further</word>
+      <word start="1067" end="1078" id="s.3.w.97">generations</word>
+      <word start="1079" end="1083" id="s.3.w.98">will</word>
+      <word start="1084" end="1089" id="s.3.w.99">never</word>
+      <word start="1090" end="1094" id="s.3.w.100">have</word>
+      <word start="1095" end="1098" id="s.3.w.101">the</word>
+      <word start="1099" end="1110" id="s.3.w.102">opportunity</word>
+      <word start="1111" end="1113" id="s.3.w.103">to</word>
+      <word start="1114" end="1117" id="s.3.w.104">see</word>
+      <word start="1118" end="1121" id="s.3.w.105">and</word>
+      <word start="1122" end="1127" id="s.3.w.106">study</word>
+      <word start="1128" end="1133" id="s.3.w.107">these</word>
+      <word start="1134" end="1142" id="s.3.w.108">animals.</word>
+    </sentence>
+    <sentence id="s.4" start="1143" end="1745">
+      <word start="1143" end="1145" id="s.4.w.0">In</word>
+      <word start="1146" end="1155" id="s.4.w.1">addition,</word>
+      <word start="1156" end="1157" id="s.4.w.2">a</word>
+      <word start="1158" end="1164" id="s.4.w.3">stable</word>
+      <word start="1165" end="1168" id="s.4.w.4">and</word>
+      <word start="1169" end="1180" id="s.4.w.5">sustainable</word>
+      <word start="1181" end="1192" id="s.4.w.6">environment</word>
+      <word start="1193" end="1195" id="s.4.w.7">is</word>
+      <word start="1196" end="1205" id="s.4.w.8">essential</word>
+      <word start="1206" end="1209" id="s.4.w.9">for</word>
+      <word start="1210" end="1213" id="s.4.w.10">the</word>
+      <word start="1214" end="1222" id="s.4.w.11">weather.</word>
+      <word start="1223" end="1226" id="s.4.w.12">Our</word>
+      <word start="1227" end="1235" id="s.4.w.13">behavior</word>
+      <word start="1236" end="1242" id="s.4.w.14">causes</word>
+      <word start="1243" end="1253" id="s.4.w.15">pollution,</word>
+      <word start="1254" end="1259" id="s.4.w.16">which</word>
+      <word start="1260" end="1267" id="s.4.w.17">heavily</word>
+      <word start="1268" end="1275" id="s.4.w.18">affects</word>
+      <word start="1276" end="1279" id="s.4.w.19">the</word>
+      <word start="1280" end="1287" id="s.4.w.20">weather</word>
+      <word start="1288" end="1298" id="s.4.w.21">conditions</word>
+      <word start="1299" end="1301" id="s.4.w.22">on</word>
+      <word start="1302" end="1308" id="s.4.w.23">planet</word>
+      <word start="1309" end="1314" id="s.4.w.24">Earth</word>
+      <word start="1315" end="1318" id="s.4.w.25">and</word>
+      <word start="1319" end="1325" id="s.4.w.26">causes</word>
+      <word start="1326" end="1329" id="s.4.w.27">the</word>
+      <word start="1330" end="1341" id="s.4.w.28">undoubtedly</word>
+      <word start="1342" end="1348" id="s.4.w.29">Global</word>
+      <word start="1349" end="1357" id="s.4.w.30">Warming.</word>
+      <word start="1358" end="1362" id="s.4.w.31">This</word>
+      <word start="1363" end="1366" id="s.4.w.32">not</word>
+      <word start="1367" end="1371" id="s.4.w.33">only</word>
+      <word start="1372" end="1379" id="s.4.w.34">affects</word>
+      <word start="1380" end="1383" id="s.4.w.35">the</word>
+      <word start="1384" end="1394" id="s.4.w.36">endangered</word>
+      <word start="1395" end="1403" id="s.4.w.37">animals,</word>
+      <word start="1404" end="1407" id="s.4.w.38">but</word>
+      <word start="1408" end="1412" id="s.4.w.39">also</word>
+      <word start="1413" end="1416" id="s.4.w.40">the</word>
+      <word start="1417" end="1423" id="s.4.w.41">humans</word>
+      <word start="1424" end="1431" id="s.4.w.42">because</word>
+      <word start="1432" end="1434" id="s.4.w.43">we</word>
+      <word start="1435" end="1438" id="s.4.w.44">are</word>
+      <word start="1439" end="1447" id="s.4.w.45">affected</word>
+      <word start="1448" end="1450" id="s.4.w.46">by</word>
+      <word start="1451" end="1454" id="s.4.w.47">the</word>
+      <word start="1455" end="1465" id="s.4.w.48">increasing</word>
+      <word start="1466" end="1469" id="s.4.w.49">sea</word>
+      <word start="1470" end="1475" id="s.4.w.50">level</word>
+      <word start="1476" end="1479" id="s.4.w.51">and</word>
+      <word start="1480" end="1483" id="s.4.w.52">the</word>
+      <word start="1484" end="1492" id="s.4.w.53">climatic</word>
+      <word start="1493" end="1501" id="s.4.w.54">changes.</word>
+      <word start="1502" end="1505" id="s.4.w.55">For</word>
+      <word start="1506" end="1514" id="s.4.w.56">example,</word>
+      <word start="1515" end="1521" id="s.4.w.57">recent</word>
+      <word start="1522" end="1529" id="s.4.w.58">studies</word>
+      <word start="1530" end="1534" id="s.4.w.59">from</word>
+      <word start="1535" end="1538" id="s.4.w.60">the</word>
+      <word start="1539" end="1545" id="s.4.w.61">United</word>
+      <word start="1546" end="1553" id="s.4.w.62">Nations</word>
+      <word start="1554" end="1566" id="s.4.w.63">Organization</word>
+      <word start="1567" end="1571" id="s.4.w.64">have</word>
+      <word start="1572" end="1577" id="s.4.w.65">shown</word>
+      <word start="1578" end="1583" id="s.4.w.66">that,</word>
+      <word start="1584" end="1588" id="s.4.w.67">till</word>
+      <word start="1589" end="1593" id="s.4.w.68">2050</word>
+      <word start="1594" end="1597" id="s.4.w.69">the</word>
+      <word start="1598" end="1601" id="s.4.w.70">sea</word>
+      <word start="1602" end="1607" id="s.4.w.71">level</word>
+      <word start="1608" end="1612" id="s.4.w.72">will</word>
+      <word start="1613" end="1621" id="s.4.w.73">increase</word>
+      <word start="1622" end="1626" id="s.4.w.74">over</word>
+      <word start="1627" end="1630" id="s.4.w.75">one</word>
+      <word start="1631" end="1636" id="s.4.w.76">meter</word>
+      <word start="1637" end="1639" id="s.4.w.77">in</word>
+      <word start="1640" end="1643" id="s.4.w.78">the</word>
+      <word start="1644" end="1652" id="s.4.w.79">average.</word>
+      <word start="1653" end="1657" id="s.4.w.80">This</word>
+      <word start="1658" end="1662" id="s.4.w.81">will</word>
+      <word start="1663" end="1673" id="s.4.w.82">dramaticly</word>
+      <word start="1674" end="1680" id="s.4.w.83">affect</word>
+      <word start="1681" end="1684" id="s.4.w.84">all</word>
+      <word start="1685" end="1691" id="s.4.w.85">people</word>
+      <word start="1692" end="1698" id="s.4.w.86">living</word>
+      <word start="1699" end="1703" id="s.4.w.87">near</word>
+      <word start="1704" end="1707" id="s.4.w.88">the</word>
+      <word start="1708" end="1713" id="s.4.w.89">coast</word>
+      <word start="1714" end="1717" id="s.4.w.90">and</word>
+      <word start="1718" end="1724" id="s.4.w.91">change</word>
+      <word start="1725" end="1728" id="s.4.w.92">the</word>
+      <word start="1729" end="1735" id="s.4.w.93">global</word>
+      <word start="1736" end="1744" id="s.4.w.94">climate.</word>
+    </sentence>
+    <sentence id="s.5" start="1745" end="1967">
+      <word start="1745" end="1747" id="s.5.w.0">In</word>
+      <word start="1748" end="1759" id="s.5.w.1">conclusion,</word>
+      <word start="1760" end="1765" id="s.5.w.2">there</word>
+      <word start="1766" end="1768" id="s.5.w.3">is</word>
+      <word start="1769" end="1771" id="s.5.w.4">to</word>
+      <word start="1772" end="1775" id="s.5.w.5">say</word>
+      <word start="1776" end="1781" id="s.5.w.6">that,</word>
+      <word start="1782" end="1787" id="s.5.w.7">given</word>
+      <word start="1788" end="1791" id="s.5.w.8">the</word>
+      <word start="1792" end="1801" id="s.5.w.9">arguments</word>
+      <word start="1802" end="1808" id="s.5.w.10">above,</word>
+      <word start="1809" end="1811" id="s.5.w.11">we</word>
+      <word start="1812" end="1822" id="s.5.w.12">definitely</word>
+      <word start="1823" end="1827" id="s.5.w.13">have</word>
+      <word start="1828" end="1830" id="s.5.w.14">to</word>
+      <word start="1831" end="1837" id="s.5.w.15">change</word>
+      <word start="1838" end="1841" id="s.5.w.16">our</word>
+      <word start="1842" end="1850" id="s.5.w.17">behavior</word>
+      <word start="1851" end="1858" id="s.5.w.18">towards</word>
+      <word start="1859" end="1862" id="s.5.w.19">the</word>
+      <word start="1863" end="1875" id="s.5.w.20">environment,</word>
+      <word start="1876" end="1879" id="s.5.w.21">not</word>
+      <word start="1880" end="1884" id="s.5.w.22">only</word>
+      <word start="1885" end="1887" id="s.5.w.23">to</word>
+      <word start="1888" end="1896" id="s.5.w.24">preserve</word>
+      <word start="1897" end="1900" id="s.5.w.25">the</word>
+      <word start="1901" end="1911" id="s.5.w.26">endangered</word>
+      <word start="1912" end="1919" id="s.5.w.27">animals</word>
+      <word start="1920" end="1923" id="s.5.w.28">but</word>
+      <word start="1924" end="1928" id="s.5.w.29">also</word>
+      <word start="1929" end="1931" id="s.5.w.30">to</word>
+      <word start="1932" end="1940" id="s.5.w.31">preserve</word>
+      <word start="1941" end="1944" id="s.5.w.32">our</word>
+      <word start="1945" end="1948" id="s.5.w.33">own</word>
+      <word start="1949" end="1955" id="s.5.w.34">living</word>
+      <word start="1956" end="1967" id="s.5.w.35">conditions.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann1" words="s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64 s.2.w.65 s.2.w.66 s.2.w.67 s.2.w.68 s.2.w.69" repr="we clearly have to change our attitude towards the environment" spans="394|456" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64 s.2.w.65 s.2.w.66 s.2.w.67 s.2.w.68 s.2.w.69" repr="we clearly have to change our attitude towards the environment" spans="394|456" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64 s.2.w.65 s.2.w.66 s.2.w.67 s.2.w.68 s.2.w.69" repr="we clearly have to change our attitude towards the environment" spans="394|456" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64 s.2.w.65 s.2.w.66 s.2.w.67 s.2.w.68 s.2.w.69" repr="we clearly have to change our attitude towards the environment" spans="394|456" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64 s.2.w.65 s.2.w.66 s.2.w.67 s.2.w.68 s.2.w.69" repr="we clearly have to change our attitude towards the environment" spans="394|456" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64 s.2.w.65 s.2.w.66 s.2.w.67 s.2.w.68 s.2.w.69" repr="we clearly have to change our attitude towards the environment" spans="394|456" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64 s.2.w.65 s.2.w.66 s.2.w.67 s.2.w.68 s.2.w.69" repr="we clearly have to change our attitude towards the environment" spans="394|456" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64 s.2.w.65 s.2.w.66 s.2.w.67 s.2.w.68 s.2.w.69" repr="we clearly have to change our attitude towards the environment" spans="394|456" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64 s.2.w.65 s.2.w.66 s.2.w.67 s.2.w.68 s.2.w.69" repr="we clearly have to change our attitude towards the environment" spans="394|456" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64 s.2.w.65 s.2.w.66 s.2.w.67 s.2.w.68 s.2.w.69" repr="we clearly have to change our attitude towards the environment" spans="394|456" MajorClaim=""/>
+    <annotation id="ann8" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="the natural diversity is very important for further generations" spans="492|555" Claim="" Stance="For" link.supports="ann7 ann3 ann4"/>
+    <annotation id="ann8" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="the natural diversity is very important for further generations" spans="492|555" Claim="" Stance="For" link.supports="ann7 ann3 ann4"/>
+    <annotation id="ann8" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="the natural diversity is very important for further generations" spans="492|555" Claim="" Stance="For" link.supports="ann7 ann3 ann4"/>
+    <annotation id="ann8" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="the natural diversity is very important for further generations" spans="492|555" Claim="" Stance="For" link.supports="ann7 ann3 ann4"/>
+    <annotation id="ann8" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="the natural diversity is very important for further generations" spans="492|555" Claim="" Stance="For" link.supports="ann7 ann3 ann4"/>
+    <annotation id="ann8" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="the natural diversity is very important for further generations" spans="492|555" Claim="" Stance="For" link.supports="ann7 ann3 ann4"/>
+    <annotation id="ann8" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="the natural diversity is very important for further generations" spans="492|555" Claim="" Stance="For" link.supports="ann7 ann3 ann4"/>
+    <annotation id="ann8" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="the natural diversity is very important for further generations" spans="492|555" Claim="" Stance="For" link.supports="ann7 ann3 ann4"/>
+    <annotation id="ann8" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="the natural diversity is very important for further generations" spans="492|555" Claim="" Stance="For" link.supports="ann7 ann3 ann4"/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann3" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="If we don't change our behavior we will extinct many species living for millions of years on the planet" spans="557|660" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann4" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="As we destroy the natural habitat, like forests, jungles and lakes, to make place for our industry and farmland, we rob the ecosystem" spans="662|795" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann5" words="s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="every day a massive part of the Rainforest in South America is destroyed to provide wood and farmland" spans="812|913" Premise=""/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann6" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92" repr="If we don't preserve this important part of our ecosystem many endangered animals will loose their natural habitat and go extinct" spans="915|1044" Premise="" link.supports="ann5"/>
+    <annotation id="ann7" words="s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108" repr="further generations will never have the opportunity to see and study these animals" spans="1059|1141" Premise="" link.supports="ann6"/>
+    <annotation id="ann7" words="s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108" repr="further generations will never have the opportunity to see and study these animals" spans="1059|1141" Premise="" link.supports="ann6"/>
+    <annotation id="ann7" words="s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108" repr="further generations will never have the opportunity to see and study these animals" spans="1059|1141" Premise="" link.supports="ann6"/>
+    <annotation id="ann7" words="s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108" repr="further generations will never have the opportunity to see and study these animals" spans="1059|1141" Premise="" link.supports="ann6"/>
+    <annotation id="ann7" words="s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108" repr="further generations will never have the opportunity to see and study these animals" spans="1059|1141" Premise="" link.supports="ann6"/>
+    <annotation id="ann7" words="s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108" repr="further generations will never have the opportunity to see and study these animals" spans="1059|1141" Premise="" link.supports="ann6"/>
+    <annotation id="ann7" words="s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108" repr="further generations will never have the opportunity to see and study these animals" spans="1059|1141" Premise="" link.supports="ann6"/>
+    <annotation id="ann7" words="s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108" repr="further generations will never have the opportunity to see and study these animals" spans="1059|1141" Premise="" link.supports="ann6"/>
+    <annotation id="ann7" words="s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108" repr="further generations will never have the opportunity to see and study these animals" spans="1059|1141" Premise="" link.supports="ann6"/>
+    <annotation id="ann7" words="s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108" repr="further generations will never have the opportunity to see and study these animals" spans="1059|1141" Premise="" link.supports="ann6"/>
+    <annotation id="ann7" words="s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108" repr="further generations will never have the opportunity to see and study these animals" spans="1059|1141" Premise="" link.supports="ann6"/>
+    <annotation id="ann7" words="s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108" repr="further generations will never have the opportunity to see and study these animals" spans="1059|1141" Premise="" link.supports="ann6"/>
+    <annotation id="ann7" words="s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106 s.3.w.107 s.3.w.108" repr="further generations will never have the opportunity to see and study these animals" spans="1059|1141" Premise="" link.supports="ann6"/>
+    <annotation id="ann14" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="a stable and sustainable environment is essential for the weather" spans="1156|1221" Claim="" Stance="For" link.supports="ann9 ann10 ann12 ann13"/>
+    <annotation id="ann14" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="a stable and sustainable environment is essential for the weather" spans="1156|1221" Claim="" Stance="For" link.supports="ann9 ann10 ann12 ann13"/>
+    <annotation id="ann14" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="a stable and sustainable environment is essential for the weather" spans="1156|1221" Claim="" Stance="For" link.supports="ann9 ann10 ann12 ann13"/>
+    <annotation id="ann14" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="a stable and sustainable environment is essential for the weather" spans="1156|1221" Claim="" Stance="For" link.supports="ann9 ann10 ann12 ann13"/>
+    <annotation id="ann14" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="a stable and sustainable environment is essential for the weather" spans="1156|1221" Claim="" Stance="For" link.supports="ann9 ann10 ann12 ann13"/>
+    <annotation id="ann14" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="a stable and sustainable environment is essential for the weather" spans="1156|1221" Claim="" Stance="For" link.supports="ann9 ann10 ann12 ann13"/>
+    <annotation id="ann14" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="a stable and sustainable environment is essential for the weather" spans="1156|1221" Claim="" Stance="For" link.supports="ann9 ann10 ann12 ann13"/>
+    <annotation id="ann14" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="a stable and sustainable environment is essential for the weather" spans="1156|1221" Claim="" Stance="For" link.supports="ann9 ann10 ann12 ann13"/>
+    <annotation id="ann14" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="a stable and sustainable environment is essential for the weather" spans="1156|1221" Claim="" Stance="For" link.supports="ann9 ann10 ann12 ann13"/>
+    <annotation id="ann14" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="a stable and sustainable environment is essential for the weather" spans="1156|1221" Claim="" Stance="For" link.supports="ann9 ann10 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann9" words="s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="Our behavior causes pollution, which heavily affects the weather conditions on planet Earth and causes the undoubtedly Global Warming" spans="1223|1356" Premise=""/>
+    <annotation id="ann10" words="s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41" repr="This not only affects the endangered animals, but also the humans" spans="1358|1423" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41" repr="This not only affects the endangered animals, but also the humans" spans="1358|1423" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41" repr="This not only affects the endangered animals, but also the humans" spans="1358|1423" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41" repr="This not only affects the endangered animals, but also the humans" spans="1358|1423" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41" repr="This not only affects the endangered animals, but also the humans" spans="1358|1423" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41" repr="This not only affects the endangered animals, but also the humans" spans="1358|1423" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41" repr="This not only affects the endangered animals, but also the humans" spans="1358|1423" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41" repr="This not only affects the endangered animals, but also the humans" spans="1358|1423" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41" repr="This not only affects the endangered animals, but also the humans" spans="1358|1423" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41" repr="This not only affects the endangered animals, but also the humans" spans="1358|1423" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41" repr="This not only affects the endangered animals, but also the humans" spans="1358|1423" Premise="" link.supports="ann11"/>
+    <annotation id="ann11" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="we are affected by the increasing sea level and the climatic changes" spans="1432|1500" Premise=""/>
+    <annotation id="ann11" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="we are affected by the increasing sea level and the climatic changes" spans="1432|1500" Premise=""/>
+    <annotation id="ann11" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="we are affected by the increasing sea level and the climatic changes" spans="1432|1500" Premise=""/>
+    <annotation id="ann11" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="we are affected by the increasing sea level and the climatic changes" spans="1432|1500" Premise=""/>
+    <annotation id="ann11" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="we are affected by the increasing sea level and the climatic changes" spans="1432|1500" Premise=""/>
+    <annotation id="ann11" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="we are affected by the increasing sea level and the climatic changes" spans="1432|1500" Premise=""/>
+    <annotation id="ann11" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="we are affected by the increasing sea level and the climatic changes" spans="1432|1500" Premise=""/>
+    <annotation id="ann11" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="we are affected by the increasing sea level and the climatic changes" spans="1432|1500" Premise=""/>
+    <annotation id="ann11" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="we are affected by the increasing sea level and the climatic changes" spans="1432|1500" Premise=""/>
+    <annotation id="ann11" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="we are affected by the increasing sea level and the climatic changes" spans="1432|1500" Premise=""/>
+    <annotation id="ann11" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="we are affected by the increasing sea level and the climatic changes" spans="1432|1500" Premise=""/>
+    <annotation id="ann11" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="we are affected by the increasing sea level and the climatic changes" spans="1432|1500" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann12" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79" repr="recent studies from the United Nations Organization have shown that, till 2050 the sea level will increase over one meter in the average" spans="1515|1651" Premise=""/>
+    <annotation id="ann13" words="s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="This will dramaticly affect all people living near the coast and change the global climate" spans="1653|1743" Premise=""/>
+    <annotation id="ann13" words="s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="This will dramaticly affect all people living near the coast and change the global climate" spans="1653|1743" Premise=""/>
+    <annotation id="ann13" words="s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="This will dramaticly affect all people living near the coast and change the global climate" spans="1653|1743" Premise=""/>
+    <annotation id="ann13" words="s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="This will dramaticly affect all people living near the coast and change the global climate" spans="1653|1743" Premise=""/>
+    <annotation id="ann13" words="s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="This will dramaticly affect all people living near the coast and change the global climate" spans="1653|1743" Premise=""/>
+    <annotation id="ann13" words="s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="This will dramaticly affect all people living near the coast and change the global climate" spans="1653|1743" Premise=""/>
+    <annotation id="ann13" words="s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="This will dramaticly affect all people living near the coast and change the global climate" spans="1653|1743" Premise=""/>
+    <annotation id="ann13" words="s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="This will dramaticly affect all people living near the coast and change the global climate" spans="1653|1743" Premise=""/>
+    <annotation id="ann13" words="s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="This will dramaticly affect all people living near the coast and change the global climate" spans="1653|1743" Premise=""/>
+    <annotation id="ann13" words="s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="This will dramaticly affect all people living near the coast and change the global climate" spans="1653|1743" Premise=""/>
+    <annotation id="ann13" words="s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="This will dramaticly affect all people living near the coast and change the global climate" spans="1653|1743" Premise=""/>
+    <annotation id="ann13" words="s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="This will dramaticly affect all people living near the coast and change the global climate" spans="1653|1743" Premise=""/>
+    <annotation id="ann13" words="s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="This will dramaticly affect all people living near the coast and change the global climate" spans="1653|1743" Premise=""/>
+    <annotation id="ann13" words="s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="This will dramaticly affect all people living near the coast and change the global climate" spans="1653|1743" Premise=""/>
+    <annotation id="ann13" words="s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="This will dramaticly affect all people living near the coast and change the global climate" spans="1653|1743" Premise=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="we definitely have to change our behavior towards the environment, not only to preserve the endangered animals but also to preserve our own living conditions" spans="1809|1966" MajorClaim=""/>
+  </annotations>
+</document>

@@ -1,0 +1,694 @@
+<document source="essay172">
+  <sentences>
+    <sentence id="s.0" start="0" end="40">
+      <word start="0" end="10" id="s.0.w.0">Apartments</word>
+      <word start="11" end="13" id="s.0.w.1">vs</word>
+      <word start="14" end="25" id="s.0.w.2">dormitories</word>
+      <word start="26" end="28" id="s.0.w.3">at</word>
+      <word start="29" end="39" id="s.0.w.4">university</word>
+    </sentence>
+    <sentence id="s.1" start="40" end="41"/>
+    <sentence id="s.2" start="41" end="408">
+      <word start="41" end="45" id="s.2.w.0">Many</word>
+      <word start="46" end="54" id="s.2.w.1">students</word>
+      <word start="55" end="61" id="s.2.w.2">prefer</word>
+      <word start="62" end="64" id="s.2.w.3">to</word>
+      <word start="65" end="69" id="s.2.w.4">live</word>
+      <word start="70" end="72" id="s.2.w.5">in</word>
+      <word start="73" end="76" id="s.2.w.6">the</word>
+      <word start="77" end="87" id="s.2.w.7">university</word>
+      <word start="88" end="99" id="s.2.w.8">dormitories</word>
+      <word start="100" end="105" id="s.2.w.9">while</word>
+      <word start="106" end="112" id="s.2.w.10">others</word>
+      <word start="113" end="119" id="s.2.w.11">prefer</word>
+      <word start="120" end="122" id="s.2.w.12">an</word>
+      <word start="123" end="132" id="s.2.w.13">apartment</word>
+      <word start="133" end="135" id="s.2.w.14">in</word>
+      <word start="136" end="139" id="s.2.w.15">the</word>
+      <word start="140" end="145" id="s.2.w.16">city.</word>
+      <word start="146" end="150" id="s.2.w.17">Both</word>
+      <word start="151" end="158" id="s.2.w.18">options</word>
+      <word start="159" end="163" id="s.2.w.19">have</word>
+      <word start="164" end="169" id="s.2.w.20">their</word>
+      <word start="170" end="180" id="s.2.w.21">advantages</word>
+      <word start="181" end="184" id="s.2.w.22">and</word>
+      <word start="185" end="199" id="s.2.w.23">disadvantages.</word>
+      <word start="200" end="205" id="s.2.w.24">After</word>
+      <word start="206" end="217" id="s.2.w.25">considering</word>
+      <word start="218" end="221" id="s.2.w.26">the</word>
+      <word start="222" end="227" id="s.2.w.27">level</word>
+      <word start="228" end="230" id="s.2.w.28">of</word>
+      <word start="231" end="239" id="s.2.w.29">freedom,</word>
+      <word start="240" end="243" id="s.2.w.30">the</word>
+      <word start="244" end="252" id="s.2.w.31">studying</word>
+      <word start="253" end="263" id="s.2.w.32">conditions</word>
+      <word start="264" end="267" id="s.2.w.33">and</word>
+      <word start="268" end="271" id="s.2.w.34">the</word>
+      <word start="272" end="280" id="s.2.w.35">economic</word>
+      <word start="281" end="288" id="s.2.w.36">factor,</word>
+      <word start="289" end="291" id="s.2.w.37">if</word>
+      <word start="292" end="293" id="s.2.w.38">I</word>
+      <word start="294" end="297" id="s.2.w.39">had</word>
+      <word start="298" end="300" id="s.2.w.40">to</word>
+      <word start="301" end="308" id="s.2.w.41">choose,</word>
+      <word start="309" end="310" id="s.2.w.42">I</word>
+      <word start="311" end="316" id="s.2.w.43">would</word>
+      <word start="317" end="323" id="s.2.w.44">prefer</word>
+      <word start="324" end="326" id="s.2.w.45">to</word>
+      <word start="327" end="331" id="s.2.w.46">live</word>
+      <word start="332" end="334" id="s.2.w.47">in</word>
+      <word start="335" end="337" id="s.2.w.48">an</word>
+      <word start="338" end="347" id="s.2.w.49">apartment</word>
+      <word start="348" end="350" id="s.2.w.50">in</word>
+      <word start="351" end="354" id="s.2.w.51">the</word>
+      <word start="355" end="364" id="s.2.w.52">community</word>
+      <word start="365" end="371" id="s.2.w.53">rather</word>
+      <word start="372" end="376" id="s.2.w.54">than</word>
+      <word start="377" end="379" id="s.2.w.55">in</word>
+      <word start="380" end="383" id="s.2.w.56">the</word>
+      <word start="384" end="394" id="s.2.w.57">university</word>
+      <word start="395" end="407" id="s.2.w.58">dormitories.</word>
+    </sentence>
+    <sentence id="s.3" start="408" end="850">
+      <word start="408" end="414" id="s.3.w.0">First,</word>
+      <word start="415" end="417" id="s.3.w.1">an</word>
+      <word start="418" end="427" id="s.3.w.2">apartment</word>
+      <word start="428" end="436" id="s.3.w.3">provides</word>
+      <word start="437" end="438" id="s.3.w.4">a</word>
+      <word start="439" end="442" id="s.3.w.5">lot</word>
+      <word start="443" end="447" id="s.3.w.6">more</word>
+      <word start="448" end="455" id="s.3.w.7">freedom</word>
+      <word start="456" end="460" id="s.3.w.8">than</word>
+      <word start="461" end="462" id="s.3.w.9">a</word>
+      <word start="463" end="473" id="s.3.w.10">dormitory.</word>
+      <word start="474" end="479" id="s.3.w.11">While</word>
+      <word start="480" end="482" id="s.3.w.12">in</word>
+      <word start="483" end="484" id="s.3.w.13">a</word>
+      <word start="485" end="494" id="s.3.w.14">dormitory</word>
+      <word start="495" end="498" id="s.3.w.15">you</word>
+      <word start="499" end="503" id="s.3.w.16">have</word>
+      <word start="504" end="506" id="s.3.w.17">to</word>
+      <word start="507" end="511" id="s.3.w.18">obey</word>
+      <word start="512" end="518" id="s.3.w.19">preset</word>
+      <word start="519" end="525" id="s.3.w.20">rules,</word>
+      <word start="526" end="528" id="s.3.w.21">in</word>
+      <word start="529" end="532" id="s.3.w.22">the</word>
+      <word start="533" end="542" id="s.3.w.23">apartment</word>
+      <word start="543" end="546" id="s.3.w.24">you</word>
+      <word start="547" end="550" id="s.3.w.25">set</word>
+      <word start="551" end="555" id="s.3.w.26">your</word>
+      <word start="556" end="559" id="s.3.w.27">own</word>
+      <word start="560" end="566" id="s.3.w.28">rules.</word>
+      <word start="567" end="570" id="s.3.w.29">You</word>
+      <word start="571" end="574" id="s.3.w.30">are</word>
+      <word start="575" end="579" id="s.3.w.31">free</word>
+      <word start="580" end="582" id="s.3.w.32">to</word>
+      <word start="583" end="587" id="s.3.w.33">have</word>
+      <word start="588" end="594" id="s.3.w.34">visits</word>
+      <word start="595" end="597" id="s.3.w.35">at</word>
+      <word start="598" end="601" id="s.3.w.36">any</word>
+      <word start="602" end="606" id="s.3.w.37">time</word>
+      <word start="607" end="609" id="s.3.w.38">or</word>
+      <word start="610" end="612" id="s.3.w.39">to</word>
+      <word start="613" end="615" id="s.3.w.40">be</word>
+      <word start="616" end="620" id="s.3.w.41">left</word>
+      <word start="621" end="626" id="s.3.w.42">alone</word>
+      <word start="627" end="629" id="s.3.w.43">if</word>
+      <word start="630" end="633" id="s.3.w.44">you</word>
+      <word start="634" end="639" id="s.3.w.45">want.</word>
+      <word start="640" end="642" id="s.3.w.46">An</word>
+      <word start="643" end="652" id="s.3.w.47">apartment</word>
+      <word start="653" end="659" id="s.3.w.48">offers</word>
+      <word start="660" end="664" id="s.3.w.49">more</word>
+      <word start="665" end="672" id="s.3.w.50">privacy</word>
+      <word start="673" end="680" id="s.3.w.51">because</word>
+      <word start="681" end="684" id="s.3.w.52">you</word>
+      <word start="685" end="688" id="s.3.w.53">can</word>
+      <word start="689" end="695" id="s.3.w.54">choose</word>
+      <word start="696" end="698" id="s.3.w.55">to</word>
+      <word start="699" end="703" id="s.3.w.56">have</word>
+      <word start="704" end="708" id="s.3.w.57">your</word>
+      <word start="709" end="712" id="s.3.w.58">own</word>
+      <word start="713" end="717" id="s.3.w.59">room</word>
+      <word start="718" end="725" id="s.3.w.60">instead</word>
+      <word start="726" end="728" id="s.3.w.61">of</word>
+      <word start="729" end="736" id="s.3.w.62">sharing</word>
+      <word start="737" end="741" id="s.3.w.63">with</word>
+      <word start="742" end="749" id="s.3.w.64">another</word>
+      <word start="750" end="758" id="s.3.w.65">student.</word>
+      <word start="759" end="763" id="s.3.w.66">This</word>
+      <word start="764" end="766" id="s.3.w.67">is</word>
+      <word start="767" end="769" id="s.3.w.68">an</word>
+      <word start="770" end="779" id="s.3.w.69">important</word>
+      <word start="780" end="786" id="s.3.w.70">factor</word>
+      <word start="787" end="794" id="s.3.w.71">because</word>
+      <word start="795" end="798" id="s.3.w.72">you</word>
+      <word start="799" end="803" id="s.3.w.73">also</word>
+      <word start="804" end="807" id="s.3.w.74">get</word>
+      <word start="808" end="812" id="s.3.w.75">more</word>
+      <word start="813" end="818" id="s.3.w.76">space</word>
+      <word start="819" end="823" id="s.3.w.77">than</word>
+      <word start="824" end="827" id="s.3.w.78">you</word>
+      <word start="828" end="833" id="s.3.w.79">would</word>
+      <word start="834" end="836" id="s.3.w.80">in</word>
+      <word start="837" end="838" id="s.3.w.81">a</word>
+      <word start="839" end="849" id="s.3.w.82">dormitory.</word>
+    </sentence>
+    <sentence id="s.4" start="850" end="1332">
+      <word start="850" end="857" id="s.4.w.0">Second,</word>
+      <word start="858" end="862" id="s.4.w.1">from</word>
+      <word start="863" end="865" id="s.4.w.2">an</word>
+      <word start="866" end="874" id="s.4.w.3">economic</word>
+      <word start="875" end="880" id="s.4.w.4">point</word>
+      <word start="881" end="883" id="s.4.w.5">of</word>
+      <word start="884" end="889" id="s.4.w.6">view,</word>
+      <word start="890" end="896" id="s.4.w.7">people</word>
+      <word start="897" end="902" id="s.4.w.8">often</word>
+      <word start="903" end="908" id="s.4.w.9">argue</word>
+      <word start="909" end="913" id="s.4.w.10">that</word>
+      <word start="914" end="916" id="s.4.w.11">an</word>
+      <word start="917" end="926" id="s.4.w.12">apartment</word>
+      <word start="927" end="929" id="s.4.w.13">is</word>
+      <word start="930" end="934" id="s.4.w.14">more</word>
+      <word start="935" end="945" id="s.4.w.15">expensive.</word>
+      <word start="946" end="950" id="s.4.w.16">This</word>
+      <word start="951" end="953" id="s.4.w.17">is</word>
+      <word start="954" end="958" id="s.4.w.18">only</word>
+      <word start="959" end="968" id="s.4.w.19">partially</word>
+      <word start="969" end="974" id="s.4.w.20">true,</word>
+      <word start="975" end="978" id="s.4.w.21">you</word>
+      <word start="979" end="984" id="s.4.w.22">could</word>
+      <word start="985" end="989" id="s.4.w.23">rent</word>
+      <word start="990" end="993" id="s.4.w.24">the</word>
+      <word start="994" end="999" id="s.4.w.25">extra</word>
+      <word start="1000" end="1005" id="s.4.w.26">rooms</word>
+      <word start="1006" end="1008" id="s.4.w.27">in</word>
+      <word start="1009" end="1012" id="s.4.w.28">the</word>
+      <word start="1013" end="1022" id="s.4.w.29">apartment</word>
+      <word start="1023" end="1025" id="s.4.w.30">to</word>
+      <word start="1026" end="1031" id="s.4.w.31">other</word>
+      <word start="1032" end="1038" id="s.4.w.32">people</word>
+      <word start="1039" end="1042" id="s.4.w.33">and</word>
+      <word start="1043" end="1047" id="s.4.w.34">rent</word>
+      <word start="1048" end="1053" id="s.4.w.35">would</word>
+      <word start="1054" end="1056" id="s.4.w.36">be</word>
+      <word start="1057" end="1058" id="s.4.w.37">a</word>
+      <word start="1059" end="1062" id="s.4.w.38">lot</word>
+      <word start="1063" end="1071" id="s.4.w.39">cheaper.</word>
+      <word start="1072" end="1086" id="s.4.w.40">Transportation</word>
+      <word start="1087" end="1089" id="s.4.w.41">is</word>
+      <word start="1090" end="1097" id="s.4.w.42">another</word>
+      <word start="1098" end="1104" id="s.4.w.43">issue,</word>
+      <word start="1105" end="1108" id="s.4.w.44">you</word>
+      <word start="1109" end="1113" id="s.4.w.45">have</word>
+      <word start="1114" end="1116" id="s.4.w.46">to</word>
+      <word start="1117" end="1119" id="s.4.w.47">go</word>
+      <word start="1120" end="1122" id="s.4.w.48">to</word>
+      <word start="1123" end="1126" id="s.4.w.49">and</word>
+      <word start="1127" end="1133" id="s.4.w.50">return</word>
+      <word start="1134" end="1138" id="s.4.w.51">from</word>
+      <word start="1139" end="1142" id="s.4.w.52">the</word>
+      <word start="1143" end="1153" id="s.4.w.53">university</word>
+      <word start="1154" end="1163" id="s.4.w.54">everyday.</word>
+      <word start="1164" end="1167" id="s.4.w.55">You</word>
+      <word start="1168" end="1173" id="s.4.w.56">could</word>
+      <word start="1174" end="1180" id="s.4.w.57">choose</word>
+      <word start="1181" end="1183" id="s.4.w.58">to</word>
+      <word start="1184" end="1187" id="s.4.w.59">use</word>
+      <word start="1188" end="1194" id="s.4.w.60">public</word>
+      <word start="1195" end="1210" id="s.4.w.61">transportation,</word>
+      <word start="1211" end="1212" id="s.4.w.62">a</word>
+      <word start="1213" end="1220" id="s.4.w.63">cheaper</word>
+      <word start="1221" end="1228" id="s.4.w.64">option,</word>
+      <word start="1229" end="1231" id="s.4.w.65">or</word>
+      <word start="1232" end="1234" id="s.4.w.66">to</word>
+      <word start="1235" end="1239" id="s.4.w.67">have</word>
+      <word start="1240" end="1241" id="s.4.w.68">a</word>
+      <word start="1242" end="1246" id="s.4.w.69">car.</word>
+      <word start="1247" end="1250" id="s.4.w.70">The</word>
+      <word start="1251" end="1254" id="s.4.w.71">car</word>
+      <word start="1255" end="1257" id="s.4.w.72">is</word>
+      <word start="1258" end="1260" id="s.4.w.73">an</word>
+      <word start="1261" end="1270" id="s.4.w.74">expensive</word>
+      <word start="1271" end="1278" id="s.4.w.75">option,</word>
+      <word start="1279" end="1282" id="s.4.w.76">but</word>
+      <word start="1283" end="1287" id="s.4.w.77">also</word>
+      <word start="1288" end="1294" id="s.4.w.78">offers</word>
+      <word start="1295" end="1302" id="s.4.w.79">freedom</word>
+      <word start="1303" end="1305" id="s.4.w.80">of</word>
+      <word start="1306" end="1314" id="s.4.w.81">schedule</word>
+      <word start="1315" end="1318" id="s.4.w.82">and</word>
+      <word start="1319" end="1331" id="s.4.w.83">destination.</word>
+    </sentence>
+    <sentence id="s.5" start="1332" end="2070">
+      <word start="1332" end="1339" id="s.5.w.0">Lastly,</word>
+      <word start="1340" end="1343" id="s.5.w.1">the</word>
+      <word start="1344" end="1352" id="s.5.w.2">studying</word>
+      <word start="1353" end="1363" id="s.5.w.3">conditions</word>
+      <word start="1364" end="1367" id="s.5.w.4">are</word>
+      <word start="1368" end="1374" id="s.5.w.5">better</word>
+      <word start="1375" end="1377" id="s.5.w.6">in</word>
+      <word start="1378" end="1380" id="s.5.w.7">an</word>
+      <word start="1381" end="1390" id="s.5.w.8">apartment</word>
+      <word start="1391" end="1398" id="s.5.w.9">because</word>
+      <word start="1399" end="1402" id="s.5.w.10">you</word>
+      <word start="1403" end="1408" id="s.5.w.11">don't</word>
+      <word start="1409" end="1413" id="s.5.w.12">have</word>
+      <word start="1414" end="1417" id="s.5.w.13">all</word>
+      <word start="1418" end="1421" id="s.5.w.14">the</word>
+      <word start="1422" end="1427" id="s.5.w.15">noise</word>
+      <word start="1428" end="1431" id="s.5.w.16">and</word>
+      <word start="1432" end="1444" id="s.5.w.17">distractions</word>
+      <word start="1445" end="1449" id="s.5.w.18">that</word>
+      <word start="1450" end="1453" id="s.5.w.19">you</word>
+      <word start="1454" end="1459" id="s.5.w.20">often</word>
+      <word start="1460" end="1464" id="s.5.w.21">have</word>
+      <word start="1465" end="1467" id="s.5.w.22">in</word>
+      <word start="1468" end="1480" id="s.5.w.23">dormitories.</word>
+      <word start="1481" end="1482" id="s.5.w.24">A</word>
+      <word start="1483" end="1486" id="s.5.w.25">lot</word>
+      <word start="1487" end="1489" id="s.5.w.26">of</word>
+      <word start="1490" end="1498" id="s.5.w.27">students</word>
+      <word start="1499" end="1504" id="s.5.w.28">often</word>
+      <word start="1505" end="1513" id="s.5.w.29">complain</word>
+      <word start="1514" end="1519" id="s.5.w.30">about</word>
+      <word start="1520" end="1525" id="s.5.w.31">their</word>
+      <word start="1526" end="1534" id="s.5.w.32">roommate</word>
+      <word start="1535" end="1542" id="s.5.w.33">playing</word>
+      <word start="1543" end="1548" id="s.5.w.34">music</word>
+      <word start="1549" end="1552" id="s.5.w.35">too</word>
+      <word start="1553" end="1557" id="s.5.w.36">loud</word>
+      <word start="1558" end="1560" id="s.5.w.37">or</word>
+      <word start="1561" end="1569" id="s.5.w.38">bringing</word>
+      <word start="1570" end="1577" id="s.5.w.39">friends</word>
+      <word start="1578" end="1582" id="s.5.w.40">over</word>
+      <word start="1583" end="1585" id="s.5.w.41">at</word>
+      <word start="1586" end="1599" id="s.5.w.42">inappropriate</word>
+      <word start="1600" end="1606" id="s.5.w.43">times.</word>
+      <word start="1607" end="1612" id="s.5.w.44">Since</word>
+      <word start="1613" end="1615" id="s.5.w.45">in</word>
+      <word start="1616" end="1618" id="s.5.w.46">an</word>
+      <word start="1619" end="1628" id="s.5.w.47">apartment</word>
+      <word start="1629" end="1632" id="s.5.w.48">you</word>
+      <word start="1633" end="1638" id="s.5.w.49">don't</word>
+      <word start="1639" end="1643" id="s.5.w.50">have</word>
+      <word start="1644" end="1645" id="s.5.w.51">a</word>
+      <word start="1646" end="1655" id="s.5.w.52">roommate,</word>
+      <word start="1656" end="1659" id="s.5.w.53">you</word>
+      <word start="1660" end="1665" id="s.5.w.54">won't</word>
+      <word start="1666" end="1670" id="s.5.w.55">have</word>
+      <word start="1671" end="1675" id="s.5.w.56">this</word>
+      <word start="1676" end="1684" id="s.5.w.57">problem,</word>
+      <word start="1685" end="1688" id="s.5.w.58">and</word>
+      <word start="1689" end="1691" id="s.5.w.59">as</word>
+      <word start="1692" end="1693" id="s.5.w.60">a</word>
+      <word start="1694" end="1700" id="s.5.w.61">result</word>
+      <word start="1701" end="1704" id="s.5.w.62">you</word>
+      <word start="1705" end="1710" id="s.5.w.63">would</word>
+      <word start="1711" end="1713" id="s.5.w.64">be</word>
+      <word start="1714" end="1718" id="s.5.w.65">able</word>
+      <word start="1719" end="1721" id="s.5.w.66">to</word>
+      <word start="1722" end="1733" id="s.5.w.67">concentrate</word>
+      <word start="1734" end="1741" id="s.5.w.68">better.</word>
+      <word start="1742" end="1745" id="s.5.w.69">For</word>
+      <word start="1746" end="1749" id="s.5.w.70">the</word>
+      <word start="1750" end="1754" id="s.5.w.71">same</word>
+      <word start="1755" end="1762" id="s.5.w.72">reason,</word>
+      <word start="1763" end="1766" id="s.5.w.73">you</word>
+      <word start="1767" end="1772" id="s.5.w.74">won't</word>
+      <word start="1773" end="1777" id="s.5.w.75">have</word>
+      <word start="1778" end="1779" id="s.5.w.76">a</word>
+      <word start="1780" end="1787" id="s.5.w.77">problem</word>
+      <word start="1788" end="1790" id="s.5.w.78">if</word>
+      <word start="1791" end="1794" id="s.5.w.79">you</word>
+      <word start="1795" end="1798" id="s.5.w.80">are</word>
+      <word start="1799" end="1802" id="s.5.w.81">the</word>
+      <word start="1803" end="1806" id="s.5.w.82">one</word>
+      <word start="1807" end="1810" id="s.5.w.83">who</word>
+      <word start="1811" end="1816" id="s.5.w.84">wants</word>
+      <word start="1817" end="1819" id="s.5.w.85">to</word>
+      <word start="1820" end="1824" id="s.5.w.86">play</word>
+      <word start="1825" end="1831" id="s.5.w.87">music,</word>
+      <word start="1832" end="1837" id="s.5.w.88">bring</word>
+      <word start="1838" end="1845" id="s.5.w.89">friends</word>
+      <word start="1846" end="1851" id="s.5.w.90">over,</word>
+      <word start="1852" end="1854" id="s.5.w.91">or</word>
+      <word start="1855" end="1860" id="s.5.w.92">study</word>
+      <word start="1861" end="1865" id="s.5.w.93">late</word>
+      <word start="1866" end="1868" id="s.5.w.94">at</word>
+      <word start="1869" end="1875" id="s.5.w.95">night.</word>
+      <word start="1876" end="1879" id="s.5.w.96">You</word>
+      <word start="1880" end="1883" id="s.5.w.97">set</word>
+      <word start="1884" end="1888" id="s.5.w.98">your</word>
+      <word start="1889" end="1892" id="s.5.w.99">own</word>
+      <word start="1893" end="1903" id="s.5.w.100">schedules.</word>
+      <word start="1904" end="1906" id="s.5.w.101">In</word>
+      <word start="1907" end="1910" id="s.5.w.102">the</word>
+      <word start="1911" end="1916" id="s.5.w.103">other</word>
+      <word start="1917" end="1922" id="s.5.w.104">hand,</word>
+      <word start="1923" end="1929" id="s.5.w.105">living</word>
+      <word start="1930" end="1932" id="s.5.w.106">in</word>
+      <word start="1933" end="1934" id="s.5.w.107">a</word>
+      <word start="1935" end="1945" id="s.5.w.108">dormitory,</word>
+      <word start="1946" end="1949" id="s.5.w.109">and</word>
+      <word start="1950" end="1955" id="s.5.w.110">being</word>
+      <word start="1956" end="1966" id="s.5.w.111">surrounded</word>
+      <word start="1967" end="1969" id="s.5.w.112">by</word>
+      <word start="1970" end="1978" id="s.5.w.113">students</word>
+      <word start="1979" end="1983" id="s.5.w.114">also</word>
+      <word start="1984" end="1987" id="s.5.w.115">has</word>
+      <word start="1988" end="1992" id="s.5.w.116">some</word>
+      <word start="1993" end="2004" id="s.5.w.117">advantages,</word>
+      <word start="2005" end="2009" id="s.5.w.118">like</word>
+      <word start="2010" end="2015" id="s.5.w.119">being</word>
+      <word start="2016" end="2020" id="s.5.w.120">able</word>
+      <word start="2021" end="2023" id="s.5.w.121">to</word>
+      <word start="2024" end="2027" id="s.5.w.122">get</word>
+      <word start="2028" end="2032" id="s.5.w.123">help</word>
+      <word start="2033" end="2037" id="s.5.w.124">with</word>
+      <word start="2038" end="2041" id="s.5.w.125">any</word>
+      <word start="2042" end="2050" id="s.5.w.126">academic</word>
+      <word start="2051" end="2057" id="s.5.w.127">issues</word>
+      <word start="2058" end="2062" id="s.5.w.128">from</word>
+      <word start="2063" end="2068" id="s.5.w.129">them.</word>
+    </sentence>
+    <sentence id="s.6" start="2070" end="2223">
+      <word start="2070" end="2072" id="s.6.w.0">To</word>
+      <word start="2073" end="2082" id="s.6.w.1">conclude,</word>
+      <word start="2083" end="2087" id="s.6.w.2">both</word>
+      <word start="2088" end="2095" id="s.6.w.3">options</word>
+      <word start="2096" end="2100" id="s.6.w.4">have</word>
+      <word start="2101" end="2106" id="s.6.w.5">their</word>
+      <word start="2107" end="2118" id="s.6.w.6">advantages,</word>
+      <word start="2119" end="2122" id="s.6.w.7">but</word>
+      <word start="2123" end="2133" id="s.6.w.8">personally</word>
+      <word start="2134" end="2135" id="s.6.w.9">I</word>
+      <word start="2136" end="2141" id="s.6.w.10">think</word>
+      <word start="2142" end="2145" id="s.6.w.11">the</word>
+      <word start="2146" end="2156" id="s.6.w.12">advantages</word>
+      <word start="2157" end="2159" id="s.6.w.13">of</word>
+      <word start="2160" end="2166" id="s.6.w.14">living</word>
+      <word start="2167" end="2169" id="s.6.w.15">in</word>
+      <word start="2170" end="2172" id="s.6.w.16">an</word>
+      <word start="2173" end="2182" id="s.6.w.17">apartment</word>
+      <word start="2183" end="2191" id="s.6.w.18">outshine</word>
+      <word start="2192" end="2197" id="s.6.w.19">those</word>
+      <word start="2198" end="2200" id="s.6.w.20">of</word>
+      <word start="2201" end="2207" id="s.6.w.21">living</word>
+      <word start="2208" end="2210" id="s.6.w.22">in</word>
+      <word start="2211" end="2212" id="s.6.w.23">a</word>
+      <word start="2213" end="2223" id="s.6.w.24">dormitory.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58" repr="I would prefer to live in an apartment in the community rather than in the university dormitories" spans="309|406" MajorClaim=""/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10" repr="an apartment provides a lot more freedom than a dormitory" spans="415|472" Claim="" Stance="For" link.supports="ann4 ann5 ann6 ann8"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10" repr="an apartment provides a lot more freedom than a dormitory" spans="415|472" Claim="" Stance="For" link.supports="ann4 ann5 ann6 ann8"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10" repr="an apartment provides a lot more freedom than a dormitory" spans="415|472" Claim="" Stance="For" link.supports="ann4 ann5 ann6 ann8"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10" repr="an apartment provides a lot more freedom than a dormitory" spans="415|472" Claim="" Stance="For" link.supports="ann4 ann5 ann6 ann8"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10" repr="an apartment provides a lot more freedom than a dormitory" spans="415|472" Claim="" Stance="For" link.supports="ann4 ann5 ann6 ann8"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10" repr="an apartment provides a lot more freedom than a dormitory" spans="415|472" Claim="" Stance="For" link.supports="ann4 ann5 ann6 ann8"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10" repr="an apartment provides a lot more freedom than a dormitory" spans="415|472" Claim="" Stance="For" link.supports="ann4 ann5 ann6 ann8"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10" repr="an apartment provides a lot more freedom than a dormitory" spans="415|472" Claim="" Stance="For" link.supports="ann4 ann5 ann6 ann8"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10" repr="an apartment provides a lot more freedom than a dormitory" spans="415|472" Claim="" Stance="For" link.supports="ann4 ann5 ann6 ann8"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10" repr="an apartment provides a lot more freedom than a dormitory" spans="415|472" Claim="" Stance="For" link.supports="ann4 ann5 ann6 ann8"/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28" repr="While in a dormitory you have to obey preset rules, in the apartment you set your own rules" spans="474|565" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann5" words="s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="You are free to have visits at any time or to be left alone if you want" spans="567|638" Premise=""/>
+    <annotation id="ann6" words="s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50" repr="An apartment offers more privacy" spans="640|672" Premise="" link.supports="ann7"/>
+    <annotation id="ann6" words="s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50" repr="An apartment offers more privacy" spans="640|672" Premise="" link.supports="ann7"/>
+    <annotation id="ann6" words="s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50" repr="An apartment offers more privacy" spans="640|672" Premise="" link.supports="ann7"/>
+    <annotation id="ann6" words="s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50" repr="An apartment offers more privacy" spans="640|672" Premise="" link.supports="ann7"/>
+    <annotation id="ann6" words="s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50" repr="An apartment offers more privacy" spans="640|672" Premise="" link.supports="ann7"/>
+    <annotation id="ann7" words="s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65" repr="you can choose to have your own room instead of sharing with another student" spans="681|757" Premise=""/>
+    <annotation id="ann7" words="s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65" repr="you can choose to have your own room instead of sharing with another student" spans="681|757" Premise=""/>
+    <annotation id="ann7" words="s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65" repr="you can choose to have your own room instead of sharing with another student" spans="681|757" Premise=""/>
+    <annotation id="ann7" words="s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65" repr="you can choose to have your own room instead of sharing with another student" spans="681|757" Premise=""/>
+    <annotation id="ann7" words="s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65" repr="you can choose to have your own room instead of sharing with another student" spans="681|757" Premise=""/>
+    <annotation id="ann7" words="s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65" repr="you can choose to have your own room instead of sharing with another student" spans="681|757" Premise=""/>
+    <annotation id="ann7" words="s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65" repr="you can choose to have your own room instead of sharing with another student" spans="681|757" Premise=""/>
+    <annotation id="ann7" words="s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65" repr="you can choose to have your own room instead of sharing with another student" spans="681|757" Premise=""/>
+    <annotation id="ann7" words="s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65" repr="you can choose to have your own room instead of sharing with another student" spans="681|757" Premise=""/>
+    <annotation id="ann7" words="s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65" repr="you can choose to have your own room instead of sharing with another student" spans="681|757" Premise=""/>
+    <annotation id="ann7" words="s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65" repr="you can choose to have your own room instead of sharing with another student" spans="681|757" Premise=""/>
+    <annotation id="ann7" words="s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65" repr="you can choose to have your own room instead of sharing with another student" spans="681|757" Premise=""/>
+    <annotation id="ann7" words="s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65" repr="you can choose to have your own room instead of sharing with another student" spans="681|757" Premise=""/>
+    <annotation id="ann7" words="s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65" repr="you can choose to have your own room instead of sharing with another student" spans="681|757" Premise=""/>
+    <annotation id="ann8" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="you also get more space than you would in a dormitory" spans="795|848" Premise=""/>
+    <annotation id="ann8" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="you also get more space than you would in a dormitory" spans="795|848" Premise=""/>
+    <annotation id="ann8" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="you also get more space than you would in a dormitory" spans="795|848" Premise=""/>
+    <annotation id="ann8" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="you also get more space than you would in a dormitory" spans="795|848" Premise=""/>
+    <annotation id="ann8" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="you also get more space than you would in a dormitory" spans="795|848" Premise=""/>
+    <annotation id="ann8" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="you also get more space than you would in a dormitory" spans="795|848" Premise=""/>
+    <annotation id="ann8" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="you also get more space than you would in a dormitory" spans="795|848" Premise=""/>
+    <annotation id="ann8" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="you also get more space than you would in a dormitory" spans="795|848" Premise=""/>
+    <annotation id="ann8" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="you also get more space than you would in a dormitory" spans="795|848" Premise=""/>
+    <annotation id="ann8" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="you also get more space than you would in a dormitory" spans="795|848" Premise=""/>
+    <annotation id="ann8" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="you also get more space than you would in a dormitory" spans="795|848" Premise=""/>
+    <annotation id="ann9" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15" repr="an apartment is more expensive" spans="914|944" Claim="" Stance="Against" link.attacks="ann10" link.supports="ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15" repr="an apartment is more expensive" spans="914|944" Claim="" Stance="Against" link.attacks="ann10" link.supports="ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15" repr="an apartment is more expensive" spans="914|944" Claim="" Stance="Against" link.attacks="ann10" link.supports="ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15" repr="an apartment is more expensive" spans="914|944" Claim="" Stance="Against" link.attacks="ann10" link.supports="ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15" repr="an apartment is more expensive" spans="914|944" Claim="" Stance="Against" link.attacks="ann10" link.supports="ann11 ann12 ann13"/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann10" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39" repr="you could rent the extra rooms in the apartment to other people and rent would be a lot cheaper" spans="975|1070" Premise=""/>
+    <annotation id="ann11" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="Transportation is another issue, you have to go to and return from the university everyday" spans="1072|1162" Premise=""/>
+    <annotation id="ann11" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="Transportation is another issue, you have to go to and return from the university everyday" spans="1072|1162" Premise=""/>
+    <annotation id="ann11" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="Transportation is another issue, you have to go to and return from the university everyday" spans="1072|1162" Premise=""/>
+    <annotation id="ann11" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="Transportation is another issue, you have to go to and return from the university everyday" spans="1072|1162" Premise=""/>
+    <annotation id="ann11" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="Transportation is another issue, you have to go to and return from the university everyday" spans="1072|1162" Premise=""/>
+    <annotation id="ann11" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="Transportation is another issue, you have to go to and return from the university everyday" spans="1072|1162" Premise=""/>
+    <annotation id="ann11" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="Transportation is another issue, you have to go to and return from the university everyday" spans="1072|1162" Premise=""/>
+    <annotation id="ann11" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="Transportation is another issue, you have to go to and return from the university everyday" spans="1072|1162" Premise=""/>
+    <annotation id="ann11" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="Transportation is another issue, you have to go to and return from the university everyday" spans="1072|1162" Premise=""/>
+    <annotation id="ann11" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="Transportation is another issue, you have to go to and return from the university everyday" spans="1072|1162" Premise=""/>
+    <annotation id="ann11" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="Transportation is another issue, you have to go to and return from the university everyday" spans="1072|1162" Premise=""/>
+    <annotation id="ann11" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="Transportation is another issue, you have to go to and return from the university everyday" spans="1072|1162" Premise=""/>
+    <annotation id="ann11" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="Transportation is another issue, you have to go to and return from the university everyday" spans="1072|1162" Premise=""/>
+    <annotation id="ann11" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="Transportation is another issue, you have to go to and return from the university everyday" spans="1072|1162" Premise=""/>
+    <annotation id="ann11" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="Transportation is another issue, you have to go to and return from the university everyday" spans="1072|1162" Premise=""/>
+    <annotation id="ann12" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69" repr="You could choose to use public transportation, a cheaper option, or to have a car" spans="1164|1245" Premise=""/>
+    <annotation id="ann12" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69" repr="You could choose to use public transportation, a cheaper option, or to have a car" spans="1164|1245" Premise=""/>
+    <annotation id="ann12" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69" repr="You could choose to use public transportation, a cheaper option, or to have a car" spans="1164|1245" Premise=""/>
+    <annotation id="ann12" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69" repr="You could choose to use public transportation, a cheaper option, or to have a car" spans="1164|1245" Premise=""/>
+    <annotation id="ann12" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69" repr="You could choose to use public transportation, a cheaper option, or to have a car" spans="1164|1245" Premise=""/>
+    <annotation id="ann12" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69" repr="You could choose to use public transportation, a cheaper option, or to have a car" spans="1164|1245" Premise=""/>
+    <annotation id="ann12" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69" repr="You could choose to use public transportation, a cheaper option, or to have a car" spans="1164|1245" Premise=""/>
+    <annotation id="ann12" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69" repr="You could choose to use public transportation, a cheaper option, or to have a car" spans="1164|1245" Premise=""/>
+    <annotation id="ann12" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69" repr="You could choose to use public transportation, a cheaper option, or to have a car" spans="1164|1245" Premise=""/>
+    <annotation id="ann12" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69" repr="You could choose to use public transportation, a cheaper option, or to have a car" spans="1164|1245" Premise=""/>
+    <annotation id="ann12" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69" repr="You could choose to use public transportation, a cheaper option, or to have a car" spans="1164|1245" Premise=""/>
+    <annotation id="ann12" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69" repr="You could choose to use public transportation, a cheaper option, or to have a car" spans="1164|1245" Premise=""/>
+    <annotation id="ann12" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69" repr="You could choose to use public transportation, a cheaper option, or to have a car" spans="1164|1245" Premise=""/>
+    <annotation id="ann12" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69" repr="You could choose to use public transportation, a cheaper option, or to have a car" spans="1164|1245" Premise=""/>
+    <annotation id="ann12" words="s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69" repr="You could choose to use public transportation, a cheaper option, or to have a car" spans="1164|1245" Premise=""/>
+    <annotation id="ann13" words="s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83" repr="The car is an expensive option, but also offers freedom of schedule and destination" spans="1247|1330" Premise=""/>
+    <annotation id="ann13" words="s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83" repr="The car is an expensive option, but also offers freedom of schedule and destination" spans="1247|1330" Premise=""/>
+    <annotation id="ann13" words="s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83" repr="The car is an expensive option, but also offers freedom of schedule and destination" spans="1247|1330" Premise=""/>
+    <annotation id="ann13" words="s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83" repr="The car is an expensive option, but also offers freedom of schedule and destination" spans="1247|1330" Premise=""/>
+    <annotation id="ann13" words="s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83" repr="The car is an expensive option, but also offers freedom of schedule and destination" spans="1247|1330" Premise=""/>
+    <annotation id="ann13" words="s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83" repr="The car is an expensive option, but also offers freedom of schedule and destination" spans="1247|1330" Premise=""/>
+    <annotation id="ann13" words="s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83" repr="The car is an expensive option, but also offers freedom of schedule and destination" spans="1247|1330" Premise=""/>
+    <annotation id="ann13" words="s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83" repr="The car is an expensive option, but also offers freedom of schedule and destination" spans="1247|1330" Premise=""/>
+    <annotation id="ann13" words="s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83" repr="The car is an expensive option, but also offers freedom of schedule and destination" spans="1247|1330" Premise=""/>
+    <annotation id="ann13" words="s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83" repr="The car is an expensive option, but also offers freedom of schedule and destination" spans="1247|1330" Premise=""/>
+    <annotation id="ann13" words="s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83" repr="The car is an expensive option, but also offers freedom of schedule and destination" spans="1247|1330" Premise=""/>
+    <annotation id="ann13" words="s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83" repr="The car is an expensive option, but also offers freedom of schedule and destination" spans="1247|1330" Premise=""/>
+    <annotation id="ann13" words="s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83" repr="The car is an expensive option, but also offers freedom of schedule and destination" spans="1247|1330" Premise=""/>
+    <annotation id="ann13" words="s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83" repr="The car is an expensive option, but also offers freedom of schedule and destination" spans="1247|1330" Premise=""/>
+    <annotation id="ann14" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8" repr="the studying conditions are better in an apartment" spans="1340|1390" Claim="" Stance="For" link.supports="ann17 ann16 ann15 ann20 ann21" link.attacks="ann22"/>
+    <annotation id="ann14" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8" repr="the studying conditions are better in an apartment" spans="1340|1390" Claim="" Stance="For" link.supports="ann17 ann16 ann15 ann20 ann21" link.attacks="ann22"/>
+    <annotation id="ann14" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8" repr="the studying conditions are better in an apartment" spans="1340|1390" Claim="" Stance="For" link.supports="ann17 ann16 ann15 ann20 ann21" link.attacks="ann22"/>
+    <annotation id="ann14" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8" repr="the studying conditions are better in an apartment" spans="1340|1390" Claim="" Stance="For" link.supports="ann17 ann16 ann15 ann20 ann21" link.attacks="ann22"/>
+    <annotation id="ann14" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8" repr="the studying conditions are better in an apartment" spans="1340|1390" Claim="" Stance="For" link.supports="ann17 ann16 ann15 ann20 ann21" link.attacks="ann22"/>
+    <annotation id="ann14" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8" repr="the studying conditions are better in an apartment" spans="1340|1390" Claim="" Stance="For" link.supports="ann17 ann16 ann15 ann20 ann21" link.attacks="ann22"/>
+    <annotation id="ann14" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8" repr="the studying conditions are better in an apartment" spans="1340|1390" Claim="" Stance="For" link.supports="ann17 ann16 ann15 ann20 ann21" link.attacks="ann22"/>
+    <annotation id="ann14" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8" repr="the studying conditions are better in an apartment" spans="1340|1390" Claim="" Stance="For" link.supports="ann17 ann16 ann15 ann20 ann21" link.attacks="ann22"/>
+    <annotation id="ann15" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="you don't have all the noise and distractions that you often have in dormitories" spans="1399|1479" Premise=""/>
+    <annotation id="ann15" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="you don't have all the noise and distractions that you often have in dormitories" spans="1399|1479" Premise=""/>
+    <annotation id="ann15" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="you don't have all the noise and distractions that you often have in dormitories" spans="1399|1479" Premise=""/>
+    <annotation id="ann15" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="you don't have all the noise and distractions that you often have in dormitories" spans="1399|1479" Premise=""/>
+    <annotation id="ann15" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="you don't have all the noise and distractions that you often have in dormitories" spans="1399|1479" Premise=""/>
+    <annotation id="ann15" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="you don't have all the noise and distractions that you often have in dormitories" spans="1399|1479" Premise=""/>
+    <annotation id="ann15" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="you don't have all the noise and distractions that you often have in dormitories" spans="1399|1479" Premise=""/>
+    <annotation id="ann15" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="you don't have all the noise and distractions that you often have in dormitories" spans="1399|1479" Premise=""/>
+    <annotation id="ann15" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="you don't have all the noise and distractions that you often have in dormitories" spans="1399|1479" Premise=""/>
+    <annotation id="ann15" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="you don't have all the noise and distractions that you often have in dormitories" spans="1399|1479" Premise=""/>
+    <annotation id="ann15" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="you don't have all the noise and distractions that you often have in dormitories" spans="1399|1479" Premise=""/>
+    <annotation id="ann15" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="you don't have all the noise and distractions that you often have in dormitories" spans="1399|1479" Premise=""/>
+    <annotation id="ann15" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="you don't have all the noise and distractions that you often have in dormitories" spans="1399|1479" Premise=""/>
+    <annotation id="ann15" words="s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="you don't have all the noise and distractions that you often have in dormitories" spans="1399|1479" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann16" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43" repr="A lot of students often complain about their roommate playing music too loud or bringing friends over at inappropriate times" spans="1481|1605" Premise=""/>
+    <annotation id="ann18" words="s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="in an apartment you don't have a roommate" spans="1613|1654" Premise=""/>
+    <annotation id="ann18" words="s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="in an apartment you don't have a roommate" spans="1613|1654" Premise=""/>
+    <annotation id="ann18" words="s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="in an apartment you don't have a roommate" spans="1613|1654" Premise=""/>
+    <annotation id="ann18" words="s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="in an apartment you don't have a roommate" spans="1613|1654" Premise=""/>
+    <annotation id="ann18" words="s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="in an apartment you don't have a roommate" spans="1613|1654" Premise=""/>
+    <annotation id="ann18" words="s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="in an apartment you don't have a roommate" spans="1613|1654" Premise=""/>
+    <annotation id="ann18" words="s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="in an apartment you don't have a roommate" spans="1613|1654" Premise=""/>
+    <annotation id="ann18" words="s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="in an apartment you don't have a roommate" spans="1613|1654" Premise=""/>
+    <annotation id="ann19" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57" repr="you won't have this problem" spans="1656|1683" Premise="" link.supports="ann18"/>
+    <annotation id="ann19" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57" repr="you won't have this problem" spans="1656|1683" Premise="" link.supports="ann18"/>
+    <annotation id="ann19" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57" repr="you won't have this problem" spans="1656|1683" Premise="" link.supports="ann18"/>
+    <annotation id="ann19" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57" repr="you won't have this problem" spans="1656|1683" Premise="" link.supports="ann18"/>
+    <annotation id="ann19" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57" repr="you won't have this problem" spans="1656|1683" Premise="" link.supports="ann18"/>
+    <annotation id="ann17" words="s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68" repr="you would be able to concentrate better" spans="1701|1740" Premise="" link.supports="ann19"/>
+    <annotation id="ann17" words="s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68" repr="you would be able to concentrate better" spans="1701|1740" Premise="" link.supports="ann19"/>
+    <annotation id="ann17" words="s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68" repr="you would be able to concentrate better" spans="1701|1740" Premise="" link.supports="ann19"/>
+    <annotation id="ann17" words="s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68" repr="you would be able to concentrate better" spans="1701|1740" Premise="" link.supports="ann19"/>
+    <annotation id="ann17" words="s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68" repr="you would be able to concentrate better" spans="1701|1740" Premise="" link.supports="ann19"/>
+    <annotation id="ann17" words="s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68" repr="you would be able to concentrate better" spans="1701|1740" Premise="" link.supports="ann19"/>
+    <annotation id="ann17" words="s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68" repr="you would be able to concentrate better" spans="1701|1740" Premise="" link.supports="ann19"/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann20" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84 s.5.w.85 s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92 s.5.w.93 s.5.w.94 s.5.w.95" repr="you won't have a problem if you are the one who wants to play music, bring friends over, or study late at night" spans="1763|1874" Premise=""/>
+    <annotation id="ann21" words="s.5.w.96 s.5.w.97 s.5.w.98 s.5.w.99 s.5.w.100" repr="You set your own schedules" spans="1876|1902" Premise=""/>
+    <annotation id="ann21" words="s.5.w.96 s.5.w.97 s.5.w.98 s.5.w.99 s.5.w.100" repr="You set your own schedules" spans="1876|1902" Premise=""/>
+    <annotation id="ann21" words="s.5.w.96 s.5.w.97 s.5.w.98 s.5.w.99 s.5.w.100" repr="You set your own schedules" spans="1876|1902" Premise=""/>
+    <annotation id="ann21" words="s.5.w.96 s.5.w.97 s.5.w.98 s.5.w.99 s.5.w.100" repr="You set your own schedules" spans="1876|1902" Premise=""/>
+    <annotation id="ann21" words="s.5.w.96 s.5.w.97 s.5.w.98 s.5.w.99 s.5.w.100" repr="You set your own schedules" spans="1876|1902" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann22" words="s.5.w.105 s.5.w.106 s.5.w.107 s.5.w.108 s.5.w.109 s.5.w.110 s.5.w.111 s.5.w.112 s.5.w.113 s.5.w.114 s.5.w.115 s.5.w.116 s.5.w.117 s.5.w.118 s.5.w.119 s.5.w.120 s.5.w.121 s.5.w.122 s.5.w.123 s.5.w.124 s.5.w.125 s.5.w.126 s.5.w.127 s.5.w.128 s.5.w.129" repr="living in a dormitory, and being surrounded by students also has some advantages, like being able to get help with any academic issues from them" spans="1923|2067" Premise=""/>
+    <annotation id="ann2" words="s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24" repr="the advantages of living in an apartment outshine those of living in a dormitory" spans="2142|2222" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24" repr="the advantages of living in an apartment outshine those of living in a dormitory" spans="2142|2222" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24" repr="the advantages of living in an apartment outshine those of living in a dormitory" spans="2142|2222" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24" repr="the advantages of living in an apartment outshine those of living in a dormitory" spans="2142|2222" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24" repr="the advantages of living in an apartment outshine those of living in a dormitory" spans="2142|2222" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24" repr="the advantages of living in an apartment outshine those of living in a dormitory" spans="2142|2222" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24" repr="the advantages of living in an apartment outshine those of living in a dormitory" spans="2142|2222" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24" repr="the advantages of living in an apartment outshine those of living in a dormitory" spans="2142|2222" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24" repr="the advantages of living in an apartment outshine those of living in a dormitory" spans="2142|2222" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24" repr="the advantages of living in an apartment outshine those of living in a dormitory" spans="2142|2222" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24" repr="the advantages of living in an apartment outshine those of living in a dormitory" spans="2142|2222" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24" repr="the advantages of living in an apartment outshine those of living in a dormitory" spans="2142|2222" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24" repr="the advantages of living in an apartment outshine those of living in a dormitory" spans="2142|2222" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24" repr="the advantages of living in an apartment outshine those of living in a dormitory" spans="2142|2222" MajorClaim=""/>
+  </annotations>
+</document>

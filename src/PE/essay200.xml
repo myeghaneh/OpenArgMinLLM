@@ -1,0 +1,620 @@
+<document source="essay200">
+  <sentences>
+    <sentence id="s.0" start="0" end="60">
+      <word start="0" end="4" id="s.0.w.0">Some</word>
+      <word start="5" end="11" id="s.0.w.1">people</word>
+      <word start="12" end="19" id="s.0.w.2">believe</word>
+      <word start="20" end="24" id="s.0.w.3">that</word>
+      <word start="25" end="28" id="s.0.w.4">the</word>
+      <word start="29" end="34" id="s.0.w.5">Earth</word>
+      <word start="35" end="37" id="s.0.w.6">is</word>
+      <word start="38" end="43" id="s.0.w.7">being</word>
+      <word start="44" end="50" id="s.0.w.8">harmed</word>
+      <word start="51" end="53" id="s.0.w.9">by</word>
+      <word start="54" end="59" id="s.0.w.10">human</word>
+    </sentence>
+    <sentence id="s.1" start="60" end="61"/>
+    <sentence id="s.2" start="61" end="471">
+      <word start="61" end="68" id="s.2.w.0">Whether</word>
+      <word start="69" end="74" id="s.2.w.1">human</word>
+      <word start="75" end="83" id="s.2.w.2">activity</word>
+      <word start="84" end="86" id="s.2.w.3">is</word>
+      <word start="87" end="93" id="s.2.w.4">making</word>
+      <word start="94" end="97" id="s.2.w.5">the</word>
+      <word start="98" end="103" id="s.2.w.6">Earth</word>
+      <word start="104" end="105" id="s.2.w.7">a</word>
+      <word start="106" end="112" id="s.2.w.8">better</word>
+      <word start="113" end="118" id="s.2.w.9">place</word>
+      <word start="119" end="121" id="s.2.w.10">to</word>
+      <word start="122" end="126" id="s.2.w.11">live</word>
+      <word start="127" end="129" id="s.2.w.12">or</word>
+      <word start="130" end="138" id="s.2.w.13">damaging</word>
+      <word start="139" end="141" id="s.2.w.14">it</word>
+      <word start="142" end="144" id="s.2.w.15">is</word>
+      <word start="145" end="146" id="s.2.w.16">a</word>
+      <word start="147" end="156" id="s.2.w.17">debatable</word>
+      <word start="157" end="163" id="s.2.w.18">issue.</word>
+      <word start="164" end="168" id="s.2.w.19">Some</word>
+      <word start="169" end="175" id="s.2.w.20">people</word>
+      <word start="176" end="184" id="s.2.w.21">advocate</word>
+      <word start="185" end="188" id="s.2.w.22">the</word>
+      <word start="189" end="193" id="s.2.w.23">idea</word>
+      <word start="194" end="198" id="s.2.w.24">that</word>
+      <word start="199" end="204" id="s.2.w.25">human</word>
+      <word start="205" end="213" id="s.2.w.26">activity</word>
+      <word start="214" end="216" id="s.2.w.27">is</word>
+      <word start="217" end="231" id="s.2.w.28">advantageously</word>
+      <word start="232" end="243" id="s.2.w.29">influencing</word>
+      <word start="244" end="246" id="s.2.w.30">to</word>
+      <word start="247" end="250" id="s.2.w.31">the</word>
+      <word start="251" end="257" id="s.2.w.32">Earth.</word>
+      <word start="258" end="266" id="s.2.w.33">However,</word>
+      <word start="267" end="268" id="s.2.w.34">I</word>
+      <word start="269" end="277" id="s.2.w.35">strongly</word>
+      <word start="278" end="285" id="s.2.w.36">believe</word>
+      <word start="286" end="290" id="s.2.w.37">that</word>
+      <word start="291" end="296" id="s.2.w.38">human</word>
+      <word start="297" end="307" id="s.2.w.39">activities</word>
+      <word start="308" end="311" id="s.2.w.40">are</word>
+      <word start="312" end="318" id="s.2.w.41">having</word>
+      <word start="319" end="320" id="s.2.w.42">a</word>
+      <word start="321" end="324" id="s.2.w.43">bad</word>
+      <word start="325" end="331" id="s.2.w.44">effect</word>
+      <word start="332" end="336" id="s.2.w.45">upon</word>
+      <word start="337" end="340" id="s.2.w.46">our</word>
+      <word start="341" end="348" id="s.2.w.47">planet,</word>
+      <word start="349" end="352" id="s.2.w.48">for</word>
+      <word start="353" end="358" id="s.2.w.49">human</word>
+      <word start="359" end="362" id="s.2.w.50">are</word>
+      <word start="363" end="372" id="s.2.w.51">polluting</word>
+      <word start="373" end="376" id="s.2.w.52">the</word>
+      <word start="377" end="384" id="s.2.w.53">Earth's</word>
+      <word start="385" end="397" id="s.2.w.54">environment,</word>
+      <word start="398" end="408" id="s.2.w.55">exhausting</word>
+      <word start="409" end="416" id="s.2.w.56">natural</word>
+      <word start="417" end="425" id="s.2.w.57">resource</word>
+      <word start="426" end="429" id="s.2.w.58">and</word>
+      <word start="430" end="441" id="s.2.w.59">threatening</word>
+      <word start="442" end="445" id="s.2.w.60">the</word>
+      <word start="446" end="452" id="s.2.w.61">living</word>
+      <word start="453" end="455" id="s.2.w.62">of</word>
+      <word start="456" end="461" id="s.2.w.63">other</word>
+      <word start="462" end="470" id="s.2.w.64">species.</word>
+    </sentence>
+    <sentence id="s.3" start="471" end="920">
+      <word start="471" end="477" id="s.3.w.0">People</word>
+      <word start="478" end="481" id="s.3.w.1">are</word>
+      <word start="482" end="492" id="s.3.w.2">corrupting</word>
+      <word start="493" end="498" id="s.3.w.3">their</word>
+      <word start="499" end="509" id="s.3.w.4">ecosphere.</word>
+      <word start="510" end="512" id="s.3.w.5">In</word>
+      <word start="513" end="519" id="s.3.w.6">recent</word>
+      <word start="520" end="528" id="s.3.w.7">decades,</word>
+      <word start="529" end="541" id="s.3.w.8">concurrently</word>
+      <word start="542" end="546" id="s.3.w.9">with</word>
+      <word start="547" end="550" id="s.3.w.10">the</word>
+      <word start="551" end="559" id="s.3.w.11">increase</word>
+      <word start="560" end="562" id="s.3.w.12">of</word>
+      <word start="563" end="568" id="s.3.w.13">human</word>
+      <word start="569" end="577" id="s.3.w.14">consume,</word>
+      <word start="578" end="581" id="s.3.w.15">the</word>
+      <word start="582" end="587" id="s.3.w.16">waste</word>
+      <word start="588" end="597" id="s.3.w.17">discarded</word>
+      <word start="598" end="600" id="s.3.w.18">by</word>
+      <word start="601" end="606" id="s.3.w.19">human</word>
+      <word start="607" end="611" id="s.3.w.20">also</word>
+      <word start="612" end="623" id="s.3.w.21">multiplies.</word>
+      <word start="624" end="629" id="s.3.w.22">These</word>
+      <word start="630" end="636" id="s.3.w.23">wastes</word>
+      <word start="637" end="646" id="s.3.w.24">including</word>
+      <word start="647" end="656" id="s.3.w.25">household</word>
+      <word start="657" end="662" id="s.3.w.26">waste</word>
+      <word start="663" end="666" id="s.3.w.27">and</word>
+      <word start="667" end="677" id="s.3.w.28">industrial</word>
+      <word start="678" end="683" id="s.3.w.29">waste</word>
+      <word start="684" end="687" id="s.3.w.30">are</word>
+      <word start="688" end="690" id="s.3.w.31">so</word>
+      <word start="691" end="694" id="s.3.w.32">big</word>
+      <word start="695" end="699" id="s.3.w.33">that</word>
+      <word start="700" end="701" id="s.3.w.34">a</word>
+      <word start="702" end="707" id="s.3.w.35">"new"</word>
+      <word start="708" end="717" id="s.3.w.36">continent</word>
+      <word start="718" end="720" id="s.3.w.37">is</word>
+      <word start="721" end="724" id="s.3.w.38">now</word>
+      <word start="725" end="730" id="s.3.w.39">being</word>
+      <word start="731" end="737" id="s.3.w.40">formed</word>
+      <word start="738" end="740" id="s.3.w.41">in</word>
+      <word start="741" end="744" id="s.3.w.42">the</word>
+      <word start="745" end="748" id="s.3.w.43">sea</word>
+      <word start="749" end="753" id="s.3.w.44">from</word>
+      <word start="754" end="762" id="s.3.w.45">garbage.</word>
+      <word start="763" end="775" id="s.3.w.46">Furthermore,</word>
+      <word start="776" end="779" id="s.3.w.47">the</word>
+      <word start="780" end="790" id="s.3.w.48">industrial</word>
+      <word start="791" end="798" id="s.3.w.49">exhaust</word>
+      <word start="799" end="804" id="s.3.w.50">gases</word>
+      <word start="805" end="808" id="s.3.w.51">are</word>
+      <word start="809" end="821" id="s.3.w.52">adulterating</word>
+      <word start="822" end="825" id="s.3.w.53">the</word>
+      <word start="826" end="830" id="s.3.w.54">air,</word>
+      <word start="831" end="838" id="s.3.w.55">causing</word>
+      <word start="839" end="842" id="s.3.w.56">the</word>
+      <word start="843" end="855" id="s.3.w.57">insalubrious</word>
+      <word start="856" end="866" id="s.3.w.58">phenomenon</word>
+      <word start="867" end="871" id="s.3.w.59">such</word>
+      <word start="872" end="874" id="s.3.w.60">as</word>
+      <word start="875" end="879" id="s.3.w.61">acid</word>
+      <word start="880" end="885" id="s.3.w.62">rain,</word>
+      <word start="886" end="892" id="s.3.w.63">global</word>
+      <word start="893" end="900" id="s.3.w.64">warming</word>
+      <word start="901" end="903" id="s.3.w.65">or</word>
+      <word start="904" end="911" id="s.3.w.66">climate</word>
+      <word start="912" end="919" id="s.3.w.67">change.</word>
+    </sentence>
+    <sentence id="s.4" start="920" end="1434">
+      <word start="920" end="928" id="s.4.w.0">Besides,</word>
+      <word start="929" end="935" id="s.4.w.1">people</word>
+      <word start="936" end="939" id="s.4.w.2">are</word>
+      <word start="940" end="948" id="s.4.w.3">draining</word>
+      <word start="949" end="952" id="s.4.w.4">the</word>
+      <word start="953" end="960" id="s.4.w.5">Earth's</word>
+      <word start="961" end="968" id="s.4.w.6">natural</word>
+      <word start="969" end="979" id="s.4.w.7">resources.</word>
+      <word start="980" end="985" id="s.4.w.8">These</word>
+      <word start="986" end="995" id="s.4.w.9">resources</word>
+      <word start="996" end="1000" id="s.4.w.10">such</word>
+      <word start="1001" end="1003" id="s.4.w.11">as</word>
+      <word start="1004" end="1008" id="s.4.w.12">oil,</word>
+      <word start="1009" end="1013" id="s.4.w.13">coal</word>
+      <word start="1014" end="1017" id="s.4.w.14">are</word>
+      <word start="1018" end="1023" id="s.4.w.15">vital</word>
+      <word start="1024" end="1027" id="s.4.w.16">for</word>
+      <word start="1028" end="1033" id="s.4.w.17">human</word>
+      <word start="1034" end="1043" id="s.4.w.18">activity,</word>
+      <word start="1044" end="1053" id="s.4.w.19">therefore</word>
+      <word start="1054" end="1063" id="s.4.w.20">nowadays,</word>
+      <word start="1064" end="1067" id="s.4.w.21">the</word>
+      <word start="1068" end="1080" id="s.4.w.22">exploitation</word>
+      <word start="1081" end="1091" id="s.4.w.23">activities</word>
+      <word start="1092" end="1094" id="s.4.w.24">of</word>
+      <word start="1095" end="1100" id="s.4.w.25">these</word>
+      <word start="1101" end="1110" id="s.4.w.26">resources</word>
+      <word start="1111" end="1114" id="s.4.w.27">are</word>
+      <word start="1115" end="1125" id="s.4.w.28">increasing</word>
+      <word start="1126" end="1138" id="s.4.w.29">dramatically</word>
+      <word start="1139" end="1141" id="s.4.w.30">to</word>
+      <word start="1142" end="1147" id="s.4.w.31">adapt</word>
+      <word start="1148" end="1150" id="s.4.w.32">to</word>
+      <word start="1151" end="1154" id="s.4.w.33">the</word>
+      <word start="1155" end="1163" id="s.4.w.34">infinite</word>
+      <word start="1164" end="1168" id="s.4.w.35">need</word>
+      <word start="1169" end="1171" id="s.4.w.36">of</word>
+      <word start="1172" end="1179" id="s.4.w.37">people.</word>
+      <word start="1180" end="1191" id="s.4.w.38">Researchers</word>
+      <word start="1192" end="1201" id="s.4.w.39">indicated</word>
+      <word start="1202" end="1206" id="s.4.w.40">that</word>
+      <word start="1207" end="1211" id="s.4.w.41">most</word>
+      <word start="1212" end="1214" id="s.4.w.42">of</word>
+      <word start="1215" end="1222" id="s.4.w.43">natural</word>
+      <word start="1223" end="1232" id="s.4.w.44">resources</word>
+      <word start="1233" end="1236" id="s.4.w.45">are</word>
+      <word start="1237" end="1250" id="s.4.w.46">un-recyclable</word>
+      <word start="1251" end="1254" id="s.4.w.47">and</word>
+      <word start="1255" end="1259" id="s.4.w.48">only</word>
+      <word start="1260" end="1267" id="s.4.w.49">several</word>
+      <word start="1268" end="1275" id="s.4.w.50">decades</word>
+      <word start="1276" end="1282" id="s.4.w.51">after,</word>
+      <word start="1283" end="1286" id="s.4.w.52">the</word>
+      <word start="1287" end="1294" id="s.4.w.53">Earth's</word>
+      <word start="1295" end="1302" id="s.4.w.54">natural</word>
+      <word start="1303" end="1312" id="s.4.w.55">resources</word>
+      <word start="1313" end="1316" id="s.4.w.56">are</word>
+      <word start="1317" end="1324" id="s.4.w.57">totally</word>
+      <word start="1325" end="1335" id="s.4.w.58">exhausted.</word>
+      <word start="1336" end="1338" id="s.4.w.59">At</word>
+      <word start="1339" end="1343" id="s.4.w.60">that</word>
+      <word start="1344" end="1349" id="s.4.w.61">time,</word>
+      <word start="1350" end="1355" id="s.4.w.62">human</word>
+      <word start="1356" end="1364" id="s.4.w.63">activity</word>
+      <word start="1365" end="1369" id="s.4.w.64">will</word>
+      <word start="1370" end="1372" id="s.4.w.65">be</word>
+      <word start="1373" end="1382" id="s.4.w.66">seriously</word>
+      <word start="1383" end="1391" id="s.4.w.67">affected</word>
+      <word start="1392" end="1395" id="s.4.w.68">due</word>
+      <word start="1396" end="1398" id="s.4.w.69">to</word>
+      <word start="1399" end="1402" id="s.4.w.70">the</word>
+      <word start="1403" end="1413" id="s.4.w.71">dependence</word>
+      <word start="1414" end="1416" id="s.4.w.72">on</word>
+      <word start="1417" end="1422" id="s.4.w.73">these</word>
+      <word start="1423" end="1433" id="s.4.w.74">resources.</word>
+    </sentence>
+    <sentence id="s.5" start="1434" end="1978">
+      <word start="1434" end="1439" id="s.5.w.0">Also,</word>
+      <word start="1440" end="1446" id="s.5.w.1">people</word>
+      <word start="1447" end="1450" id="s.5.w.2">are</word>
+      <word start="1451" end="1462" id="s.5.w.3">endangering</word>
+      <word start="1463" end="1468" id="s.5.w.4">other</word>
+      <word start="1469" end="1477" id="s.5.w.5">species'</word>
+      <word start="1478" end="1483" id="s.5.w.6">live.</word>
+      <word start="1484" end="1491" id="s.5.w.7">Hunting</word>
+      <word start="1492" end="1495" id="s.5.w.8">has</word>
+      <word start="1496" end="1500" id="s.5.w.9">been</word>
+      <word start="1501" end="1502" id="s.5.w.10">a</word>
+      <word start="1503" end="1514" id="s.5.w.11">fundamental</word>
+      <word start="1515" end="1523" id="s.5.w.12">activity</word>
+      <word start="1524" end="1526" id="s.5.w.13">of</word>
+      <word start="1527" end="1532" id="s.5.w.14">human</word>
+      <word start="1533" end="1536" id="s.5.w.15">for</word>
+      <word start="1537" end="1543" id="s.5.w.16">having</word>
+      <word start="1544" end="1549" id="s.5.w.17">food.</word>
+      <word start="1550" end="1557" id="s.5.w.18">Through</word>
+      <word start="1558" end="1565" id="s.5.w.19">million</word>
+      <word start="1566" end="1571" id="s.5.w.20">years</word>
+      <word start="1572" end="1574" id="s.5.w.21">of</word>
+      <word start="1575" end="1583" id="s.5.w.22">hunting,</word>
+      <word start="1584" end="1594" id="s.5.w.23">especially</word>
+      <word start="1595" end="1597" id="s.5.w.24">in</word>
+      <word start="1598" end="1604" id="s.5.w.25">recent</word>
+      <word start="1605" end="1614" id="s.5.w.26">centuries</word>
+      <word start="1615" end="1619" id="s.5.w.27">with</word>
+      <word start="1620" end="1623" id="s.5.w.28">the</word>
+      <word start="1624" end="1634" id="s.5.w.29">innovation</word>
+      <word start="1635" end="1637" id="s.5.w.30">of</word>
+      <word start="1638" end="1643" id="s.5.w.31">rifle</word>
+      <word start="1644" end="1647" id="s.5.w.32">and</word>
+      <word start="1648" end="1657" id="s.5.w.33">dynamite,</word>
+      <word start="1658" end="1664" id="s.5.w.34">people</word>
+      <word start="1665" end="1669" id="s.5.w.35">have</word>
+      <word start="1670" end="1676" id="s.5.w.36">killed</word>
+      <word start="1677" end="1681" id="s.5.w.37">many</word>
+      <word start="1682" end="1689" id="s.5.w.38">animals</word>
+      <word start="1690" end="1693" id="s.5.w.39">and</word>
+      <word start="1694" end="1698" id="s.5.w.40">even</word>
+      <word start="1699" end="1703" id="s.5.w.41">have</word>
+      <word start="1704" end="1708" id="s.5.w.42">made</word>
+      <word start="1709" end="1713" id="s.5.w.43">some</word>
+      <word start="1714" end="1719" id="s.5.w.44">kinds</word>
+      <word start="1720" end="1722" id="s.5.w.45">of</word>
+      <word start="1723" end="1727" id="s.5.w.46">them</word>
+      <word start="1728" end="1734" id="s.5.w.47">become</word>
+      <word start="1735" end="1743" id="s.5.w.48">extinct.</word>
+      <word start="1744" end="1753" id="s.5.w.49">Moreover,</word>
+      <word start="1754" end="1761" id="s.5.w.50">people,</word>
+      <word start="1762" end="1771" id="s.5.w.51">suffering</word>
+      <word start="1772" end="1776" id="s.5.w.52">from</word>
+      <word start="1777" end="1780" id="s.5.w.53">the</word>
+      <word start="1781" end="1791" id="s.5.w.54">population</word>
+      <word start="1792" end="1801" id="s.5.w.55">pressure,</word>
+      <word start="1802" end="1805" id="s.5.w.56">are</word>
+      <word start="1806" end="1815" id="s.5.w.57">expanding</word>
+      <word start="1816" end="1821" id="s.5.w.58">their</word>
+      <word start="1822" end="1828" id="s.5.w.59">living</word>
+      <word start="1829" end="1834" id="s.5.w.60">area;</word>
+      <word start="1835" end="1848" id="s.5.w.61">consequently,</word>
+      <word start="1849" end="1852" id="s.5.w.62">the</word>
+      <word start="1853" end="1859" id="s.5.w.63">living</word>
+      <word start="1860" end="1864" id="s.5.w.64">area</word>
+      <word start="1865" end="1867" id="s.5.w.65">of</word>
+      <word start="1868" end="1873" id="s.5.w.66">other</word>
+      <word start="1874" end="1881" id="s.5.w.67">species</word>
+      <word start="1882" end="1891" id="s.5.w.68">narrowed.</word>
+      <word start="1892" end="1896" id="s.5.w.69">This</word>
+      <word start="1897" end="1906" id="s.5.w.70">narrowing</word>
+      <word start="1907" end="1909" id="s.5.w.71">of</word>
+      <word start="1910" end="1916" id="s.5.w.72">living</word>
+      <word start="1917" end="1923" id="s.5.w.73">region</word>
+      <word start="1924" end="1926" id="s.5.w.74">is</word>
+      <word start="1927" end="1934" id="s.5.w.75">pushing</word>
+      <word start="1935" end="1939" id="s.5.w.76">many</word>
+      <word start="1940" end="1949" id="s.5.w.77">creatures</word>
+      <word start="1950" end="1952" id="s.5.w.78">to</word>
+      <word start="1953" end="1956" id="s.5.w.79">the</word>
+      <word start="1957" end="1962" id="s.5.w.80">brink</word>
+      <word start="1963" end="1965" id="s.5.w.81">of</word>
+      <word start="1966" end="1977" id="s.5.w.82">extinction.</word>
+    </sentence>
+    <sentence id="s.6" start="1978" end="2186">
+      <word start="1978" end="1981" id="s.6.w.0">All</word>
+      <word start="1982" end="1984" id="s.6.w.1">in</word>
+      <word start="1985" end="1989" id="s.6.w.2">all,</word>
+      <word start="1990" end="1994" id="s.6.w.3">from</word>
+      <word start="1995" end="2004" id="s.6.w.4">discussed</word>
+      <word start="2005" end="2013" id="s.6.w.5">reasons,</word>
+      <word start="2014" end="2016" id="s.6.w.6">we</word>
+      <word start="2017" end="2020" id="s.6.w.7">can</word>
+      <word start="2021" end="2029" id="s.6.w.8">conclude</word>
+      <word start="2030" end="2034" id="s.6.w.9">that</word>
+      <word start="2035" end="2040" id="s.6.w.10">human</word>
+      <word start="2041" end="2049" id="s.6.w.11">activity</word>
+      <word start="2050" end="2053" id="s.6.w.12">are</word>
+      <word start="2054" end="2063" id="s.6.w.13">gradually</word>
+      <word start="2064" end="2071" id="s.6.w.14">destroy</word>
+      <word start="2072" end="2075" id="s.6.w.15">the</word>
+      <word start="2076" end="2081" id="s.6.w.16">Earth</word>
+      <word start="2082" end="2087" id="s.6.w.17">since</word>
+      <word start="2088" end="2090" id="s.6.w.18">it</word>
+      <word start="2091" end="2093" id="s.6.w.19">is</word>
+      <word start="2094" end="2103" id="s.6.w.20">polluting</word>
+      <word start="2104" end="2107" id="s.6.w.21">the</word>
+      <word start="2108" end="2113" id="s.6.w.22">Earth</word>
+      <word start="2114" end="2126" id="s.6.w.23">environment,</word>
+      <word start="2127" end="2136" id="s.6.w.24">depleting</word>
+      <word start="2137" end="2140" id="s.6.w.25">the</word>
+      <word start="2141" end="2149" id="s.6.w.26">resource</word>
+      <word start="2150" end="2153" id="s.6.w.27">and</word>
+      <word start="2154" end="2164" id="s.6.w.28">imperiling</word>
+      <word start="2165" end="2170" id="s.6.w.29">other</word>
+      <word start="2171" end="2179" id="s.6.w.30">species'</word>
+      <word start="2180" end="2186" id="s.6.w.31">lives.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann1" words="s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47" repr="human activities are having a bad effect upon our planet" spans="291|347" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47" repr="human activities are having a bad effect upon our planet" spans="291|347" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47" repr="human activities are having a bad effect upon our planet" spans="291|347" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47" repr="human activities are having a bad effect upon our planet" spans="291|347" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47" repr="human activities are having a bad effect upon our planet" spans="291|347" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47" repr="human activities are having a bad effect upon our planet" spans="291|347" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47" repr="human activities are having a bad effect upon our planet" spans="291|347" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47" repr="human activities are having a bad effect upon our planet" spans="291|347" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47" repr="human activities are having a bad effect upon our planet" spans="291|347" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47" repr="human activities are having a bad effect upon our planet" spans="291|347" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59 s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64" repr="human are polluting the Earth's environment, exhausting natural resource and threatening the living of other species" spans="353|469" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59 s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64" repr="human are polluting the Earth's environment, exhausting natural resource and threatening the living of other species" spans="353|469" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59 s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64" repr="human are polluting the Earth's environment, exhausting natural resource and threatening the living of other species" spans="353|469" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59 s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64" repr="human are polluting the Earth's environment, exhausting natural resource and threatening the living of other species" spans="353|469" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59 s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64" repr="human are polluting the Earth's environment, exhausting natural resource and threatening the living of other species" spans="353|469" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59 s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64" repr="human are polluting the Earth's environment, exhausting natural resource and threatening the living of other species" spans="353|469" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59 s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64" repr="human are polluting the Earth's environment, exhausting natural resource and threatening the living of other species" spans="353|469" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59 s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64" repr="human are polluting the Earth's environment, exhausting natural resource and threatening the living of other species" spans="353|469" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59 s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64" repr="human are polluting the Earth's environment, exhausting natural resource and threatening the living of other species" spans="353|469" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59 s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64" repr="human are polluting the Earth's environment, exhausting natural resource and threatening the living of other species" spans="353|469" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59 s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64" repr="human are polluting the Earth's environment, exhausting natural resource and threatening the living of other species" spans="353|469" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59 s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64" repr="human are polluting the Earth's environment, exhausting natural resource and threatening the living of other species" spans="353|469" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59 s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64" repr="human are polluting the Earth's environment, exhausting natural resource and threatening the living of other species" spans="353|469" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59 s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64" repr="human are polluting the Earth's environment, exhausting natural resource and threatening the living of other species" spans="353|469" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59 s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64" repr="human are polluting the Earth's environment, exhausting natural resource and threatening the living of other species" spans="353|469" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59 s.2.w.60 s.2.w.61 s.2.w.62 s.2.w.63 s.2.w.64" repr="human are polluting the Earth's environment, exhausting natural resource and threatening the living of other species" spans="353|469" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4" repr="People are corrupting their ecosphere" spans="471|508" Claim="" Stance="For" link.supports="ann4 ann5 ann6"/>
+    <annotation id="ann3" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4" repr="People are corrupting their ecosphere" spans="471|508" Claim="" Stance="For" link.supports="ann4 ann5 ann6"/>
+    <annotation id="ann3" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4" repr="People are corrupting their ecosphere" spans="471|508" Claim="" Stance="For" link.supports="ann4 ann5 ann6"/>
+    <annotation id="ann3" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4" repr="People are corrupting their ecosphere" spans="471|508" Claim="" Stance="For" link.supports="ann4 ann5 ann6"/>
+    <annotation id="ann3" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4" repr="People are corrupting their ecosphere" spans="471|508" Claim="" Stance="For" link.supports="ann4 ann5 ann6"/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann4" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="In recent decades, concurrently with the increase of human consume, the waste discarded by human also multiplies" spans="510|622" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann5" words="s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="These wastes including household waste and industrial waste are so big that a &quot;new&quot; continent is now being formed in the sea from garbage" spans="624|761" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann6" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="the industrial exhaust gases are adulterating the air, causing the insalubrious phenomenon such as acid rain, global warming or climate change" spans="776|918" Premise=""/>
+    <annotation id="ann7" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7" repr="people are draining the Earth's natural resources" spans="929|978" Claim="" Stance="For" link.supports="ann9 ann10 ann11"/>
+    <annotation id="ann7" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7" repr="people are draining the Earth's natural resources" spans="929|978" Claim="" Stance="For" link.supports="ann9 ann10 ann11"/>
+    <annotation id="ann7" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7" repr="people are draining the Earth's natural resources" spans="929|978" Claim="" Stance="For" link.supports="ann9 ann10 ann11"/>
+    <annotation id="ann7" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7" repr="people are draining the Earth's natural resources" spans="929|978" Claim="" Stance="For" link.supports="ann9 ann10 ann11"/>
+    <annotation id="ann7" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7" repr="people are draining the Earth's natural resources" spans="929|978" Claim="" Stance="For" link.supports="ann9 ann10 ann11"/>
+    <annotation id="ann7" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7" repr="people are draining the Earth's natural resources" spans="929|978" Claim="" Stance="For" link.supports="ann9 ann10 ann11"/>
+    <annotation id="ann7" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7" repr="people are draining the Earth's natural resources" spans="929|978" Claim="" Stance="For" link.supports="ann9 ann10 ann11"/>
+    <annotation id="ann8" words="s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="These resources such as oil, coal are vital for human activity" spans="980|1042" Premise=""/>
+    <annotation id="ann8" words="s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="These resources such as oil, coal are vital for human activity" spans="980|1042" Premise=""/>
+    <annotation id="ann8" words="s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="These resources such as oil, coal are vital for human activity" spans="980|1042" Premise=""/>
+    <annotation id="ann8" words="s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="These resources such as oil, coal are vital for human activity" spans="980|1042" Premise=""/>
+    <annotation id="ann8" words="s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="These resources such as oil, coal are vital for human activity" spans="980|1042" Premise=""/>
+    <annotation id="ann8" words="s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="These resources such as oil, coal are vital for human activity" spans="980|1042" Premise=""/>
+    <annotation id="ann8" words="s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="These resources such as oil, coal are vital for human activity" spans="980|1042" Premise=""/>
+    <annotation id="ann8" words="s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="These resources such as oil, coal are vital for human activity" spans="980|1042" Premise=""/>
+    <annotation id="ann8" words="s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="These resources such as oil, coal are vital for human activity" spans="980|1042" Premise=""/>
+    <annotation id="ann8" words="s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="These resources such as oil, coal are vital for human activity" spans="980|1042" Premise=""/>
+    <annotation id="ann8" words="s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="These resources such as oil, coal are vital for human activity" spans="980|1042" Premise=""/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="nowadays, the exploitation activities of these resources are increasing dramatically to adapt to the infinite need of people" spans="1054|1178" Premise="" link.supports="ann8"/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann10" words="s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="Researchers indicated that most of natural resources are un-recyclable and only several decades after, the Earth's natural resources are totally exhausted" spans="1180|1334" Premise=""/>
+    <annotation id="ann11" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74" repr="At that time, human activity will be seriously affected due to the dependence on these resources" spans="1336|1432" Premise=""/>
+    <annotation id="ann11" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74" repr="At that time, human activity will be seriously affected due to the dependence on these resources" spans="1336|1432" Premise=""/>
+    <annotation id="ann11" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74" repr="At that time, human activity will be seriously affected due to the dependence on these resources" spans="1336|1432" Premise=""/>
+    <annotation id="ann11" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74" repr="At that time, human activity will be seriously affected due to the dependence on these resources" spans="1336|1432" Premise=""/>
+    <annotation id="ann11" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74" repr="At that time, human activity will be seriously affected due to the dependence on these resources" spans="1336|1432" Premise=""/>
+    <annotation id="ann11" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74" repr="At that time, human activity will be seriously affected due to the dependence on these resources" spans="1336|1432" Premise=""/>
+    <annotation id="ann11" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74" repr="At that time, human activity will be seriously affected due to the dependence on these resources" spans="1336|1432" Premise=""/>
+    <annotation id="ann11" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74" repr="At that time, human activity will be seriously affected due to the dependence on these resources" spans="1336|1432" Premise=""/>
+    <annotation id="ann11" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74" repr="At that time, human activity will be seriously affected due to the dependence on these resources" spans="1336|1432" Premise=""/>
+    <annotation id="ann11" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74" repr="At that time, human activity will be seriously affected due to the dependence on these resources" spans="1336|1432" Premise=""/>
+    <annotation id="ann11" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74" repr="At that time, human activity will be seriously affected due to the dependence on these resources" spans="1336|1432" Premise=""/>
+    <annotation id="ann11" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74" repr="At that time, human activity will be seriously affected due to the dependence on these resources" spans="1336|1432" Premise=""/>
+    <annotation id="ann11" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74" repr="At that time, human activity will be seriously affected due to the dependence on these resources" spans="1336|1432" Premise=""/>
+    <annotation id="ann11" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74" repr="At that time, human activity will be seriously affected due to the dependence on these resources" spans="1336|1432" Premise=""/>
+    <annotation id="ann11" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74" repr="At that time, human activity will be seriously affected due to the dependence on these resources" spans="1336|1432" Premise=""/>
+    <annotation id="ann11" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74" repr="At that time, human activity will be seriously affected due to the dependence on these resources" spans="1336|1432" Premise=""/>
+    <annotation id="ann12" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6" repr="people are endangering other species' live" spans="1440|1482" Claim="" Stance="For" link.supports="ann16 ann13 ann14"/>
+    <annotation id="ann12" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6" repr="people are endangering other species' live" spans="1440|1482" Claim="" Stance="For" link.supports="ann16 ann13 ann14"/>
+    <annotation id="ann12" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6" repr="people are endangering other species' live" spans="1440|1482" Claim="" Stance="For" link.supports="ann16 ann13 ann14"/>
+    <annotation id="ann12" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6" repr="people are endangering other species' live" spans="1440|1482" Claim="" Stance="For" link.supports="ann16 ann13 ann14"/>
+    <annotation id="ann12" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6" repr="people are endangering other species' live" spans="1440|1482" Claim="" Stance="For" link.supports="ann16 ann13 ann14"/>
+    <annotation id="ann12" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6" repr="people are endangering other species' live" spans="1440|1482" Claim="" Stance="For" link.supports="ann16 ann13 ann14"/>
+    <annotation id="ann13" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17" repr="Hunting has been a fundamental activity of human for having food" spans="1484|1548" Premise=""/>
+    <annotation id="ann13" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17" repr="Hunting has been a fundamental activity of human for having food" spans="1484|1548" Premise=""/>
+    <annotation id="ann13" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17" repr="Hunting has been a fundamental activity of human for having food" spans="1484|1548" Premise=""/>
+    <annotation id="ann13" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17" repr="Hunting has been a fundamental activity of human for having food" spans="1484|1548" Premise=""/>
+    <annotation id="ann13" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17" repr="Hunting has been a fundamental activity of human for having food" spans="1484|1548" Premise=""/>
+    <annotation id="ann13" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17" repr="Hunting has been a fundamental activity of human for having food" spans="1484|1548" Premise=""/>
+    <annotation id="ann13" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17" repr="Hunting has been a fundamental activity of human for having food" spans="1484|1548" Premise=""/>
+    <annotation id="ann13" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17" repr="Hunting has been a fundamental activity of human for having food" spans="1484|1548" Premise=""/>
+    <annotation id="ann13" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17" repr="Hunting has been a fundamental activity of human for having food" spans="1484|1548" Premise=""/>
+    <annotation id="ann13" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17" repr="Hunting has been a fundamental activity of human for having food" spans="1484|1548" Premise=""/>
+    <annotation id="ann13" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17" repr="Hunting has been a fundamental activity of human for having food" spans="1484|1548" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann14" words="s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48" repr="Through million years of hunting, especially in recent centuries with the innovation of rifle and dynamite, people have killed many animals and even have made some kinds of them become extinct" spans="1550|1742" Premise=""/>
+    <annotation id="ann15" words="s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="people, suffering from the population pressure, are expanding their living area" spans="1754|1833" Premise=""/>
+    <annotation id="ann15" words="s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="people, suffering from the population pressure, are expanding their living area" spans="1754|1833" Premise=""/>
+    <annotation id="ann15" words="s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="people, suffering from the population pressure, are expanding their living area" spans="1754|1833" Premise=""/>
+    <annotation id="ann15" words="s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="people, suffering from the population pressure, are expanding their living area" spans="1754|1833" Premise=""/>
+    <annotation id="ann15" words="s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="people, suffering from the population pressure, are expanding their living area" spans="1754|1833" Premise=""/>
+    <annotation id="ann15" words="s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="people, suffering from the population pressure, are expanding their living area" spans="1754|1833" Premise=""/>
+    <annotation id="ann15" words="s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="people, suffering from the population pressure, are expanding their living area" spans="1754|1833" Premise=""/>
+    <annotation id="ann15" words="s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="people, suffering from the population pressure, are expanding their living area" spans="1754|1833" Premise=""/>
+    <annotation id="ann15" words="s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="people, suffering from the population pressure, are expanding their living area" spans="1754|1833" Premise=""/>
+    <annotation id="ann15" words="s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="people, suffering from the population pressure, are expanding their living area" spans="1754|1833" Premise=""/>
+    <annotation id="ann15" words="s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="people, suffering from the population pressure, are expanding their living area" spans="1754|1833" Premise=""/>
+    <annotation id="ann16" words="s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68" repr="the living area of other species narrowed" spans="1849|1890" Premise="" link.supports="ann15 ann17"/>
+    <annotation id="ann16" words="s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68" repr="the living area of other species narrowed" spans="1849|1890" Premise="" link.supports="ann15 ann17"/>
+    <annotation id="ann16" words="s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68" repr="the living area of other species narrowed" spans="1849|1890" Premise="" link.supports="ann15 ann17"/>
+    <annotation id="ann16" words="s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68" repr="the living area of other species narrowed" spans="1849|1890" Premise="" link.supports="ann15 ann17"/>
+    <annotation id="ann16" words="s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68" repr="the living area of other species narrowed" spans="1849|1890" Premise="" link.supports="ann15 ann17"/>
+    <annotation id="ann16" words="s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68" repr="the living area of other species narrowed" spans="1849|1890" Premise="" link.supports="ann15 ann17"/>
+    <annotation id="ann16" words="s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68" repr="the living area of other species narrowed" spans="1849|1890" Premise="" link.supports="ann15 ann17"/>
+    <annotation id="ann17" words="s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="This narrowing of living region is pushing many creatures to the brink of extinction" spans="1892|1976" Premise=""/>
+    <annotation id="ann17" words="s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="This narrowing of living region is pushing many creatures to the brink of extinction" spans="1892|1976" Premise=""/>
+    <annotation id="ann17" words="s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="This narrowing of living region is pushing many creatures to the brink of extinction" spans="1892|1976" Premise=""/>
+    <annotation id="ann17" words="s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="This narrowing of living region is pushing many creatures to the brink of extinction" spans="1892|1976" Premise=""/>
+    <annotation id="ann17" words="s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="This narrowing of living region is pushing many creatures to the brink of extinction" spans="1892|1976" Premise=""/>
+    <annotation id="ann17" words="s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="This narrowing of living region is pushing many creatures to the brink of extinction" spans="1892|1976" Premise=""/>
+    <annotation id="ann17" words="s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="This narrowing of living region is pushing many creatures to the brink of extinction" spans="1892|1976" Premise=""/>
+    <annotation id="ann17" words="s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="This narrowing of living region is pushing many creatures to the brink of extinction" spans="1892|1976" Premise=""/>
+    <annotation id="ann17" words="s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="This narrowing of living region is pushing many creatures to the brink of extinction" spans="1892|1976" Premise=""/>
+    <annotation id="ann17" words="s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="This narrowing of living region is pushing many creatures to the brink of extinction" spans="1892|1976" Premise=""/>
+    <annotation id="ann17" words="s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="This narrowing of living region is pushing many creatures to the brink of extinction" spans="1892|1976" Premise=""/>
+    <annotation id="ann17" words="s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="This narrowing of living region is pushing many creatures to the brink of extinction" spans="1892|1976" Premise=""/>
+    <annotation id="ann17" words="s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="This narrowing of living region is pushing many creatures to the brink of extinction" spans="1892|1976" Premise=""/>
+    <annotation id="ann17" words="s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="This narrowing of living region is pushing many creatures to the brink of extinction" spans="1892|1976" Premise=""/>
+    <annotation id="ann18" words="s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="human activity are gradually destroy the Earth" spans="2035|2081" MajorClaim=""/>
+    <annotation id="ann18" words="s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="human activity are gradually destroy the Earth" spans="2035|2081" MajorClaim=""/>
+    <annotation id="ann18" words="s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="human activity are gradually destroy the Earth" spans="2035|2081" MajorClaim=""/>
+    <annotation id="ann18" words="s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="human activity are gradually destroy the Earth" spans="2035|2081" MajorClaim=""/>
+    <annotation id="ann18" words="s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="human activity are gradually destroy the Earth" spans="2035|2081" MajorClaim=""/>
+    <annotation id="ann18" words="s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="human activity are gradually destroy the Earth" spans="2035|2081" MajorClaim=""/>
+    <annotation id="ann18" words="s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="human activity are gradually destroy the Earth" spans="2035|2081" MajorClaim=""/>
+    <annotation id="ann19" words="s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31" repr="it is polluting the Earth environment, depleting the resource and imperiling other species' lives" spans="2088|2185" Claim="" Stance="For"/>
+    <annotation id="ann19" words="s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31" repr="it is polluting the Earth environment, depleting the resource and imperiling other species' lives" spans="2088|2185" Claim="" Stance="For"/>
+    <annotation id="ann19" words="s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31" repr="it is polluting the Earth environment, depleting the resource and imperiling other species' lives" spans="2088|2185" Claim="" Stance="For"/>
+    <annotation id="ann19" words="s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31" repr="it is polluting the Earth environment, depleting the resource and imperiling other species' lives" spans="2088|2185" Claim="" Stance="For"/>
+    <annotation id="ann19" words="s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31" repr="it is polluting the Earth environment, depleting the resource and imperiling other species' lives" spans="2088|2185" Claim="" Stance="For"/>
+    <annotation id="ann19" words="s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31" repr="it is polluting the Earth environment, depleting the resource and imperiling other species' lives" spans="2088|2185" Claim="" Stance="For"/>
+    <annotation id="ann19" words="s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31" repr="it is polluting the Earth environment, depleting the resource and imperiling other species' lives" spans="2088|2185" Claim="" Stance="For"/>
+    <annotation id="ann19" words="s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31" repr="it is polluting the Earth environment, depleting the resource and imperiling other species' lives" spans="2088|2185" Claim="" Stance="For"/>
+    <annotation id="ann19" words="s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31" repr="it is polluting the Earth environment, depleting the resource and imperiling other species' lives" spans="2088|2185" Claim="" Stance="For"/>
+    <annotation id="ann19" words="s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31" repr="it is polluting the Earth environment, depleting the resource and imperiling other species' lives" spans="2088|2185" Claim="" Stance="For"/>
+    <annotation id="ann19" words="s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31" repr="it is polluting the Earth environment, depleting the resource and imperiling other species' lives" spans="2088|2185" Claim="" Stance="For"/>
+    <annotation id="ann19" words="s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31" repr="it is polluting the Earth environment, depleting the resource and imperiling other species' lives" spans="2088|2185" Claim="" Stance="For"/>
+    <annotation id="ann19" words="s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31" repr="it is polluting the Earth environment, depleting the resource and imperiling other species' lives" spans="2088|2185" Claim="" Stance="For"/>
+    <annotation id="ann19" words="s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31" repr="it is polluting the Earth environment, depleting the resource and imperiling other species' lives" spans="2088|2185" Claim="" Stance="For"/>
+  </annotations>
+</document>

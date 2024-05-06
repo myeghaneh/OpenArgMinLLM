@@ -1,0 +1,575 @@
+<document source="essay360">
+  <sentences>
+    <sentence id="s.0" start="0" end="75">
+      <word start="0" end="4" id="s.0.w.0">Some</word>
+      <word start="5" end="16" id="s.0.w.1">celebrities</word>
+      <word start="17" end="25" id="s.0.w.2">misguide</word>
+      <word start="26" end="31" id="s.0.w.3">young</word>
+      <word start="32" end="39" id="s.0.w.4">people&amp;</word>
+      <word start="40" end="44" id="s.0.w.5">some</word>
+      <word start="45" end="50" id="s.0.w.6">guide</word>
+      <word start="51" end="55" id="s.0.w.7">them</word>
+      <word start="56" end="58" id="s.0.w.8">in</word>
+      <word start="59" end="64" id="s.0.w.9">right</word>
+      <word start="65" end="74" id="s.0.w.10">direction</word>
+    </sentence>
+    <sentence id="s.1" start="75" end="76"/>
+    <sentence id="s.2" start="76" end="343">
+      <word start="76" end="80" id="s.2.w.0">Some</word>
+      <word start="81" end="87" id="s.2.w.1">people</word>
+      <word start="88" end="93" id="s.2.w.2">think</word>
+      <word start="94" end="98" id="s.2.w.3">that</word>
+      <word start="99" end="110" id="s.2.w.4">celebrities</word>
+      <word start="111" end="114" id="s.2.w.5">are</word>
+      <word start="115" end="120" id="s.2.w.6">known</word>
+      <word start="121" end="124" id="s.2.w.7">for</word>
+      <word start="125" end="130" id="s.2.w.8">their</word>
+      <word start="131" end="140" id="s.2.w.9">glamorous</word>
+      <word start="141" end="150" id="s.2.w.10">lifestyle</word>
+      <word start="151" end="157" id="s.2.w.11">rather</word>
+      <word start="158" end="162" id="s.2.w.12">than</word>
+      <word start="163" end="166" id="s.2.w.13">the</word>
+      <word start="167" end="171" id="s.2.w.14">work</word>
+      <word start="172" end="176" id="s.2.w.15">they</word>
+      <word start="177" end="180" id="s.2.w.16">do.</word>
+      <word start="181" end="186" id="s.2.w.17">While</word>
+      <word start="187" end="188" id="s.2.w.18">I</word>
+      <word start="189" end="194" id="s.2.w.19">agree</word>
+      <word start="195" end="199" id="s.2.w.20">this</word>
+      <word start="200" end="204" id="s.2.w.21">will</word>
+      <word start="205" end="210" id="s.2.w.22">bring</word>
+      <word start="211" end="219" id="s.2.w.23">negative</word>
+      <word start="220" end="227" id="s.2.w.24">impacts</word>
+      <word start="228" end="230" id="s.2.w.25">on</word>
+      <word start="231" end="234" id="s.2.w.26">the</word>
+      <word start="235" end="242" id="s.2.w.27">younger</word>
+      <word start="243" end="254" id="s.2.w.28">generation,</word>
+      <word start="255" end="259" id="s.2.w.29">this</word>
+      <word start="260" end="262" id="s.2.w.30">is</word>
+      <word start="263" end="266" id="s.2.w.31">not</word>
+      <word start="267" end="278" id="s.2.w.32">necessarily</word>
+      <word start="279" end="282" id="s.2.w.33">the</word>
+      <word start="283" end="287" id="s.2.w.34">case</word>
+      <word start="288" end="291" id="s.2.w.35">for</word>
+      <word start="292" end="297" id="s.2.w.36">those</word>
+      <word start="298" end="309" id="s.2.w.37">celebrities</word>
+      <word start="310" end="313" id="s.2.w.38">who</word>
+      <word start="314" end="317" id="s.2.w.39">are</word>
+      <word start="318" end="327" id="s.2.w.40">ambitious</word>
+      <word start="328" end="330" id="s.2.w.41">in</word>
+      <word start="331" end="336" id="s.2.w.42">their</word>
+      <word start="337" end="342" id="s.2.w.43">jobs.</word>
+    </sentence>
+    <sentence id="s.3" start="343" end="924">
+      <word start="343" end="345" id="s.3.w.0">It</word>
+      <word start="346" end="348" id="s.3.w.1">is</word>
+      <word start="349" end="353" id="s.3.w.2">true</word>
+      <word start="354" end="358" id="s.3.w.3">that</word>
+      <word start="359" end="363" id="s.3.w.4">some</word>
+      <word start="364" end="375" id="s.3.w.5">celebrities</word>
+      <word start="376" end="380" id="s.3.w.6">tend</word>
+      <word start="381" end="383" id="s.3.w.7">to</word>
+      <word start="384" end="388" id="s.3.w.8">show</word>
+      <word start="389" end="392" id="s.3.w.9">off</word>
+      <word start="393" end="398" id="s.3.w.10">their</word>
+      <word start="399" end="405" id="s.3.w.11">images</word>
+      <word start="406" end="408" id="s.3.w.12">in</word>
+      <word start="409" end="414" id="s.3.w.13">front</word>
+      <word start="415" end="417" id="s.3.w.14">of</word>
+      <word start="418" end="421" id="s.3.w.15">the</word>
+      <word start="422" end="429" id="s.3.w.16">public.</word>
+      <word start="430" end="433" id="s.3.w.17">For</word>
+      <word start="434" end="442" id="s.3.w.18">example,</word>
+      <word start="443" end="447" id="s.3.w.19">some</word>
+      <word start="448" end="453" id="s.3.w.20">movie</word>
+      <word start="454" end="460" id="s.3.w.21">starts</word>
+      <word start="461" end="466" id="s.3.w.22">enjoy</word>
+      <word start="467" end="474" id="s.3.w.23">wearing</word>
+      <word start="475" end="481" id="s.3.w.24">luxury</word>
+      <word start="482" end="487" id="s.3.w.25">brand</word>
+      <word start="488" end="495" id="s.3.w.26">clothes</word>
+      <word start="496" end="499" id="s.3.w.27">and</word>
+      <word start="500" end="507" id="s.3.w.28">showing</word>
+      <word start="508" end="513" id="s.3.w.29">their</word>
+      <word start="514" end="523" id="s.3.w.30">expensive</word>
+      <word start="524" end="528" id="s.3.w.31">life</word>
+      <word start="529" end="534" id="s.3.w.32">style</word>
+      <word start="535" end="537" id="s.3.w.33">in</word>
+      <word start="538" end="543" id="s.3.w.34">front</word>
+      <word start="544" end="546" id="s.3.w.35">of</word>
+      <word start="547" end="550" id="s.3.w.36">the</word>
+      <word start="551" end="557" id="s.3.w.37">media,</word>
+      <word start="558" end="565" id="s.3.w.38">thereby</word>
+      <word start="566" end="573" id="s.3.w.39">gaining</word>
+      <word start="574" end="577" id="s.3.w.40">the</word>
+      <word start="578" end="584" id="s.3.w.41">public</word>
+      <word start="585" end="595" id="s.3.w.42">attention.</word>
+      <word start="596" end="598" id="s.3.w.43">If</word>
+      <word start="599" end="603" id="s.3.w.44">they</word>
+      <word start="604" end="612" id="s.3.w.45">continue</word>
+      <word start="613" end="615" id="s.3.w.46">to</word>
+      <word start="616" end="622" id="s.3.w.47">behave</word>
+      <word start="623" end="625" id="s.3.w.48">in</word>
+      <word start="626" end="630" id="s.3.w.49">such</word>
+      <word start="631" end="632" id="s.3.w.50">a</word>
+      <word start="633" end="637" id="s.3.w.51">way,</word>
+      <word start="638" end="640" id="s.3.w.52">it</word>
+      <word start="641" end="645" id="s.3.w.53">will</word>
+      <word start="646" end="652" id="s.3.w.54">create</word>
+      <word start="653" end="654" id="s.3.w.55">a</word>
+      <word start="655" end="665" id="s.3.w.56">misleading</word>
+      <word start="666" end="671" id="s.3.w.57">image</word>
+      <word start="672" end="674" id="s.3.w.58">to</word>
+      <word start="675" end="680" id="s.3.w.59">young</word>
+      <word start="681" end="687" id="s.3.w.60">people</word>
+      <word start="688" end="691" id="s.3.w.61">who</word>
+      <word start="692" end="695" id="s.3.w.62">may</word>
+      <word start="696" end="701" id="s.3.w.63">think</word>
+      <word start="702" end="706" id="s.3.w.64">that</word>
+      <word start="707" end="720" id="s.3.w.65">extraordinary</word>
+      <word start="721" end="725" id="s.3.w.66">life</word>
+      <word start="726" end="729" id="s.3.w.67">can</word>
+      <word start="730" end="732" id="s.3.w.68">be</word>
+      <word start="733" end="741" id="s.3.w.69">achieved</word>
+      <word start="742" end="749" id="s.3.w.70">without</word>
+      <word start="750" end="754" id="s.3.w.71">hard</word>
+      <word start="755" end="760" id="s.3.w.72">work.</word>
+      <word start="761" end="774" id="s.3.w.73">Consequently,</word>
+      <word start="775" end="778" id="s.3.w.74">the</word>
+      <word start="779" end="788" id="s.3.w.75">attention</word>
+      <word start="789" end="791" id="s.3.w.76">of</word>
+      <word start="792" end="797" id="s.3.w.77">young</word>
+      <word start="798" end="804" id="s.3.w.78">people</word>
+      <word start="805" end="808" id="s.3.w.79">may</word>
+      <word start="809" end="815" id="s.3.w.80">become</word>
+      <word start="816" end="823" id="s.3.w.81">focused</word>
+      <word start="824" end="826" id="s.3.w.82">on</word>
+      <word start="827" end="834" id="s.3.w.83">chasing</word>
+      <word start="835" end="838" id="s.3.w.84">the</word>
+      <word start="839" end="844" id="s.3.w.85">dream</word>
+      <word start="845" end="847" id="s.3.w.86">of</word>
+      <word start="848" end="857" id="s.3.w.87">celebrity</word>
+      <word start="858" end="865" id="s.3.w.88">status.</word>
+      <word start="866" end="870" id="s.3.w.89">This</word>
+      <word start="871" end="873" id="s.3.w.90">is</word>
+      <word start="874" end="885" id="s.3.w.91">detrimental</word>
+      <word start="886" end="888" id="s.3.w.92">to</word>
+      <word start="889" end="894" id="s.3.w.93">study</word>
+      <word start="895" end="898" id="s.3.w.94">and</word>
+      <word start="899" end="903" id="s.3.w.95">work</word>
+      <word start="904" end="910" id="s.3.w.96">ethics</word>
+      <word start="911" end="914" id="s.3.w.97">and</word>
+      <word start="915" end="922" id="s.3.w.98">habits.</word>
+    </sentence>
+    <sentence id="s.4" start="924" end="1791">
+      <word start="924" end="937" id="s.4.w.0">Nevertheless,</word>
+      <word start="938" end="939" id="s.4.w.1">I</word>
+      <word start="940" end="947" id="s.4.w.2">believe</word>
+      <word start="948" end="952" id="s.4.w.3">that</word>
+      <word start="953" end="958" id="s.4.w.4">other</word>
+      <word start="959" end="970" id="s.4.w.5">celebrities</word>
+      <word start="971" end="973" id="s.4.w.6">do</word>
+      <word start="974" end="977" id="s.4.w.7">set</word>
+      <word start="978" end="980" id="s.4.w.8">up</word>
+      <word start="981" end="985" id="s.4.w.9">role</word>
+      <word start="986" end="992" id="s.4.w.10">models</word>
+      <word start="993" end="995" id="s.4.w.11">to</word>
+      <word start="996" end="1001" id="s.4.w.12">young</word>
+      <word start="1002" end="1008" id="s.4.w.13">people</word>
+      <word start="1009" end="1016" id="s.4.w.14">because</word>
+      <word start="1017" end="1019" id="s.4.w.15">of</word>
+      <word start="1020" end="1025" id="s.4.w.16">their</word>
+      <word start="1026" end="1033" id="s.4.w.17">visible</word>
+      <word start="1034" end="1050" id="s.4.w.18">accomplishments.</word>
+      <word start="1051" end="1059" id="s.4.w.19">Firstly,</word>
+      <word start="1060" end="1071" id="s.4.w.20">celebrities</word>
+      <word start="1072" end="1076" id="s.4.w.21">such</word>
+      <word start="1077" end="1079" id="s.4.w.22">as</word>
+      <word start="1080" end="1086" id="s.4.w.23">sports</word>
+      <word start="1087" end="1093" id="s.4.w.24">player</word>
+      <word start="1094" end="1099" id="s.4.w.25">whose</word>
+      <word start="1100" end="1111" id="s.4.w.26">performance</word>
+      <word start="1112" end="1115" id="s.4.w.27">and</word>
+      <word start="1116" end="1128" id="s.4.w.28">professional</word>
+      <word start="1129" end="1135" id="s.4.w.29">skills</word>
+      <word start="1136" end="1139" id="s.4.w.30">can</word>
+      <word start="1140" end="1142" id="s.4.w.31">be</word>
+      <word start="1143" end="1151" id="s.4.w.32">directly</word>
+      <word start="1152" end="1156" id="s.4.w.33">seen</word>
+      <word start="1157" end="1159" id="s.4.w.34">by</word>
+      <word start="1160" end="1165" id="s.4.w.35">their</word>
+      <word start="1166" end="1171" id="s.4.w.36">fans.</word>
+      <word start="1172" end="1176" id="s.4.w.37">This</word>
+      <word start="1177" end="1182" id="s.4.w.38">means</word>
+      <word start="1183" end="1187" id="s.4.w.39">that</word>
+      <word start="1188" end="1194" id="s.4.w.40">people</word>
+      <word start="1195" end="1205" id="s.4.w.41">understand</word>
+      <word start="1206" end="1210" id="s.4.w.42">that</word>
+      <word start="1211" end="1214" id="s.4.w.43">the</word>
+      <word start="1215" end="1220" id="s.4.w.44">great</word>
+      <word start="1221" end="1225" id="s.4.w.45">deal</word>
+      <word start="1226" end="1228" id="s.4.w.46">of</word>
+      <word start="1229" end="1236" id="s.4.w.47">efforts</word>
+      <word start="1237" end="1239" id="s.4.w.48">on</word>
+      <word start="1240" end="1248" id="s.4.w.49">training</word>
+      <word start="1249" end="1251" id="s.4.w.50">is</word>
+      <word start="1252" end="1260" id="s.4.w.51">directly</word>
+      <word start="1261" end="1267" id="s.4.w.52">linked</word>
+      <word start="1268" end="1270" id="s.4.w.53">to</word>
+      <word start="1271" end="1276" id="s.4.w.54">their</word>
+      <word start="1277" end="1285" id="s.4.w.55">results.</word>
+      <word start="1286" end="1296" id="s.4.w.56">Therefore,</word>
+      <word start="1297" end="1301" id="s.4.w.57">this</word>
+      <word start="1302" end="1306" id="s.4.w.58">kind</word>
+      <word start="1307" end="1309" id="s.4.w.59">of</word>
+      <word start="1310" end="1319" id="s.4.w.60">self-made</word>
+      <word start="1320" end="1329" id="s.4.w.61">celebrity</word>
+      <word start="1330" end="1333" id="s.4.w.62">can</word>
+      <word start="1334" end="1341" id="s.4.w.63">inspire</word>
+      <word start="1342" end="1350" id="s.4.w.64">children</word>
+      <word start="1351" end="1353" id="s.4.w.65">to</word>
+      <word start="1354" end="1361" id="s.4.w.66">develop</word>
+      <word start="1362" end="1367" id="s.4.w.67">their</word>
+      <word start="1368" end="1375" id="s.4.w.68">talents</word>
+      <word start="1376" end="1383" id="s.4.w.69">through</word>
+      <word start="1384" end="1395" id="s.4.w.70">application</word>
+      <word start="1396" end="1399" id="s.4.w.71">and</word>
+      <word start="1400" end="1413" id="s.4.w.72">perseverance.</word>
+      <word start="1414" end="1423" id="s.4.w.73">Secondly,</word>
+      <word start="1424" end="1429" id="s.4.w.74">other</word>
+      <word start="1430" end="1441" id="s.4.w.75">celebrities</word>
+      <word start="1442" end="1446" id="s.4.w.76">such</word>
+      <word start="1447" end="1449" id="s.4.w.77">as</word>
+      <word start="1450" end="1458" id="s.4.w.78">musician</word>
+      <word start="1459" end="1463" id="s.4.w.79">also</word>
+      <word start="1464" end="1468" id="s.4.w.80">have</word>
+      <word start="1469" end="1477" id="s.4.w.81">achieved</word>
+      <word start="1478" end="1483" id="s.4.w.82">great</word>
+      <word start="1484" end="1491" id="s.4.w.83">success</word>
+      <word start="1492" end="1494" id="s.4.w.84">in</word>
+      <word start="1495" end="1500" id="s.4.w.85">their</word>
+      <word start="1501" end="1508" id="s.4.w.86">career.</word>
+      <word start="1509" end="1513" id="s.4.w.87">Take</word>
+      <word start="1514" end="1521" id="s.4.w.88">Michael</word>
+      <word start="1522" end="1529" id="s.4.w.89">Jackson</word>
+      <word start="1530" end="1532" id="s.4.w.90">as</word>
+      <word start="1533" end="1535" id="s.4.w.91">an</word>
+      <word start="1536" end="1544" id="s.4.w.92">example,</word>
+      <word start="1545" end="1548" id="s.4.w.93">his</word>
+      <word start="1549" end="1554" id="s.4.w.94">works</word>
+      <word start="1555" end="1558" id="s.4.w.95">are</word>
+      <word start="1559" end="1565" id="s.4.w.96">widely</word>
+      <word start="1566" end="1572" id="s.4.w.97">spread</word>
+      <word start="1573" end="1579" id="s.4.w.98">around</word>
+      <word start="1580" end="1583" id="s.4.w.99">the</word>
+      <word start="1584" end="1590" id="s.4.w.100">world,</word>
+      <word start="1591" end="1594" id="s.4.w.101">and</word>
+      <word start="1595" end="1599" id="s.4.w.102">have</word>
+      <word start="1600" end="1604" id="s.4.w.103">been</word>
+      <word start="1605" end="1614" id="s.4.w.104">extremely</word>
+      <word start="1615" end="1623" id="s.4.w.105">welcomed</word>
+      <word start="1624" end="1626" id="s.4.w.106">by</word>
+      <word start="1627" end="1630" id="s.4.w.107">the</word>
+      <word start="1631" end="1638" id="s.4.w.108">younger</word>
+      <word start="1639" end="1650" id="s.4.w.109">generation.</word>
+      <word start="1651" end="1654" id="s.4.w.110">His</word>
+      <word start="1655" end="1660" id="s.4.w.111">songs</word>
+      <word start="1661" end="1667" id="s.4.w.112">spread</word>
+      <word start="1668" end="1671" id="s.4.w.113">the</word>
+      <word start="1672" end="1676" id="s.4.w.114">idea</word>
+      <word start="1677" end="1681" id="s.4.w.115">that</word>
+      <word start="1682" end="1688" id="s.4.w.116">people</word>
+      <word start="1689" end="1695" id="s.4.w.117">should</word>
+      <word start="1696" end="1700" id="s.4.w.118">care</word>
+      <word start="1701" end="1706" id="s.4.w.119">about</word>
+      <word start="1707" end="1711" id="s.4.w.120">each</word>
+      <word start="1712" end="1718" id="s.4.w.121">other,</word>
+      <word start="1719" end="1724" id="s.4.w.122">which</word>
+      <word start="1725" end="1733" id="s.4.w.123">suggests</word>
+      <word start="1734" end="1736" id="s.4.w.124">to</word>
+      <word start="1737" end="1742" id="s.4.w.125">young</word>
+      <word start="1743" end="1749" id="s.4.w.126">people</word>
+      <word start="1750" end="1753" id="s.4.w.127">how</word>
+      <word start="1754" end="1756" id="s.4.w.128">to</word>
+      <word start="1757" end="1763" id="s.4.w.129">become</word>
+      <word start="1764" end="1765" id="s.4.w.130">a</word>
+      <word start="1766" end="1770" id="s.4.w.131">good</word>
+      <word start="1771" end="1777" id="s.4.w.132">member</word>
+      <word start="1778" end="1780" id="s.4.w.133">of</word>
+      <word start="1781" end="1789" id="s.4.w.134">society.</word>
+    </sentence>
+    <sentence id="s.5" start="1791" end="1962">
+      <word start="1791" end="1793" id="s.5.w.0">In</word>
+      <word start="1794" end="1802" id="s.5.w.1">summary,</word>
+      <word start="1803" end="1811" id="s.5.w.2">although</word>
+      <word start="1812" end="1816" id="s.5.w.3">some</word>
+      <word start="1817" end="1828" id="s.5.w.4">celebrities</word>
+      <word start="1829" end="1837" id="s.5.w.5">misguide</word>
+      <word start="1838" end="1843" id="s.5.w.6">young</word>
+      <word start="1844" end="1850" id="s.5.w.7">people</word>
+      <word start="1851" end="1853" id="s.5.w.8">by</word>
+      <word start="1854" end="1861" id="s.5.w.9">showing</word>
+      <word start="1862" end="1867" id="s.5.w.10">their</word>
+      <word start="1868" end="1876" id="s.5.w.11">external</word>
+      <word start="1877" end="1883" id="s.5.w.12">wealth</word>
+      <word start="1884" end="1887" id="s.5.w.13">and</word>
+      <word start="1888" end="1899" id="s.5.w.14">appearance,</word>
+      <word start="1900" end="1905" id="s.5.w.15">other</word>
+      <word start="1906" end="1917" id="s.5.w.16">celebrities</word>
+      <word start="1918" end="1920" id="s.5.w.17">do</word>
+      <word start="1921" end="1925" id="s.5.w.18">lead</word>
+      <word start="1926" end="1931" id="s.5.w.19">young</word>
+      <word start="1932" end="1938" id="s.5.w.20">people</word>
+      <word start="1939" end="1941" id="s.5.w.21">in</word>
+      <word start="1942" end="1945" id="s.5.w.22">the</word>
+      <word start="1946" end="1951" id="s.5.w.23">right</word>
+      <word start="1952" end="1962" id="s.5.w.24">direction.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann3" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="this is not necessarily the case for those celebrities who are ambitious in their jobs" spans="255|341" MajorClaim=""/>
+    <annotation id="ann3" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="this is not necessarily the case for those celebrities who are ambitious in their jobs" spans="255|341" MajorClaim=""/>
+    <annotation id="ann3" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="this is not necessarily the case for those celebrities who are ambitious in their jobs" spans="255|341" MajorClaim=""/>
+    <annotation id="ann3" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="this is not necessarily the case for those celebrities who are ambitious in their jobs" spans="255|341" MajorClaim=""/>
+    <annotation id="ann3" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="this is not necessarily the case for those celebrities who are ambitious in their jobs" spans="255|341" MajorClaim=""/>
+    <annotation id="ann3" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="this is not necessarily the case for those celebrities who are ambitious in their jobs" spans="255|341" MajorClaim=""/>
+    <annotation id="ann3" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="this is not necessarily the case for those celebrities who are ambitious in their jobs" spans="255|341" MajorClaim=""/>
+    <annotation id="ann3" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="this is not necessarily the case for those celebrities who are ambitious in their jobs" spans="255|341" MajorClaim=""/>
+    <annotation id="ann3" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="this is not necessarily the case for those celebrities who are ambitious in their jobs" spans="255|341" MajorClaim=""/>
+    <annotation id="ann3" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="this is not necessarily the case for those celebrities who are ambitious in their jobs" spans="255|341" MajorClaim=""/>
+    <annotation id="ann3" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="this is not necessarily the case for those celebrities who are ambitious in their jobs" spans="255|341" MajorClaim=""/>
+    <annotation id="ann3" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="this is not necessarily the case for those celebrities who are ambitious in their jobs" spans="255|341" MajorClaim=""/>
+    <annotation id="ann3" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="this is not necessarily the case for those celebrities who are ambitious in their jobs" spans="255|341" MajorClaim=""/>
+    <annotation id="ann3" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="this is not necessarily the case for those celebrities who are ambitious in their jobs" spans="255|341" MajorClaim=""/>
+    <annotation id="ann3" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="this is not necessarily the case for those celebrities who are ambitious in their jobs" spans="255|341" MajorClaim=""/>
+    <annotation id="ann5" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16" repr="some celebrities tend to show off their images in front of the public" spans="359|428" Premise=""/>
+    <annotation id="ann5" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16" repr="some celebrities tend to show off their images in front of the public" spans="359|428" Premise=""/>
+    <annotation id="ann5" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16" repr="some celebrities tend to show off their images in front of the public" spans="359|428" Premise=""/>
+    <annotation id="ann5" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16" repr="some celebrities tend to show off their images in front of the public" spans="359|428" Premise=""/>
+    <annotation id="ann5" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16" repr="some celebrities tend to show off their images in front of the public" spans="359|428" Premise=""/>
+    <annotation id="ann5" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16" repr="some celebrities tend to show off their images in front of the public" spans="359|428" Premise=""/>
+    <annotation id="ann5" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16" repr="some celebrities tend to show off their images in front of the public" spans="359|428" Premise=""/>
+    <annotation id="ann5" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16" repr="some celebrities tend to show off their images in front of the public" spans="359|428" Premise=""/>
+    <annotation id="ann5" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16" repr="some celebrities tend to show off their images in front of the public" spans="359|428" Premise=""/>
+    <annotation id="ann5" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16" repr="some celebrities tend to show off their images in front of the public" spans="359|428" Premise=""/>
+    <annotation id="ann5" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16" repr="some celebrities tend to show off their images in front of the public" spans="359|428" Premise=""/>
+    <annotation id="ann5" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16" repr="some celebrities tend to show off their images in front of the public" spans="359|428" Premise=""/>
+    <annotation id="ann5" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16" repr="some celebrities tend to show off their images in front of the public" spans="359|428" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann6" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="some movie starts enjoy wearing luxury brand clothes and showing their expensive life style in front of the media, thereby gaining the public attention" spans="443|594" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann7" words="s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="If they continue to behave in such a way, it will create a misleading image to young people who may think that extraordinary life can be achieved without hard work" spans="596|759" Premise=""/>
+    <annotation id="ann4" words="s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="the attention of young people may become focused on chasing the dream of celebrity status" spans="775|864" Claim="" Stance="Against" link.supports="ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="the attention of young people may become focused on chasing the dream of celebrity status" spans="775|864" Claim="" Stance="Against" link.supports="ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="the attention of young people may become focused on chasing the dream of celebrity status" spans="775|864" Claim="" Stance="Against" link.supports="ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="the attention of young people may become focused on chasing the dream of celebrity status" spans="775|864" Claim="" Stance="Against" link.supports="ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="the attention of young people may become focused on chasing the dream of celebrity status" spans="775|864" Claim="" Stance="Against" link.supports="ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="the attention of young people may become focused on chasing the dream of celebrity status" spans="775|864" Claim="" Stance="Against" link.supports="ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="the attention of young people may become focused on chasing the dream of celebrity status" spans="775|864" Claim="" Stance="Against" link.supports="ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="the attention of young people may become focused on chasing the dream of celebrity status" spans="775|864" Claim="" Stance="Against" link.supports="ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="the attention of young people may become focused on chasing the dream of celebrity status" spans="775|864" Claim="" Stance="Against" link.supports="ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="the attention of young people may become focused on chasing the dream of celebrity status" spans="775|864" Claim="" Stance="Against" link.supports="ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="the attention of young people may become focused on chasing the dream of celebrity status" spans="775|864" Claim="" Stance="Against" link.supports="ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="the attention of young people may become focused on chasing the dream of celebrity status" spans="775|864" Claim="" Stance="Against" link.supports="ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="the attention of young people may become focused on chasing the dream of celebrity status" spans="775|864" Claim="" Stance="Against" link.supports="ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="the attention of young people may become focused on chasing the dream of celebrity status" spans="775|864" Claim="" Stance="Against" link.supports="ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="the attention of young people may become focused on chasing the dream of celebrity status" spans="775|864" Claim="" Stance="Against" link.supports="ann7 ann6 ann5"/>
+    <annotation id="ann11" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="other celebrities do set up role models to young people because of their visible accomplishments" spans="953|1049" Claim="" Stance="For" link.supports="ann10 ann12"/>
+    <annotation id="ann11" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="other celebrities do set up role models to young people because of their visible accomplishments" spans="953|1049" Claim="" Stance="For" link.supports="ann10 ann12"/>
+    <annotation id="ann11" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="other celebrities do set up role models to young people because of their visible accomplishments" spans="953|1049" Claim="" Stance="For" link.supports="ann10 ann12"/>
+    <annotation id="ann11" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="other celebrities do set up role models to young people because of their visible accomplishments" spans="953|1049" Claim="" Stance="For" link.supports="ann10 ann12"/>
+    <annotation id="ann11" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="other celebrities do set up role models to young people because of their visible accomplishments" spans="953|1049" Claim="" Stance="For" link.supports="ann10 ann12"/>
+    <annotation id="ann11" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="other celebrities do set up role models to young people because of their visible accomplishments" spans="953|1049" Claim="" Stance="For" link.supports="ann10 ann12"/>
+    <annotation id="ann11" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="other celebrities do set up role models to young people because of their visible accomplishments" spans="953|1049" Claim="" Stance="For" link.supports="ann10 ann12"/>
+    <annotation id="ann11" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="other celebrities do set up role models to young people because of their visible accomplishments" spans="953|1049" Claim="" Stance="For" link.supports="ann10 ann12"/>
+    <annotation id="ann11" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="other celebrities do set up role models to young people because of their visible accomplishments" spans="953|1049" Claim="" Stance="For" link.supports="ann10 ann12"/>
+    <annotation id="ann11" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="other celebrities do set up role models to young people because of their visible accomplishments" spans="953|1049" Claim="" Stance="For" link.supports="ann10 ann12"/>
+    <annotation id="ann11" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="other celebrities do set up role models to young people because of their visible accomplishments" spans="953|1049" Claim="" Stance="For" link.supports="ann10 ann12"/>
+    <annotation id="ann11" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="other celebrities do set up role models to young people because of their visible accomplishments" spans="953|1049" Claim="" Stance="For" link.supports="ann10 ann12"/>
+    <annotation id="ann11" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="other celebrities do set up role models to young people because of their visible accomplishments" spans="953|1049" Claim="" Stance="For" link.supports="ann10 ann12"/>
+    <annotation id="ann11" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="other celebrities do set up role models to young people because of their visible accomplishments" spans="953|1049" Claim="" Stance="For" link.supports="ann10 ann12"/>
+    <annotation id="ann11" words="s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18" repr="other celebrities do set up role models to young people because of their visible accomplishments" spans="953|1049" Claim="" Stance="For" link.supports="ann10 ann12"/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann8" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="celebrities such as sports player whose performance and professional skills can be directly seen by their fans" spans="1060|1170" Premise=""/>
+    <annotation id="ann9" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55" repr="people understand that the great deal of efforts on training is directly linked to their results" spans="1188|1284" Premise=""/>
+    <annotation id="ann9" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55" repr="people understand that the great deal of efforts on training is directly linked to their results" spans="1188|1284" Premise=""/>
+    <annotation id="ann9" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55" repr="people understand that the great deal of efforts on training is directly linked to their results" spans="1188|1284" Premise=""/>
+    <annotation id="ann9" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55" repr="people understand that the great deal of efforts on training is directly linked to their results" spans="1188|1284" Premise=""/>
+    <annotation id="ann9" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55" repr="people understand that the great deal of efforts on training is directly linked to their results" spans="1188|1284" Premise=""/>
+    <annotation id="ann9" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55" repr="people understand that the great deal of efforts on training is directly linked to their results" spans="1188|1284" Premise=""/>
+    <annotation id="ann9" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55" repr="people understand that the great deal of efforts on training is directly linked to their results" spans="1188|1284" Premise=""/>
+    <annotation id="ann9" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55" repr="people understand that the great deal of efforts on training is directly linked to their results" spans="1188|1284" Premise=""/>
+    <annotation id="ann9" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55" repr="people understand that the great deal of efforts on training is directly linked to their results" spans="1188|1284" Premise=""/>
+    <annotation id="ann9" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55" repr="people understand that the great deal of efforts on training is directly linked to their results" spans="1188|1284" Premise=""/>
+    <annotation id="ann9" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55" repr="people understand that the great deal of efforts on training is directly linked to their results" spans="1188|1284" Premise=""/>
+    <annotation id="ann9" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55" repr="people understand that the great deal of efforts on training is directly linked to their results" spans="1188|1284" Premise=""/>
+    <annotation id="ann9" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55" repr="people understand that the great deal of efforts on training is directly linked to their results" spans="1188|1284" Premise=""/>
+    <annotation id="ann9" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55" repr="people understand that the great deal of efforts on training is directly linked to their results" spans="1188|1284" Premise=""/>
+    <annotation id="ann9" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55" repr="people understand that the great deal of efforts on training is directly linked to their results" spans="1188|1284" Premise=""/>
+    <annotation id="ann9" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55" repr="people understand that the great deal of efforts on training is directly linked to their results" spans="1188|1284" Premise=""/>
+    <annotation id="ann10" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="this kind of self-made celebrity can inspire children to develop their talents through application and perseverance" spans="1297|1412" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann10" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="this kind of self-made celebrity can inspire children to develop their talents through application and perseverance" spans="1297|1412" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann10" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="this kind of self-made celebrity can inspire children to develop their talents through application and perseverance" spans="1297|1412" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann10" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="this kind of self-made celebrity can inspire children to develop their talents through application and perseverance" spans="1297|1412" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann10" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="this kind of self-made celebrity can inspire children to develop their talents through application and perseverance" spans="1297|1412" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann10" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="this kind of self-made celebrity can inspire children to develop their talents through application and perseverance" spans="1297|1412" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann10" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="this kind of self-made celebrity can inspire children to develop their talents through application and perseverance" spans="1297|1412" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann10" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="this kind of self-made celebrity can inspire children to develop their talents through application and perseverance" spans="1297|1412" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann10" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="this kind of self-made celebrity can inspire children to develop their talents through application and perseverance" spans="1297|1412" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann10" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="this kind of self-made celebrity can inspire children to develop their talents through application and perseverance" spans="1297|1412" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann10" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="this kind of self-made celebrity can inspire children to develop their talents through application and perseverance" spans="1297|1412" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann10" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="this kind of self-made celebrity can inspire children to develop their talents through application and perseverance" spans="1297|1412" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann10" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="this kind of self-made celebrity can inspire children to develop their talents through application and perseverance" spans="1297|1412" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann10" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="this kind of self-made celebrity can inspire children to develop their talents through application and perseverance" spans="1297|1412" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann10" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="this kind of self-made celebrity can inspire children to develop their talents through application and perseverance" spans="1297|1412" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann10" words="s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="this kind of self-made celebrity can inspire children to develop their talents through application and perseverance" spans="1297|1412" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann12" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="other celebrities such as musician also have achieved great success in their career" spans="1424|1507" Premise="" link.supports="ann13 ann14"/>
+    <annotation id="ann12" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="other celebrities such as musician also have achieved great success in their career" spans="1424|1507" Premise="" link.supports="ann13 ann14"/>
+    <annotation id="ann12" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="other celebrities such as musician also have achieved great success in their career" spans="1424|1507" Premise="" link.supports="ann13 ann14"/>
+    <annotation id="ann12" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="other celebrities such as musician also have achieved great success in their career" spans="1424|1507" Premise="" link.supports="ann13 ann14"/>
+    <annotation id="ann12" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="other celebrities such as musician also have achieved great success in their career" spans="1424|1507" Premise="" link.supports="ann13 ann14"/>
+    <annotation id="ann12" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="other celebrities such as musician also have achieved great success in their career" spans="1424|1507" Premise="" link.supports="ann13 ann14"/>
+    <annotation id="ann12" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="other celebrities such as musician also have achieved great success in their career" spans="1424|1507" Premise="" link.supports="ann13 ann14"/>
+    <annotation id="ann12" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="other celebrities such as musician also have achieved great success in their career" spans="1424|1507" Premise="" link.supports="ann13 ann14"/>
+    <annotation id="ann12" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="other celebrities such as musician also have achieved great success in their career" spans="1424|1507" Premise="" link.supports="ann13 ann14"/>
+    <annotation id="ann12" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="other celebrities such as musician also have achieved great success in their career" spans="1424|1507" Premise="" link.supports="ann13 ann14"/>
+    <annotation id="ann12" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="other celebrities such as musician also have achieved great success in their career" spans="1424|1507" Premise="" link.supports="ann13 ann14"/>
+    <annotation id="ann12" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="other celebrities such as musician also have achieved great success in their career" spans="1424|1507" Premise="" link.supports="ann13 ann14"/>
+    <annotation id="ann12" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="other celebrities such as musician also have achieved great success in their career" spans="1424|1507" Premise="" link.supports="ann13 ann14"/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann13" words="s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109" repr="Take Michael Jackson as an example, his works are widely spread around the world, and have been extremely welcomed by the younger generation" spans="1509|1649" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann14" words="s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128 s.4.w.129 s.4.w.130 s.4.w.131 s.4.w.132 s.4.w.133 s.4.w.134" repr="His songs spread the idea that people should care about each other, which suggests to young people how to become a good member of society" spans="1651|1788" Premise=""/>
+    <annotation id="ann1" words="s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="some celebrities misguide young people by showing their external wealth and appearance" spans="1812|1898" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="some celebrities misguide young people by showing their external wealth and appearance" spans="1812|1898" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="some celebrities misguide young people by showing their external wealth and appearance" spans="1812|1898" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="some celebrities misguide young people by showing their external wealth and appearance" spans="1812|1898" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="some celebrities misguide young people by showing their external wealth and appearance" spans="1812|1898" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="some celebrities misguide young people by showing their external wealth and appearance" spans="1812|1898" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="some celebrities misguide young people by showing their external wealth and appearance" spans="1812|1898" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="some celebrities misguide young people by showing their external wealth and appearance" spans="1812|1898" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="some celebrities misguide young people by showing their external wealth and appearance" spans="1812|1898" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="some celebrities misguide young people by showing their external wealth and appearance" spans="1812|1898" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="some celebrities misguide young people by showing their external wealth and appearance" spans="1812|1898" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="some celebrities misguide young people by showing their external wealth and appearance" spans="1812|1898" Claim="" Stance="Against"/>
+    <annotation id="ann2" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="other celebrities do lead young people in the right direction" spans="1900|1961" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="other celebrities do lead young people in the right direction" spans="1900|1961" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="other celebrities do lead young people in the right direction" spans="1900|1961" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="other celebrities do lead young people in the right direction" spans="1900|1961" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="other celebrities do lead young people in the right direction" spans="1900|1961" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="other celebrities do lead young people in the right direction" spans="1900|1961" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="other celebrities do lead young people in the right direction" spans="1900|1961" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="other celebrities do lead young people in the right direction" spans="1900|1961" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="other celebrities do lead young people in the right direction" spans="1900|1961" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="other celebrities do lead young people in the right direction" spans="1900|1961" MajorClaim=""/>
+  </annotations>
+</document>

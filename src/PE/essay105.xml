@@ -1,0 +1,521 @@
+<document source="essay105">
+  <sentences>
+    <sentence id="s.0" start="0" end="41">
+      <word start="0" end="6" id="s.0.w.0">Should</word>
+      <word start="7" end="10" id="s.0.w.1">the</word>
+      <word start="11" end="15" id="s.0.w.2">cost</word>
+      <word start="16" end="18" id="s.0.w.3">of</word>
+      <word start="19" end="28" id="s.0.w.4">medicines</word>
+      <word start="29" end="31" id="s.0.w.5">be</word>
+      <word start="32" end="40" id="s.0.w.6">reduced?</word>
+    </sentence>
+    <sentence id="s.1" start="41" end="42"/>
+    <sentence id="s.2" start="42" end="315">
+      <word start="42" end="44" id="s.2.w.0">At</word>
+      <word start="45" end="53" id="s.2.w.1">present,</word>
+      <word start="54" end="55" id="s.2.w.2">a</word>
+      <word start="56" end="61" id="s.2.w.3">large</word>
+      <word start="62" end="68" id="s.2.w.4">number</word>
+      <word start="69" end="71" id="s.2.w.5">of</word>
+      <word start="72" end="80" id="s.2.w.6">patients</word>
+      <word start="81" end="83" id="s.2.w.7">in</word>
+      <word start="84" end="88" id="s.2.w.8">poor</word>
+      <word start="89" end="98" id="s.2.w.9">countries</word>
+      <word start="99" end="102" id="s.2.w.10">are</word>
+      <word start="103" end="112" id="s.2.w.11">suffering</word>
+      <word start="113" end="117" id="s.2.w.12">from</word>
+      <word start="118" end="124" id="s.2.w.13">deaths</word>
+      <word start="125" end="131" id="s.2.w.14">caused</word>
+      <word start="132" end="134" id="s.2.w.15">by</word>
+      <word start="135" end="139" id="s.2.w.16">lack</word>
+      <word start="140" end="142" id="s.2.w.17">of</word>
+      <word start="143" end="153" id="s.2.w.18">medication</word>
+      <word start="154" end="160" id="s.2.w.19">rather</word>
+      <word start="161" end="165" id="s.2.w.20">than</word>
+      <word start="166" end="175" id="s.2.w.21">dangerous</word>
+      <word start="176" end="185" id="s.2.w.22">diseases.</word>
+      <word start="186" end="188" id="s.2.w.23">It</word>
+      <word start="189" end="191" id="s.2.w.24">is</word>
+      <word start="192" end="201" id="s.2.w.25">suggested</word>
+      <word start="202" end="206" id="s.2.w.26">that</word>
+      <word start="207" end="216" id="s.2.w.27">companies</word>
+      <word start="217" end="219" id="s.2.w.28">in</word>
+      <word start="220" end="229" id="s.2.w.29">developed</word>
+      <word start="230" end="239" id="s.2.w.30">countries</word>
+      <word start="240" end="245" id="s.2.w.31">ought</word>
+      <word start="246" end="248" id="s.2.w.32">to</word>
+      <word start="249" end="255" id="s.2.w.33">reduce</word>
+      <word start="256" end="261" id="s.2.w.34">their</word>
+      <word start="262" end="267" id="s.2.w.35">price</word>
+      <word start="268" end="270" id="s.2.w.36">of</word>
+      <word start="271" end="280" id="s.2.w.37">medicines</word>
+      <word start="281" end="283" id="s.2.w.38">to</word>
+      <word start="284" end="289" id="s.2.w.39">avoid</word>
+      <word start="290" end="294" id="s.2.w.40">such</word>
+      <word start="295" end="306" id="s.2.w.41">unnecessary</word>
+      <word start="307" end="314" id="s.2.w.42">deaths.</word>
+    </sentence>
+    <sentence id="s.3" start="315" end="800">
+      <word start="315" end="326" id="s.3.w.0">Admittedly,</word>
+      <word start="327" end="331" id="s.3.w.1">more</word>
+      <word start="332" end="337" id="s.3.w.2">lives</word>
+      <word start="338" end="342" id="s.3.w.3">will</word>
+      <word start="343" end="345" id="s.3.w.4">be</word>
+      <word start="346" end="351" id="s.3.w.5">saved</word>
+      <word start="352" end="354" id="s.3.w.6">by</word>
+      <word start="355" end="358" id="s.3.w.7">the</word>
+      <word start="359" end="362" id="s.3.w.8">use</word>
+      <word start="363" end="365" id="s.3.w.9">of</word>
+      <word start="366" end="375" id="s.3.w.10">effective</word>
+      <word start="376" end="386" id="s.3.w.11">medicines.</word>
+      <word start="387" end="390" id="s.3.w.12">The</word>
+      <word start="391" end="398" id="s.3.w.13">medical</word>
+      <word start="399" end="407" id="s.3.w.14">industry</word>
+      <word start="408" end="410" id="s.3.w.15">in</word>
+      <word start="411" end="421" id="s.3.w.16">developing</word>
+      <word start="422" end="431" id="s.3.w.17">countries</word>
+      <word start="432" end="434" id="s.3.w.18">is</word>
+      <word start="435" end="444" id="s.3.w.19">incapable</word>
+      <word start="445" end="447" id="s.3.w.20">of</word>
+      <word start="448" end="457" id="s.3.w.21">producing</word>
+      <word start="458" end="470" id="s.3.w.22">high-quality</word>
+      <word start="471" end="477" id="s.3.w.23">drugs.</word>
+      <word start="478" end="482" id="s.3.w.24">With</word>
+      <word start="483" end="491" id="s.3.w.25">advanced</word>
+      <word start="492" end="503" id="s.3.w.26">technology,</word>
+      <word start="504" end="507" id="s.3.w.27">the</word>
+      <word start="508" end="517" id="s.3.w.28">developed</word>
+      <word start="518" end="523" id="s.3.w.29">world</word>
+      <word start="524" end="527" id="s.3.w.30">has</word>
+      <word start="528" end="536" id="s.3.w.31">achieved</word>
+      <word start="537" end="547" id="s.3.w.32">remarkable</word>
+      <word start="548" end="561" id="s.3.w.33">breakthroughs</word>
+      <word start="562" end="564" id="s.3.w.34">in</word>
+      <word start="565" end="571" id="s.3.w.35">making</word>
+      <word start="572" end="582" id="s.3.w.36">medicines,</word>
+      <word start="583" end="588" id="s.3.w.37">which</word>
+      <word start="589" end="592" id="s.3.w.38">can</word>
+      <word start="593" end="597" id="s.3.w.39">cure</word>
+      <word start="598" end="599" id="s.3.w.40">a</word>
+      <word start="600" end="607" id="s.3.w.41">variety</word>
+      <word start="608" end="610" id="s.3.w.42">of</word>
+      <word start="611" end="618" id="s.3.w.43">serious</word>
+      <word start="619" end="629" id="s.3.w.44">illnesses.</word>
+      <word start="630" end="632" id="s.3.w.45">If</word>
+      <word start="633" end="639" id="s.3.w.46">people</word>
+      <word start="640" end="642" id="s.3.w.47">in</word>
+      <word start="643" end="649" id="s.3.w.48">poorer</word>
+      <word start="650" end="659" id="s.3.w.49">countries</word>
+      <word start="660" end="664" id="s.3.w.50">gain</word>
+      <word start="665" end="671" id="s.3.w.51">access</word>
+      <word start="672" end="674" id="s.3.w.52">to</word>
+      <word start="675" end="680" id="s.3.w.53">these</word>
+      <word start="681" end="687" id="s.3.w.54">drugs,</word>
+      <word start="688" end="693" id="s.3.w.55">their</word>
+      <word start="694" end="700" id="s.3.w.56">health</word>
+      <word start="701" end="711" id="s.3.w.57">situations</word>
+      <word start="712" end="715" id="s.3.w.58">may</word>
+      <word start="716" end="718" id="s.3.w.59">be</word>
+      <word start="719" end="726" id="s.3.w.60">better.</word>
+      <word start="727" end="730" id="s.3.w.61">The</word>
+      <word start="731" end="740" id="s.3.w.62">reduction</word>
+      <word start="741" end="743" id="s.3.w.63">in</word>
+      <word start="744" end="748" id="s.3.w.64">cost</word>
+      <word start="749" end="751" id="s.3.w.65">of</word>
+      <word start="752" end="761" id="s.3.w.66">medicines</word>
+      <word start="762" end="771" id="s.3.w.67">therefore</word>
+      <word start="772" end="777" id="s.3.w.68">shows</word>
+      <word start="778" end="781" id="s.3.w.69">the</word>
+      <word start="782" end="786" id="s.3.w.70">sign</word>
+      <word start="787" end="789" id="s.3.w.71">of</word>
+      <word start="790" end="799" id="s.3.w.72">humanity.</word>
+    </sentence>
+    <sentence id="s.4" start="800" end="1368">
+      <word start="800" end="808" id="s.4.w.0">However,</word>
+      <word start="809" end="812" id="s.4.w.1">the</word>
+      <word start="813" end="820" id="s.4.w.2">current</word>
+      <word start="821" end="825" id="s.4.w.3">cost</word>
+      <word start="826" end="828" id="s.4.w.4">of</word>
+      <word start="829" end="838" id="s.4.w.5">medicines</word>
+      <word start="839" end="841" id="s.4.w.6">is</word>
+      <word start="842" end="843" id="s.4.w.7">,</word>
+      <word start="844" end="846" id="s.4.w.8">in</word>
+      <word start="847" end="852" id="s.4.w.9">fact,</word>
+      <word start="853" end="863" id="s.4.w.10">reasonable</word>
+      <word start="864" end="867" id="s.4.w.11">and</word>
+      <word start="868" end="873" id="s.4.w.12">based</word>
+      <word start="874" end="876" id="s.4.w.13">on</word>
+      <word start="877" end="880" id="s.4.w.14">the</word>
+      <word start="881" end="891" id="s.4.w.15">medicines'</word>
+      <word start="892" end="906" id="s.4.w.16">effectiveness.</word>
+      <word start="907" end="918" id="s.4.w.17">Apparently,</word>
+      <word start="919" end="922" id="s.4.w.18">the</word>
+      <word start="923" end="930" id="s.4.w.19">process</word>
+      <word start="931" end="933" id="s.4.w.20">of</word>
+      <word start="934" end="946" id="s.4.w.21">researching,</word>
+      <word start="947" end="954" id="s.4.w.22">testing</word>
+      <word start="955" end="958" id="s.4.w.23">and</word>
+      <word start="959" end="968" id="s.4.w.24">producing</word>
+      <word start="969" end="974" id="s.4.w.25">drugs</word>
+      <word start="975" end="977" id="s.4.w.26">in</word>
+      <word start="978" end="984" id="s.4.w.27">masses</word>
+      <word start="985" end="990" id="s.4.w.28">costs</word>
+      <word start="991" end="992" id="s.4.w.29">a</word>
+      <word start="993" end="1004" id="s.4.w.30">substantial</word>
+      <word start="1005" end="1011" id="s.4.w.31">amount</word>
+      <word start="1012" end="1014" id="s.4.w.32">of</word>
+      <word start="1015" end="1021" id="s.4.w.33">money.</word>
+      <word start="1022" end="1031" id="s.4.w.34">Moreover,</word>
+      <word start="1032" end="1037" id="s.4.w.35">these</word>
+      <word start="1038" end="1046" id="s.4.w.36">products</word>
+      <word start="1047" end="1052" id="s.4.w.37">prove</word>
+      <word start="1053" end="1055" id="s.4.w.38">to</word>
+      <word start="1056" end="1062" id="s.4.w.39">ensure</word>
+      <word start="1063" end="1068" id="s.4.w.40">human</word>
+      <word start="1069" end="1075" id="s.4.w.41">health</word>
+      <word start="1076" end="1087" id="s.4.w.42">completely.</word>
+      <word start="1088" end="1095" id="s.4.w.43">Suppose</word>
+      <word start="1096" end="1105" id="s.4.w.44">companies</word>
+      <word start="1106" end="1110" id="s.4.w.45">were</word>
+      <word start="1111" end="1117" id="s.4.w.46">forced</word>
+      <word start="1118" end="1120" id="s.4.w.47">to</word>
+      <word start="1121" end="1127" id="s.4.w.48">reduce</word>
+      <word start="1128" end="1131" id="s.4.w.49">the</word>
+      <word start="1132" end="1136" id="s.4.w.50">cost</word>
+      <word start="1137" end="1139" id="s.4.w.51">of</word>
+      <word start="1140" end="1146" id="s.4.w.52">drugs,</word>
+      <word start="1147" end="1151" id="s.4.w.53">they</word>
+      <word start="1152" end="1157" id="s.4.w.54">would</word>
+      <word start="1158" end="1162" id="s.4.w.55">make</word>
+      <word start="1163" end="1165" id="s.4.w.56">no</word>
+      <word start="1166" end="1173" id="s.4.w.57">profit,</word>
+      <word start="1174" end="1178" id="s.4.w.58">even</word>
+      <word start="1179" end="1186" id="s.4.w.59">running</word>
+      <word start="1187" end="1189" id="s.4.w.60">up</word>
+      <word start="1190" end="1194" id="s.4.w.61">debt</word>
+      <word start="1195" end="1202" id="s.4.w.62">because</word>
+      <word start="1203" end="1205" id="s.4.w.63">of</word>
+      <word start="1206" end="1216" id="s.4.w.64">production</word>
+      <word start="1217" end="1229" id="s.4.w.65">expenditure.</word>
+      <word start="1230" end="1240" id="s.4.w.66">Therefore,</word>
+      <word start="1241" end="1244" id="s.4.w.67">the</word>
+      <word start="1245" end="1252" id="s.4.w.68">measure</word>
+      <word start="1253" end="1259" id="s.4.w.69">cannot</word>
+      <word start="1260" end="1262" id="s.4.w.70">be</word>
+      <word start="1263" end="1271" id="s.4.w.71">adopted,</word>
+      <word start="1272" end="1281" id="s.4.w.72">otherwise</word>
+      <word start="1282" end="1287" id="s.4.w.73">those</word>
+      <word start="1288" end="1297" id="s.4.w.74">companies</word>
+      <word start="1298" end="1302" id="s.4.w.75">will</word>
+      <word start="1303" end="1305" id="s.4.w.76">go</word>
+      <word start="1306" end="1310" id="s.4.w.77">into</word>
+      <word start="1311" end="1323" id="s.4.w.78">liquidation.</word>
+      <word start="1324" end="1326" id="s.4.w.79">In</word>
+      <word start="1327" end="1333" id="s.4.w.80">short,</word>
+      <word start="1334" end="1338" id="s.4.w.81">this</word>
+      <word start="1339" end="1341" id="s.4.w.82">is</word>
+      <word start="1342" end="1345" id="s.4.w.83">not</word>
+      <word start="1346" end="1347" id="s.4.w.84">a</word>
+      <word start="1348" end="1357" id="s.4.w.85">long-term</word>
+      <word start="1358" end="1367" id="s.4.w.86">solution.</word>
+    </sentence>
+    <sentence id="s.5" start="1368" end="1704">
+      <word start="1368" end="1380" id="s.5.w.0">Fortunately,</word>
+      <word start="1381" end="1386" id="s.5.w.1">there</word>
+      <word start="1387" end="1390" id="s.5.w.2">are</word>
+      <word start="1391" end="1396" id="s.5.w.3">other</word>
+      <word start="1397" end="1405" id="s.5.w.4">measures</word>
+      <word start="1406" end="1408" id="s.5.w.5">to</word>
+      <word start="1409" end="1416" id="s.5.w.6">improve</word>
+      <word start="1417" end="1420" id="s.5.w.7">the</word>
+      <word start="1421" end="1431" id="s.5.w.8">situation.</word>
+      <word start="1432" end="1434" id="s.5.w.9">It</word>
+      <word start="1435" end="1437" id="s.5.w.10">is</word>
+      <word start="1438" end="1447" id="s.5.w.11">advisable</word>
+      <word start="1448" end="1451" id="s.5.w.12">for</word>
+      <word start="1452" end="1455" id="s.5.w.13">the</word>
+      <word start="1456" end="1466" id="s.5.w.14">government</word>
+      <word start="1467" end="1469" id="s.5.w.15">to</word>
+      <word start="1470" end="1479" id="s.5.w.16">encourage</word>
+      <word start="1480" end="1487" id="s.5.w.17">medical</word>
+      <word start="1488" end="1498" id="s.5.w.18">production</word>
+      <word start="1499" end="1501" id="s.5.w.19">by</word>
+      <word start="1502" end="1511" id="s.5.w.20">supplying</word>
+      <word start="1512" end="1516" id="s.5.w.21">land</word>
+      <word start="1517" end="1520" id="s.5.w.22">for</word>
+      <word start="1521" end="1529" id="s.5.w.23">building</word>
+      <word start="1530" end="1539" id="s.5.w.24">factories</word>
+      <word start="1540" end="1543" id="s.5.w.25">and</word>
+      <word start="1544" end="1552" id="s.5.w.26">reducing</word>
+      <word start="1553" end="1557" id="s.5.w.27">part</word>
+      <word start="1558" end="1560" id="s.5.w.28">of</word>
+      <word start="1561" end="1564" id="s.5.w.29">the</word>
+      <word start="1565" end="1571" id="s.5.w.30">taxes.</word>
+      <word start="1572" end="1585" id="s.5.w.31">Additionally,</word>
+      <word start="1586" end="1596" id="s.5.w.32">charitable</word>
+      <word start="1597" end="1610" id="s.5.w.33">organizations</word>
+      <word start="1611" end="1614" id="s.5.w.34">can</word>
+      <word start="1615" end="1618" id="s.5.w.35">buy</word>
+      <word start="1619" end="1628" id="s.5.w.36">medicines</word>
+      <word start="1629" end="1633" id="s.5.w.37">from</word>
+      <word start="1634" end="1643" id="s.5.w.38">developed</word>
+      <word start="1644" end="1653" id="s.5.w.39">countries</word>
+      <word start="1654" end="1657" id="s.5.w.40">and</word>
+      <word start="1658" end="1668" id="s.5.w.41">distribute</word>
+      <word start="1669" end="1671" id="s.5.w.42">to</word>
+      <word start="1672" end="1675" id="s.5.w.43">the</word>
+      <word start="1676" end="1687" id="s.5.w.44">undeveloped</word>
+      <word start="1688" end="1693" id="s.5.w.45">world</word>
+      <word start="1694" end="1697" id="s.5.w.46">for</word>
+      <word start="1698" end="1703" id="s.5.w.47">free.</word>
+    </sentence>
+    <sentence id="s.6" start="1704" end="1958">
+      <word start="1704" end="1706" id="s.6.w.0">In</word>
+      <word start="1707" end="1718" id="s.6.w.1">conclusion,</word>
+      <word start="1719" end="1720" id="s.6.w.2">I</word>
+      <word start="1721" end="1729" id="s.6.w.3">disagree</word>
+      <word start="1730" end="1734" id="s.6.w.4">with</word>
+      <word start="1735" end="1743" id="s.6.w.5">reducing</word>
+      <word start="1744" end="1747" id="s.6.w.6">the</word>
+      <word start="1748" end="1752" id="s.6.w.7">cost</word>
+      <word start="1753" end="1755" id="s.6.w.8">of</word>
+      <word start="1756" end="1766" id="s.6.w.9">medicines,</word>
+      <word start="1767" end="1772" id="s.6.w.10">which</word>
+      <word start="1773" end="1776" id="s.6.w.11">may</word>
+      <word start="1777" end="1787" id="s.6.w.12">exacerbate</word>
+      <word start="1788" end="1793" id="s.6.w.13">their</word>
+      <word start="1794" end="1804" id="s.6.w.14">qualities.</word>
+      <word start="1805" end="1813" id="s.6.w.15">Instead,</word>
+      <word start="1814" end="1817" id="s.6.w.16">the</word>
+      <word start="1818" end="1828" id="s.6.w.17">government</word>
+      <word start="1829" end="1832" id="s.6.w.18">and</word>
+      <word start="1833" end="1840" id="s.6.w.19">medical</word>
+      <word start="1841" end="1852" id="s.6.w.20">foundations</word>
+      <word start="1853" end="1859" id="s.6.w.21">should</word>
+      <word start="1860" end="1862" id="s.6.w.22">be</word>
+      <word start="1863" end="1874" id="s.6.w.23">responsible</word>
+      <word start="1875" end="1878" id="s.6.w.24">for</word>
+      <word start="1879" end="1882" id="s.6.w.25">the</word>
+      <word start="1883" end="1895" id="s.6.w.26">distribution</word>
+      <word start="1896" end="1898" id="s.6.w.27">of</word>
+      <word start="1899" end="1904" id="s.6.w.28">drugs</word>
+      <word start="1905" end="1907" id="s.6.w.29">to</word>
+      <word start="1908" end="1911" id="s.6.w.30">the</word>
+      <word start="1912" end="1923" id="s.6.w.31">undeveloped</word>
+      <word start="1924" end="1929" id="s.6.w.32">world</word>
+      <word start="1930" end="1932" id="s.6.w.33">at</word>
+      <word start="1933" end="1934" id="s.6.w.34">a</word>
+      <word start="1935" end="1939" id="s.6.w.35">more</word>
+      <word start="1940" end="1950" id="s.6.w.36">reasonable</word>
+      <word start="1951" end="1957" id="s.6.w.37">price.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11" repr="more lives will be saved by the use of effective medicines" spans="327|385" Premise=""/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11" repr="more lives will be saved by the use of effective medicines" spans="327|385" Premise=""/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11" repr="more lives will be saved by the use of effective medicines" spans="327|385" Premise=""/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11" repr="more lives will be saved by the use of effective medicines" spans="327|385" Premise=""/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11" repr="more lives will be saved by the use of effective medicines" spans="327|385" Premise=""/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11" repr="more lives will be saved by the use of effective medicines" spans="327|385" Premise=""/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11" repr="more lives will be saved by the use of effective medicines" spans="327|385" Premise=""/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11" repr="more lives will be saved by the use of effective medicines" spans="327|385" Premise=""/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11" repr="more lives will be saved by the use of effective medicines" spans="327|385" Premise=""/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11" repr="more lives will be saved by the use of effective medicines" spans="327|385" Premise=""/>
+    <annotation id="ann4" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11" repr="more lives will be saved by the use of effective medicines" spans="327|385" Premise=""/>
+    <annotation id="ann5" words="s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="The medical industry in developing countries is incapable of producing high-quality drugs" spans="387|476" Premise=""/>
+    <annotation id="ann5" words="s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="The medical industry in developing countries is incapable of producing high-quality drugs" spans="387|476" Premise=""/>
+    <annotation id="ann5" words="s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="The medical industry in developing countries is incapable of producing high-quality drugs" spans="387|476" Premise=""/>
+    <annotation id="ann5" words="s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="The medical industry in developing countries is incapable of producing high-quality drugs" spans="387|476" Premise=""/>
+    <annotation id="ann5" words="s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="The medical industry in developing countries is incapable of producing high-quality drugs" spans="387|476" Premise=""/>
+    <annotation id="ann5" words="s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="The medical industry in developing countries is incapable of producing high-quality drugs" spans="387|476" Premise=""/>
+    <annotation id="ann5" words="s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="The medical industry in developing countries is incapable of producing high-quality drugs" spans="387|476" Premise=""/>
+    <annotation id="ann5" words="s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="The medical industry in developing countries is incapable of producing high-quality drugs" spans="387|476" Premise=""/>
+    <annotation id="ann5" words="s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="The medical industry in developing countries is incapable of producing high-quality drugs" spans="387|476" Premise=""/>
+    <annotation id="ann5" words="s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="The medical industry in developing countries is incapable of producing high-quality drugs" spans="387|476" Premise=""/>
+    <annotation id="ann5" words="s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="The medical industry in developing countries is incapable of producing high-quality drugs" spans="387|476" Premise=""/>
+    <annotation id="ann5" words="s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="The medical industry in developing countries is incapable of producing high-quality drugs" spans="387|476" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann6" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44" repr="With advanced technology, the developed world has achieved remarkable breakthroughs in making medicines, which can cure a variety of serious illnesses" spans="478|628" Premise=""/>
+    <annotation id="ann3" words="s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="If people in poorer countries gain access to these drugs, their health situations may be better" spans="630|725" Premise=""/>
+    <annotation id="ann3" words="s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="If people in poorer countries gain access to these drugs, their health situations may be better" spans="630|725" Premise=""/>
+    <annotation id="ann3" words="s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="If people in poorer countries gain access to these drugs, their health situations may be better" spans="630|725" Premise=""/>
+    <annotation id="ann3" words="s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="If people in poorer countries gain access to these drugs, their health situations may be better" spans="630|725" Premise=""/>
+    <annotation id="ann3" words="s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="If people in poorer countries gain access to these drugs, their health situations may be better" spans="630|725" Premise=""/>
+    <annotation id="ann3" words="s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="If people in poorer countries gain access to these drugs, their health situations may be better" spans="630|725" Premise=""/>
+    <annotation id="ann3" words="s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="If people in poorer countries gain access to these drugs, their health situations may be better" spans="630|725" Premise=""/>
+    <annotation id="ann3" words="s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="If people in poorer countries gain access to these drugs, their health situations may be better" spans="630|725" Premise=""/>
+    <annotation id="ann3" words="s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="If people in poorer countries gain access to these drugs, their health situations may be better" spans="630|725" Premise=""/>
+    <annotation id="ann3" words="s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="If people in poorer countries gain access to these drugs, their health situations may be better" spans="630|725" Premise=""/>
+    <annotation id="ann3" words="s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="If people in poorer countries gain access to these drugs, their health situations may be better" spans="630|725" Premise=""/>
+    <annotation id="ann3" words="s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="If people in poorer countries gain access to these drugs, their health situations may be better" spans="630|725" Premise=""/>
+    <annotation id="ann3" words="s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="If people in poorer countries gain access to these drugs, their health situations may be better" spans="630|725" Premise=""/>
+    <annotation id="ann3" words="s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="If people in poorer countries gain access to these drugs, their health situations may be better" spans="630|725" Premise=""/>
+    <annotation id="ann3" words="s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="If people in poorer countries gain access to these drugs, their health situations may be better" spans="630|725" Premise=""/>
+    <annotation id="ann3" words="s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="If people in poorer countries gain access to these drugs, their health situations may be better" spans="630|725" Premise=""/>
+    <annotation id="ann2" words="s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="The reduction in cost of medicines therefore shows the sign of humanity" spans="727|798" Claim="" Stance="Against" link.supports="ann3 ann6 ann5 ann4"/>
+    <annotation id="ann2" words="s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="The reduction in cost of medicines therefore shows the sign of humanity" spans="727|798" Claim="" Stance="Against" link.supports="ann3 ann6 ann5 ann4"/>
+    <annotation id="ann2" words="s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="The reduction in cost of medicines therefore shows the sign of humanity" spans="727|798" Claim="" Stance="Against" link.supports="ann3 ann6 ann5 ann4"/>
+    <annotation id="ann2" words="s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="The reduction in cost of medicines therefore shows the sign of humanity" spans="727|798" Claim="" Stance="Against" link.supports="ann3 ann6 ann5 ann4"/>
+    <annotation id="ann2" words="s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="The reduction in cost of medicines therefore shows the sign of humanity" spans="727|798" Claim="" Stance="Against" link.supports="ann3 ann6 ann5 ann4"/>
+    <annotation id="ann2" words="s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="The reduction in cost of medicines therefore shows the sign of humanity" spans="727|798" Claim="" Stance="Against" link.supports="ann3 ann6 ann5 ann4"/>
+    <annotation id="ann2" words="s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="The reduction in cost of medicines therefore shows the sign of humanity" spans="727|798" Claim="" Stance="Against" link.supports="ann3 ann6 ann5 ann4"/>
+    <annotation id="ann2" words="s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="The reduction in cost of medicines therefore shows the sign of humanity" spans="727|798" Claim="" Stance="Against" link.supports="ann3 ann6 ann5 ann4"/>
+    <annotation id="ann2" words="s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="The reduction in cost of medicines therefore shows the sign of humanity" spans="727|798" Claim="" Stance="Against" link.supports="ann3 ann6 ann5 ann4"/>
+    <annotation id="ann2" words="s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="The reduction in cost of medicines therefore shows the sign of humanity" spans="727|798" Claim="" Stance="Against" link.supports="ann3 ann6 ann5 ann4"/>
+    <annotation id="ann2" words="s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="The reduction in cost of medicines therefore shows the sign of humanity" spans="727|798" Claim="" Stance="Against" link.supports="ann3 ann6 ann5 ann4"/>
+    <annotation id="ann2" words="s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="The reduction in cost of medicines therefore shows the sign of humanity" spans="727|798" Claim="" Stance="Against" link.supports="ann3 ann6 ann5 ann4"/>
+    <annotation id="ann10" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="the current cost of medicines is , in fact, reasonable and based on the medicines' effectiveness" spans="809|905" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="the current cost of medicines is , in fact, reasonable and based on the medicines' effectiveness" spans="809|905" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="the current cost of medicines is , in fact, reasonable and based on the medicines' effectiveness" spans="809|905" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="the current cost of medicines is , in fact, reasonable and based on the medicines' effectiveness" spans="809|905" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="the current cost of medicines is , in fact, reasonable and based on the medicines' effectiveness" spans="809|905" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="the current cost of medicines is , in fact, reasonable and based on the medicines' effectiveness" spans="809|905" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="the current cost of medicines is , in fact, reasonable and based on the medicines' effectiveness" spans="809|905" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="the current cost of medicines is , in fact, reasonable and based on the medicines' effectiveness" spans="809|905" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="the current cost of medicines is , in fact, reasonable and based on the medicines' effectiveness" spans="809|905" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="the current cost of medicines is , in fact, reasonable and based on the medicines' effectiveness" spans="809|905" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="the current cost of medicines is , in fact, reasonable and based on the medicines' effectiveness" spans="809|905" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="the current cost of medicines is , in fact, reasonable and based on the medicines' effectiveness" spans="809|905" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="the current cost of medicines is , in fact, reasonable and based on the medicines' effectiveness" spans="809|905" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="the current cost of medicines is , in fact, reasonable and based on the medicines' effectiveness" spans="809|905" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="the current cost of medicines is , in fact, reasonable and based on the medicines' effectiveness" spans="809|905" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann10" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16" repr="the current cost of medicines is , in fact, reasonable and based on the medicines' effectiveness" spans="809|905" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann11" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="the process of researching, testing and producing drugs in masses costs a substantial amount of money" spans="919|1020" Premise=""/>
+    <annotation id="ann11" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="the process of researching, testing and producing drugs in masses costs a substantial amount of money" spans="919|1020" Premise=""/>
+    <annotation id="ann11" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="the process of researching, testing and producing drugs in masses costs a substantial amount of money" spans="919|1020" Premise=""/>
+    <annotation id="ann11" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="the process of researching, testing and producing drugs in masses costs a substantial amount of money" spans="919|1020" Premise=""/>
+    <annotation id="ann11" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="the process of researching, testing and producing drugs in masses costs a substantial amount of money" spans="919|1020" Premise=""/>
+    <annotation id="ann11" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="the process of researching, testing and producing drugs in masses costs a substantial amount of money" spans="919|1020" Premise=""/>
+    <annotation id="ann11" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="the process of researching, testing and producing drugs in masses costs a substantial amount of money" spans="919|1020" Premise=""/>
+    <annotation id="ann11" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="the process of researching, testing and producing drugs in masses costs a substantial amount of money" spans="919|1020" Premise=""/>
+    <annotation id="ann11" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="the process of researching, testing and producing drugs in masses costs a substantial amount of money" spans="919|1020" Premise=""/>
+    <annotation id="ann11" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="the process of researching, testing and producing drugs in masses costs a substantial amount of money" spans="919|1020" Premise=""/>
+    <annotation id="ann11" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="the process of researching, testing and producing drugs in masses costs a substantial amount of money" spans="919|1020" Premise=""/>
+    <annotation id="ann11" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="the process of researching, testing and producing drugs in masses costs a substantial amount of money" spans="919|1020" Premise=""/>
+    <annotation id="ann11" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="the process of researching, testing and producing drugs in masses costs a substantial amount of money" spans="919|1020" Premise=""/>
+    <annotation id="ann11" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="the process of researching, testing and producing drugs in masses costs a substantial amount of money" spans="919|1020" Premise=""/>
+    <annotation id="ann11" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="the process of researching, testing and producing drugs in masses costs a substantial amount of money" spans="919|1020" Premise=""/>
+    <annotation id="ann11" words="s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33" repr="the process of researching, testing and producing drugs in masses costs a substantial amount of money" spans="919|1020" Premise=""/>
+    <annotation id="ann12" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="these products prove to ensure human health completely" spans="1032|1086" Premise=""/>
+    <annotation id="ann12" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="these products prove to ensure human health completely" spans="1032|1086" Premise=""/>
+    <annotation id="ann12" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="these products prove to ensure human health completely" spans="1032|1086" Premise=""/>
+    <annotation id="ann12" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="these products prove to ensure human health completely" spans="1032|1086" Premise=""/>
+    <annotation id="ann12" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="these products prove to ensure human health completely" spans="1032|1086" Premise=""/>
+    <annotation id="ann12" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="these products prove to ensure human health completely" spans="1032|1086" Premise=""/>
+    <annotation id="ann12" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="these products prove to ensure human health completely" spans="1032|1086" Premise=""/>
+    <annotation id="ann12" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="these products prove to ensure human health completely" spans="1032|1086" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann14" words="s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Suppose companies were forced to reduce the cost of drugs, they would make no profit, even running up debt because of production expenditure" spans="1088|1228" Premise=""/>
+    <annotation id="ann13" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78" repr="the measure cannot be adopted, otherwise those companies will go into liquidation" spans="1241|1322" Claim="" Stance="For" link.supports="ann14 ann12"/>
+    <annotation id="ann13" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78" repr="the measure cannot be adopted, otherwise those companies will go into liquidation" spans="1241|1322" Claim="" Stance="For" link.supports="ann14 ann12"/>
+    <annotation id="ann13" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78" repr="the measure cannot be adopted, otherwise those companies will go into liquidation" spans="1241|1322" Claim="" Stance="For" link.supports="ann14 ann12"/>
+    <annotation id="ann13" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78" repr="the measure cannot be adopted, otherwise those companies will go into liquidation" spans="1241|1322" Claim="" Stance="For" link.supports="ann14 ann12"/>
+    <annotation id="ann13" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78" repr="the measure cannot be adopted, otherwise those companies will go into liquidation" spans="1241|1322" Claim="" Stance="For" link.supports="ann14 ann12"/>
+    <annotation id="ann13" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78" repr="the measure cannot be adopted, otherwise those companies will go into liquidation" spans="1241|1322" Claim="" Stance="For" link.supports="ann14 ann12"/>
+    <annotation id="ann13" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78" repr="the measure cannot be adopted, otherwise those companies will go into liquidation" spans="1241|1322" Claim="" Stance="For" link.supports="ann14 ann12"/>
+    <annotation id="ann13" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78" repr="the measure cannot be adopted, otherwise those companies will go into liquidation" spans="1241|1322" Claim="" Stance="For" link.supports="ann14 ann12"/>
+    <annotation id="ann13" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78" repr="the measure cannot be adopted, otherwise those companies will go into liquidation" spans="1241|1322" Claim="" Stance="For" link.supports="ann14 ann12"/>
+    <annotation id="ann13" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78" repr="the measure cannot be adopted, otherwise those companies will go into liquidation" spans="1241|1322" Claim="" Stance="For" link.supports="ann14 ann12"/>
+    <annotation id="ann13" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78" repr="the measure cannot be adopted, otherwise those companies will go into liquidation" spans="1241|1322" Claim="" Stance="For" link.supports="ann14 ann12"/>
+    <annotation id="ann13" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78" repr="the measure cannot be adopted, otherwise those companies will go into liquidation" spans="1241|1322" Claim="" Stance="For" link.supports="ann14 ann12"/>
+    <annotation id="ann7" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8" repr="there are other measures to improve the situation" spans="1381|1430" Claim="" Stance="For" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8" repr="there are other measures to improve the situation" spans="1381|1430" Claim="" Stance="For" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8" repr="there are other measures to improve the situation" spans="1381|1430" Claim="" Stance="For" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8" repr="there are other measures to improve the situation" spans="1381|1430" Claim="" Stance="For" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8" repr="there are other measures to improve the situation" spans="1381|1430" Claim="" Stance="For" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8" repr="there are other measures to improve the situation" spans="1381|1430" Claim="" Stance="For" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8" repr="there are other measures to improve the situation" spans="1381|1430" Claim="" Stance="For" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8" repr="there are other measures to improve the situation" spans="1381|1430" Claim="" Stance="For" link.supports="ann8 ann9"/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann8" words="s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="It is advisable for the government to encourage medical production by supplying land for building factories and reducing part of the taxes" spans="1432|1570" Premise=""/>
+    <annotation id="ann9" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47" repr="charitable organizations can buy medicines from developed countries and distribute to the undeveloped world for free" spans="1586|1702" Premise=""/>
+    <annotation id="ann9" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47" repr="charitable organizations can buy medicines from developed countries and distribute to the undeveloped world for free" spans="1586|1702" Premise=""/>
+    <annotation id="ann9" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47" repr="charitable organizations can buy medicines from developed countries and distribute to the undeveloped world for free" spans="1586|1702" Premise=""/>
+    <annotation id="ann9" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47" repr="charitable organizations can buy medicines from developed countries and distribute to the undeveloped world for free" spans="1586|1702" Premise=""/>
+    <annotation id="ann9" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47" repr="charitable organizations can buy medicines from developed countries and distribute to the undeveloped world for free" spans="1586|1702" Premise=""/>
+    <annotation id="ann9" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47" repr="charitable organizations can buy medicines from developed countries and distribute to the undeveloped world for free" spans="1586|1702" Premise=""/>
+    <annotation id="ann9" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47" repr="charitable organizations can buy medicines from developed countries and distribute to the undeveloped world for free" spans="1586|1702" Premise=""/>
+    <annotation id="ann9" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47" repr="charitable organizations can buy medicines from developed countries and distribute to the undeveloped world for free" spans="1586|1702" Premise=""/>
+    <annotation id="ann9" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47" repr="charitable organizations can buy medicines from developed countries and distribute to the undeveloped world for free" spans="1586|1702" Premise=""/>
+    <annotation id="ann9" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47" repr="charitable organizations can buy medicines from developed countries and distribute to the undeveloped world for free" spans="1586|1702" Premise=""/>
+    <annotation id="ann9" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47" repr="charitable organizations can buy medicines from developed countries and distribute to the undeveloped world for free" spans="1586|1702" Premise=""/>
+    <annotation id="ann9" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47" repr="charitable organizations can buy medicines from developed countries and distribute to the undeveloped world for free" spans="1586|1702" Premise=""/>
+    <annotation id="ann9" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47" repr="charitable organizations can buy medicines from developed countries and distribute to the undeveloped world for free" spans="1586|1702" Premise=""/>
+    <annotation id="ann9" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47" repr="charitable organizations can buy medicines from developed countries and distribute to the undeveloped world for free" spans="1586|1702" Premise=""/>
+    <annotation id="ann9" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47" repr="charitable organizations can buy medicines from developed countries and distribute to the undeveloped world for free" spans="1586|1702" Premise=""/>
+    <annotation id="ann9" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47" repr="charitable organizations can buy medicines from developed countries and distribute to the undeveloped world for free" spans="1586|1702" Premise=""/>
+    <annotation id="ann1" words="s.6.w.2 s.6.w.3 s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14" repr="I disagree with reducing the cost of medicines, which may exacerbate their qualities" spans="1719|1803" MajorClaim=""/>
+    <annotation id="ann1" words="s.6.w.2 s.6.w.3 s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14" repr="I disagree with reducing the cost of medicines, which may exacerbate their qualities" spans="1719|1803" MajorClaim=""/>
+    <annotation id="ann1" words="s.6.w.2 s.6.w.3 s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14" repr="I disagree with reducing the cost of medicines, which may exacerbate their qualities" spans="1719|1803" MajorClaim=""/>
+    <annotation id="ann1" words="s.6.w.2 s.6.w.3 s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14" repr="I disagree with reducing the cost of medicines, which may exacerbate their qualities" spans="1719|1803" MajorClaim=""/>
+    <annotation id="ann1" words="s.6.w.2 s.6.w.3 s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14" repr="I disagree with reducing the cost of medicines, which may exacerbate their qualities" spans="1719|1803" MajorClaim=""/>
+    <annotation id="ann1" words="s.6.w.2 s.6.w.3 s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14" repr="I disagree with reducing the cost of medicines, which may exacerbate their qualities" spans="1719|1803" MajorClaim=""/>
+    <annotation id="ann1" words="s.6.w.2 s.6.w.3 s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14" repr="I disagree with reducing the cost of medicines, which may exacerbate their qualities" spans="1719|1803" MajorClaim=""/>
+    <annotation id="ann1" words="s.6.w.2 s.6.w.3 s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14" repr="I disagree with reducing the cost of medicines, which may exacerbate their qualities" spans="1719|1803" MajorClaim=""/>
+    <annotation id="ann1" words="s.6.w.2 s.6.w.3 s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14" repr="I disagree with reducing the cost of medicines, which may exacerbate their qualities" spans="1719|1803" MajorClaim=""/>
+    <annotation id="ann1" words="s.6.w.2 s.6.w.3 s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14" repr="I disagree with reducing the cost of medicines, which may exacerbate their qualities" spans="1719|1803" MajorClaim=""/>
+    <annotation id="ann1" words="s.6.w.2 s.6.w.3 s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14" repr="I disagree with reducing the cost of medicines, which may exacerbate their qualities" spans="1719|1803" MajorClaim=""/>
+    <annotation id="ann1" words="s.6.w.2 s.6.w.3 s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14" repr="I disagree with reducing the cost of medicines, which may exacerbate their qualities" spans="1719|1803" MajorClaim=""/>
+    <annotation id="ann1" words="s.6.w.2 s.6.w.3 s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14" repr="I disagree with reducing the cost of medicines, which may exacerbate their qualities" spans="1719|1803" MajorClaim=""/>
+  </annotations>
+</document>

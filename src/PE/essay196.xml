@@ -1,0 +1,759 @@
+<document source="essay196">
+  <sentences>
+    <sentence id="s.0" start="0" end="71">
+      <word start="0" end="6" id="s.0.w.0">People</word>
+      <word start="7" end="12" id="s.0.w.1">learn</word>
+      <word start="13" end="15" id="s.0.w.2">in</word>
+      <word start="16" end="25" id="s.0.w.3">different</word>
+      <word start="26" end="30" id="s.0.w.4">ways</word>
+      <word start="31" end="34" id="s.0.w.5">and</word>
+      <word start="35" end="39" id="s.0.w.6">what</word>
+      <word start="40" end="48" id="s.0.w.7">teaching</word>
+      <word start="49" end="55" id="s.0.w.8">method</word>
+      <word start="56" end="58" id="s.0.w.9">do</word>
+      <word start="59" end="62" id="s.0.w.10">you</word>
+      <word start="63" end="70" id="s.0.w.11">prefer?</word>
+    </sentence>
+    <sentence id="s.1" start="71" end="72"/>
+    <sentence id="s.2" start="72" end="479">
+      <word start="72" end="78" id="s.2.w.0">People</word>
+      <word start="79" end="83" id="s.2.w.1">have</word>
+      <word start="84" end="85" id="s.2.w.2">a</word>
+      <word start="86" end="89" id="s.2.w.3">lot</word>
+      <word start="90" end="92" id="s.2.w.4">of</word>
+      <word start="93" end="99" id="s.2.w.5">things</word>
+      <word start="100" end="102" id="s.2.w.6">to</word>
+      <word start="103" end="108" id="s.2.w.7">learn</word>
+      <word start="109" end="111" id="s.2.w.8">in</word>
+      <word start="112" end="117" id="s.2.w.9">their</word>
+      <word start="118" end="124" id="s.2.w.10">lives.</word>
+      <word start="125" end="129" id="s.2.w.11">They</word>
+      <word start="130" end="133" id="s.2.w.12">use</word>
+      <word start="134" end="141" id="s.2.w.13">several</word>
+      <word start="142" end="146" id="s.2.w.14">ways</word>
+      <word start="147" end="149" id="s.2.w.15">to</word>
+      <word start="150" end="157" id="s.2.w.16">broaden</word>
+      <word start="158" end="163" id="s.2.w.17">their</word>
+      <word start="164" end="173" id="s.2.w.18">knowledge</word>
+      <word start="174" end="177" id="s.2.w.19">and</word>
+      <word start="178" end="183" id="s.2.w.20">their</word>
+      <word start="184" end="191" id="s.2.w.21">skills.</word>
+      <word start="192" end="195" id="s.2.w.22">One</word>
+      <word start="196" end="198" id="s.2.w.23">of</word>
+      <word start="199" end="204" id="s.2.w.24">these</word>
+      <word start="205" end="212" id="s.2.w.25">several</word>
+      <word start="213" end="217" id="s.2.w.26">ways</word>
+      <word start="218" end="220" id="s.2.w.27">of</word>
+      <word start="221" end="229" id="s.2.w.28">learning</word>
+      <word start="230" end="234" id="s.2.w.29">that</word>
+      <word start="235" end="236" id="s.2.w.30">I</word>
+      <word start="237" end="243" id="s.2.w.31">prefer</word>
+      <word start="244" end="246" id="s.2.w.32">is</word>
+      <word start="247" end="252" id="s.2.w.33">doing</word>
+      <word start="253" end="259" id="s.2.w.34">things</word>
+      <word start="260" end="262" id="s.2.w.35">by</word>
+      <word start="263" end="265" id="s.2.w.36">my</word>
+      <word start="266" end="270" id="s.2.w.37">self</word>
+      <word start="271" end="277" id="s.2.w.38">rather</word>
+      <word start="278" end="282" id="s.2.w.39">than</word>
+      <word start="283" end="291" id="s.2.w.40">learning</word>
+      <word start="292" end="294" id="s.2.w.41">by</word>
+      <word start="295" end="302" id="s.2.w.42">reading</word>
+      <word start="303" end="308" id="s.2.w.43">about</word>
+      <word start="309" end="315" id="s.2.w.44">things</word>
+      <word start="316" end="318" id="s.2.w.45">or</word>
+      <word start="319" end="327" id="s.2.w.46">learning</word>
+      <word start="328" end="330" id="s.2.w.47">by</word>
+      <word start="331" end="340" id="s.2.w.48">listening</word>
+      <word start="341" end="343" id="s.2.w.49">to</word>
+      <word start="344" end="350" id="s.2.w.50">people</word>
+      <word start="351" end="358" id="s.2.w.51">talking</word>
+      <word start="359" end="365" id="s.2.w.52">about.</word>
+      <word start="366" end="371" id="s.2.w.53">There</word>
+      <word start="372" end="375" id="s.2.w.54">are</word>
+      <word start="376" end="377" id="s.2.w.55">a</word>
+      <word start="378" end="381" id="s.2.w.56">lot</word>
+      <word start="382" end="384" id="s.2.w.57">of</word>
+      <word start="385" end="392" id="s.2.w.58">reasons</word>
+      <word start="393" end="395" id="s.2.w.59">to</word>
+      <word start="396" end="405" id="s.2.w.60">recommend</word>
+      <word start="406" end="410" id="s.2.w.61">this</word>
+      <word start="411" end="417" id="s.2.w.62">method</word>
+      <word start="418" end="421" id="s.2.w.63">for</word>
+      <word start="422" end="425" id="s.2.w.64">who</word>
+      <word start="426" end="428" id="s.2.w.65">is</word>
+      <word start="429" end="436" id="s.2.w.66">serious</word>
+      <word start="437" end="442" id="s.2.w.67">about</word>
+      <word start="443" end="451" id="s.2.w.68">learning</word>
+      <word start="452" end="456" id="s.2.w.69">some</word>
+      <word start="457" end="462" id="s.2.w.70">thing</word>
+      <word start="463" end="465" id="s.2.w.71">in</word>
+      <word start="466" end="471" id="s.2.w.72">their</word>
+      <word start="472" end="478" id="s.2.w.73">lives.</word>
+    </sentence>
+    <sentence id="s.3" start="479" end="1024">
+      <word start="479" end="484" id="s.3.w.0">First</word>
+      <word start="485" end="487" id="s.3.w.1">of</word>
+      <word start="488" end="492" id="s.3.w.2">all,</word>
+      <word start="493" end="501" id="s.3.w.3">learning</word>
+      <word start="502" end="504" id="s.3.w.4">by</word>
+      <word start="505" end="510" id="s.3.w.5">doing</word>
+      <word start="511" end="517" id="s.3.w.6">things</word>
+      <word start="518" end="526" id="s.3.w.7">develops</word>
+      <word start="527" end="530" id="s.3.w.8">our</word>
+      <word start="531" end="540" id="s.3.w.9">maturity.</word>
+      <word start="541" end="545" id="s.3.w.10">When</word>
+      <word start="546" end="549" id="s.3.w.11">you</word>
+      <word start="550" end="552" id="s.3.w.12">do</word>
+      <word start="553" end="559" id="s.3.w.13">things</word>
+      <word start="560" end="562" id="s.3.w.14">by</word>
+      <word start="563" end="567" id="s.3.w.15">your</word>
+      <word start="568" end="573" id="s.3.w.16">self,</word>
+      <word start="574" end="577" id="s.3.w.17">you</word>
+      <word start="578" end="583" id="s.3.w.18">learn</word>
+      <word start="584" end="586" id="s.3.w.19">to</word>
+      <word start="587" end="593" id="s.3.w.20">depend</word>
+      <word start="594" end="596" id="s.3.w.21">on</word>
+      <word start="597" end="606" id="s.3.w.22">yourself.</word>
+      <word start="607" end="610" id="s.3.w.23">You</word>
+      <word start="611" end="615" id="s.3.w.24">will</word>
+      <word start="616" end="619" id="s.3.w.25">not</word>
+      <word start="620" end="622" id="s.3.w.26">be</word>
+      <word start="623" end="625" id="s.3.w.27">in</word>
+      <word start="626" end="630" id="s.3.w.28">need</word>
+      <word start="631" end="633" id="s.3.w.29">to</word>
+      <word start="634" end="639" id="s.3.w.30">refer</word>
+      <word start="640" end="642" id="s.3.w.31">to</word>
+      <word start="643" end="648" id="s.3.w.32">books</word>
+      <word start="649" end="651" id="s.3.w.33">or</word>
+      <word start="652" end="660" id="s.3.w.34">persons.</word>
+      <word start="661" end="664" id="s.3.w.35">The</word>
+      <word start="665" end="669" id="s.3.w.36">fact</word>
+      <word start="670" end="672" id="s.3.w.37">of</word>
+      <word start="673" end="678" id="s.3.w.38">doing</word>
+      <word start="679" end="685" id="s.3.w.39">things</word>
+      <word start="686" end="688" id="s.3.w.40">by</word>
+      <word start="689" end="698" id="s.3.w.41">ourselves</word>
+      <word start="699" end="702" id="s.3.w.42">can</word>
+      <word start="703" end="707" id="s.3.w.43">help</word>
+      <word start="708" end="710" id="s.3.w.44">us</word>
+      <word start="711" end="713" id="s.3.w.45">to</word>
+      <word start="714" end="717" id="s.3.w.46">get</word>
+      <word start="718" end="722" id="s.3.w.47">some</word>
+      <word start="723" end="734" id="s.3.w.48">experiences</word>
+      <word start="735" end="739" id="s.3.w.49">that</word>
+      <word start="740" end="745" id="s.3.w.50">would</word>
+      <word start="746" end="752" id="s.3.w.51">strong</word>
+      <word start="753" end="756" id="s.3.w.52">our</word>
+      <word start="757" end="766" id="s.3.w.53">maturity.</word>
+      <word start="767" end="770" id="s.3.w.54">For</word>
+      <word start="771" end="778" id="s.3.w.55">example</word>
+      <word start="779" end="781" id="s.3.w.56">if</word>
+      <word start="782" end="786" id="s.3.w.57">some</word>
+      <word start="787" end="790" id="s.3.w.58">one</word>
+      <word start="791" end="796" id="s.3.w.59">wants</word>
+      <word start="797" end="799" id="s.3.w.60">to</word>
+      <word start="800" end="805" id="s.3.w.61">learn</word>
+      <word start="806" end="809" id="s.3.w.62">how</word>
+      <word start="810" end="812" id="s.3.w.63">to</word>
+      <word start="813" end="815" id="s.3.w.64">be</word>
+      <word start="816" end="817" id="s.3.w.65">a</word>
+      <word start="818" end="825" id="s.3.w.66">leader,</word>
+      <word start="826" end="830" id="s.3.w.67">they</word>
+      <word start="831" end="835" id="s.3.w.68">have</word>
+      <word start="836" end="838" id="s.3.w.69">to</word>
+      <word start="839" end="849" id="s.3.w.70">experience</word>
+      <word start="850" end="854" id="s.3.w.71">this</word>
+      <word start="855" end="857" id="s.3.w.72">by</word>
+      <word start="858" end="863" id="s.3.w.73">being</word>
+      <word start="864" end="866" id="s.3.w.74">in</word>
+      <word start="867" end="868" id="s.3.w.75">a</word>
+      <word start="869" end="873" id="s.3.w.76">real</word>
+      <word start="874" end="883" id="s.3.w.77">situation</word>
+      <word start="884" end="886" id="s.3.w.78">of</word>
+      <word start="887" end="894" id="s.3.w.79">leading</word>
+      <word start="895" end="896" id="s.3.w.80">a</word>
+      <word start="897" end="901" id="s.3.w.81">team</word>
+      <word start="902" end="904" id="s.3.w.82">or</word>
+      <word start="905" end="906" id="s.3.w.83">a</word>
+      <word start="907" end="913" id="s.3.w.84">group,</word>
+      <word start="914" end="916" id="s.3.w.85">or</word>
+      <word start="917" end="921" id="s.3.w.86">even</word>
+      <word start="922" end="923" id="s.3.w.87">a</word>
+      <word start="924" end="934" id="s.3.w.88">situation.</word>
+      <word start="935" end="937" id="s.3.w.89">We</word>
+      <word start="938" end="941" id="s.3.w.90">can</word>
+      <word start="942" end="945" id="s.3.w.91">not</word>
+      <word start="946" end="948" id="s.3.w.92">be</word>
+      <word start="949" end="956" id="s.3.w.93">leaders</word>
+      <word start="957" end="959" id="s.3.w.94">by</word>
+      <word start="960" end="967" id="s.3.w.95">reading</word>
+      <word start="968" end="973" id="s.3.w.96">books</word>
+      <word start="974" end="976" id="s.3.w.97">or</word>
+      <word start="977" end="979" id="s.3.w.98">by</word>
+      <word start="980" end="989" id="s.3.w.99">listening</word>
+      <word start="990" end="992" id="s.3.w.100">to</word>
+      <word start="993" end="999" id="s.3.w.101">person</word>
+      <word start="1000" end="1007" id="s.3.w.102">talking</word>
+      <word start="1008" end="1013" id="s.3.w.103">about</word>
+      <word start="1014" end="1022" id="s.3.w.104">leading.</word>
+    </sentence>
+    <sentence id="s.4" start="1024" end="1608">
+      <word start="1024" end="1033" id="s.4.w.0">Secondly,</word>
+      <word start="1034" end="1042" id="s.4.w.1">learning</word>
+      <word start="1043" end="1045" id="s.4.w.2">by</word>
+      <word start="1046" end="1051" id="s.4.w.3">doing</word>
+      <word start="1052" end="1058" id="s.4.w.4">things</word>
+      <word start="1059" end="1061" id="s.4.w.5">is</word>
+      <word start="1062" end="1066" id="s.4.w.6">more</word>
+      <word start="1067" end="1075" id="s.4.w.7">exciting</word>
+      <word start="1076" end="1080" id="s.4.w.8">than</word>
+      <word start="1081" end="1089" id="s.4.w.9">learning</word>
+      <word start="1090" end="1092" id="s.4.w.10">by</word>
+      <word start="1093" end="1100" id="s.4.w.11">reading</word>
+      <word start="1101" end="1106" id="s.4.w.12">about</word>
+      <word start="1107" end="1113" id="s.4.w.13">things</word>
+      <word start="1114" end="1116" id="s.4.w.14">or</word>
+      <word start="1117" end="1126" id="s.4.w.15">listening</word>
+      <word start="1127" end="1129" id="s.4.w.16">to</word>
+      <word start="1130" end="1136" id="s.4.w.17">people</word>
+      <word start="1137" end="1144" id="s.4.w.18">talking</word>
+      <word start="1145" end="1151" id="s.4.w.19">about.</word>
+      <word start="1152" end="1157" id="s.4.w.20">There</word>
+      <word start="1158" end="1161" id="s.4.w.21">are</word>
+      <word start="1162" end="1163" id="s.4.w.22">a</word>
+      <word start="1164" end="1167" id="s.4.w.23">lot</word>
+      <word start="1168" end="1170" id="s.4.w.24">of</word>
+      <word start="1171" end="1177" id="s.4.w.25">things</word>
+      <word start="1178" end="1180" id="s.4.w.26">in</word>
+      <word start="1181" end="1185" id="s.4.w.27">life</word>
+      <word start="1186" end="1190" id="s.4.w.28">that</word>
+      <word start="1191" end="1197" id="s.4.w.29">should</word>
+      <word start="1198" end="1200" id="s.4.w.30">be</word>
+      <word start="1201" end="1207" id="s.4.w.31">learnt</word>
+      <word start="1208" end="1210" id="s.4.w.32">by</word>
+      <word start="1211" end="1216" id="s.4.w.33">doing</word>
+      <word start="1217" end="1222" id="s.4.w.34">them.</word>
+      <word start="1223" end="1230" id="s.4.w.35">Reading</word>
+      <word start="1231" end="1236" id="s.4.w.36">about</word>
+      <word start="1237" end="1243" id="s.4.w.37">things</word>
+      <word start="1244" end="1246" id="s.4.w.38">or</word>
+      <word start="1247" end="1256" id="s.4.w.39">listening</word>
+      <word start="1257" end="1259" id="s.4.w.40">to</word>
+      <word start="1260" end="1266" id="s.4.w.41">people</word>
+      <word start="1267" end="1274" id="s.4.w.42">talking</word>
+      <word start="1275" end="1280" id="s.4.w.43">about</word>
+      <word start="1281" end="1284" id="s.4.w.44">can</word>
+      <word start="1285" end="1291" id="s.4.w.45">rarely</word>
+      <word start="1292" end="1298" id="s.4.w.46">submit</word>
+      <word start="1299" end="1302" id="s.4.w.47">the</word>
+      <word start="1303" end="1307" id="s.4.w.48">same</word>
+      <word start="1308" end="1317" id="s.4.w.49">sensation</word>
+      <word start="1318" end="1320" id="s.4.w.50">or</word>
+      <word start="1321" end="1324" id="s.4.w.51">the</word>
+      <word start="1325" end="1329" id="s.4.w.52">same</word>
+      <word start="1330" end="1340" id="s.4.w.53">excitement</word>
+      <word start="1341" end="1343" id="s.4.w.54">to</word>
+      <word start="1344" end="1348" id="s.4.w.55">some</word>
+      <word start="1349" end="1352" id="s.4.w.56">one</word>
+      <word start="1353" end="1356" id="s.4.w.57">who</word>
+      <word start="1357" end="1362" id="s.4.w.58">wants</word>
+      <word start="1363" end="1365" id="s.4.w.59">to</word>
+      <word start="1366" end="1371" id="s.4.w.60">learn</word>
+      <word start="1372" end="1377" id="s.4.w.61">about</word>
+      <word start="1378" end="1381" id="s.4.w.62">the</word>
+      <word start="1382" end="1386" id="s.4.w.63">same</word>
+      <word start="1387" end="1393" id="s.4.w.64">thing.</word>
+      <word start="1394" end="1400" id="s.4.w.65">People</word>
+      <word start="1401" end="1404" id="s.4.w.66">who</word>
+      <word start="1405" end="1409" id="s.4.w.67">want</word>
+      <word start="1410" end="1412" id="s.4.w.68">to</word>
+      <word start="1413" end="1418" id="s.4.w.69">learn</word>
+      <word start="1419" end="1422" id="s.4.w.70">how</word>
+      <word start="1423" end="1425" id="s.4.w.71">to</word>
+      <word start="1426" end="1430" id="s.4.w.72">swim</word>
+      <word start="1431" end="1435" id="s.4.w.73">have</word>
+      <word start="1436" end="1438" id="s.4.w.74">to</word>
+      <word start="1439" end="1441" id="s.4.w.75">go</word>
+      <word start="1442" end="1444" id="s.4.w.76">to</word>
+      <word start="1445" end="1448" id="s.4.w.77">the</word>
+      <word start="1449" end="1454" id="s.4.w.78">beach</word>
+      <word start="1455" end="1457" id="s.4.w.79">or</word>
+      <word start="1458" end="1460" id="s.4.w.80">to</word>
+      <word start="1461" end="1464" id="s.4.w.81">the</word>
+      <word start="1465" end="1473" id="s.4.w.82">swimpool</word>
+      <word start="1474" end="1477" id="s.4.w.83">and</word>
+      <word start="1478" end="1482" id="s.4.w.84">laid</word>
+      <word start="1483" end="1493" id="s.4.w.85">themselves</word>
+      <word start="1494" end="1496" id="s.4.w.86">in</word>
+      <word start="1497" end="1500" id="s.4.w.87">the</word>
+      <word start="1501" end="1506" id="s.4.w.88">water</word>
+      <word start="1507" end="1509" id="s.4.w.89">to</word>
+      <word start="1510" end="1514" id="s.4.w.90">feel</word>
+      <word start="1515" end="1518" id="s.4.w.91">and</word>
+      <word start="1519" end="1523" id="s.4.w.92">know</word>
+      <word start="1524" end="1528" id="s.4.w.93">what</word>
+      <word start="1529" end="1531" id="s.4.w.94">is</word>
+      <word start="1532" end="1541" id="s.4.w.95">swimming.</word>
+      <word start="1542" end="1545" id="s.4.w.96">Nor</word>
+      <word start="1546" end="1555" id="s.4.w.97">listening</word>
+      <word start="1556" end="1558" id="s.4.w.98">to</word>
+      <word start="1559" end="1565" id="s.4.w.99">people</word>
+      <word start="1566" end="1568" id="s.4.w.100">or</word>
+      <word start="1569" end="1576" id="s.4.w.101">reading</word>
+      <word start="1577" end="1582" id="s.4.w.102">about</word>
+      <word start="1583" end="1586" id="s.4.w.103">can</word>
+      <word start="1587" end="1592" id="s.4.w.104">teach</word>
+      <word start="1593" end="1597" id="s.4.w.105">them</word>
+      <word start="1598" end="1607" id="s.4.w.106">swimming.</word>
+    </sentence>
+    <sentence id="s.5" start="1608" end="2112">
+      <word start="1608" end="1615" id="s.5.w.0">Another</word>
+      <word start="1616" end="1622" id="s.5.w.1">reason</word>
+      <word start="1623" end="1627" id="s.5.w.2">that</word>
+      <word start="1628" end="1633" id="s.5.w.3">makes</word>
+      <word start="1634" end="1642" id="s.5.w.4">learning</word>
+      <word start="1643" end="1645" id="s.5.w.5">by</word>
+      <word start="1646" end="1651" id="s.5.w.6">doing</word>
+      <word start="1652" end="1658" id="s.5.w.7">things</word>
+      <word start="1659" end="1663" id="s.5.w.8">more</word>
+      <word start="1664" end="1676" id="s.5.w.9">advantageous</word>
+      <word start="1677" end="1681" id="s.5.w.10">than</word>
+      <word start="1682" end="1690" id="s.5.w.11">learning</word>
+      <word start="1691" end="1693" id="s.5.w.12">by</word>
+      <word start="1694" end="1701" id="s.5.w.13">reading</word>
+      <word start="1702" end="1707" id="s.5.w.14">about</word>
+      <word start="1708" end="1714" id="s.5.w.15">things</word>
+      <word start="1715" end="1717" id="s.5.w.16">or</word>
+      <word start="1718" end="1727" id="s.5.w.17">listening</word>
+      <word start="1728" end="1730" id="s.5.w.18">to</word>
+      <word start="1731" end="1737" id="s.5.w.19">people</word>
+      <word start="1738" end="1745" id="s.5.w.20">talking</word>
+      <word start="1746" end="1751" id="s.5.w.21">about</word>
+      <word start="1752" end="1754" id="s.5.w.22">is</word>
+      <word start="1755" end="1759" id="s.5.w.23">that</word>
+      <word start="1760" end="1762" id="s.5.w.24">we</word>
+      <word start="1763" end="1767" id="s.5.w.25">find</word>
+      <word start="1768" end="1772" id="s.5.w.26">more</word>
+      <word start="1773" end="1783" id="s.5.w.27">motivation</word>
+      <word start="1784" end="1786" id="s.5.w.28">to</word>
+      <word start="1787" end="1797" id="s.5.w.29">continuing</word>
+      <word start="1798" end="1800" id="s.5.w.30">on</word>
+      <word start="1801" end="1809" id="s.5.w.31">learning</word>
+      <word start="1810" end="1812" id="s.5.w.32">by</word>
+      <word start="1813" end="1818" id="s.5.w.33">doing</word>
+      <word start="1819" end="1826" id="s.5.w.34">things.</word>
+      <word start="1827" end="1831" id="s.5.w.35">With</word>
+      <word start="1832" end="1835" id="s.5.w.36">the</word>
+      <word start="1836" end="1841" id="s.5.w.37">time,</word>
+      <word start="1842" end="1849" id="s.5.w.38">Reading</word>
+      <word start="1850" end="1855" id="s.5.w.39">about</word>
+      <word start="1856" end="1862" id="s.5.w.40">things</word>
+      <word start="1863" end="1865" id="s.5.w.41">or</word>
+      <word start="1866" end="1875" id="s.5.w.42">listening</word>
+      <word start="1876" end="1878" id="s.5.w.43">to</word>
+      <word start="1879" end="1885" id="s.5.w.44">people</word>
+      <word start="1886" end="1893" id="s.5.w.45">talking</word>
+      <word start="1894" end="1899" id="s.5.w.46">about</word>
+      <word start="1900" end="1905" id="s.5.w.47">could</word>
+      <word start="1906" end="1912" id="s.5.w.48">become</word>
+      <word start="1913" end="1917" id="s.5.w.49">more</word>
+      <word start="1918" end="1921" id="s.5.w.50">and</word>
+      <word start="1922" end="1926" id="s.5.w.51">more</word>
+      <word start="1927" end="1934" id="s.5.w.52">boring.</word>
+      <word start="1935" end="1943" id="s.5.w.53">Learning</word>
+      <word start="1944" end="1946" id="s.5.w.54">by</word>
+      <word start="1947" end="1952" id="s.5.w.55">doing</word>
+      <word start="1953" end="1959" id="s.5.w.56">things</word>
+      <word start="1960" end="1965" id="s.5.w.57">gives</word>
+      <word start="1966" end="1968" id="s.5.w.58">us</word>
+      <word start="1969" end="1973" id="s.5.w.59">more</word>
+      <word start="1974" end="1977" id="s.5.w.60">and</word>
+      <word start="1978" end="1982" id="s.5.w.61">more</word>
+      <word start="1983" end="1991" id="s.5.w.62">pleasure</word>
+      <word start="1992" end="2002" id="s.5.w.63">especially</word>
+      <word start="2003" end="2005" id="s.5.w.64">if</word>
+      <word start="2006" end="2008" id="s.5.w.65">we</word>
+      <word start="2009" end="2016" id="s.5.w.66">success</word>
+      <word start="2017" end="2019" id="s.5.w.67">in</word>
+      <word start="2020" end="2028" id="s.5.w.68">learning</word>
+      <word start="2029" end="2038" id="s.5.w.69">perfectly</word>
+      <word start="2039" end="2043" id="s.5.w.70">this</word>
+      <word start="2044" end="2051" id="s.5.w.71">things.</word>
+      <word start="2052" end="2054" id="s.5.w.72">So</word>
+      <word start="2055" end="2057" id="s.5.w.73">we</word>
+      <word start="2058" end="2064" id="s.5.w.74">become</word>
+      <word start="2065" end="2074" id="s.5.w.75">motivated</word>
+      <word start="2075" end="2077" id="s.5.w.76">to</word>
+      <word start="2078" end="2083" id="s.5.w.77">learn</word>
+      <word start="2084" end="2089" id="s.5.w.78">other</word>
+      <word start="2090" end="2096" id="s.5.w.79">things</word>
+      <word start="2097" end="2099" id="s.5.w.80">by</word>
+      <word start="2100" end="2105" id="s.5.w.81">doing</word>
+      <word start="2106" end="2111" id="s.5.w.82">them.</word>
+    </sentence>
+    <sentence id="s.6" start="2112" end="2382">
+      <word start="2112" end="2115" id="s.6.w.0">The</word>
+      <word start="2116" end="2123" id="s.6.w.1">history</word>
+      <word start="2124" end="2129" id="s.6.w.2">shows</word>
+      <word start="2130" end="2134" id="s.6.w.3">that</word>
+      <word start="2135" end="2143" id="s.6.w.4">learning</word>
+      <word start="2144" end="2146" id="s.6.w.5">by</word>
+      <word start="2147" end="2152" id="s.6.w.6">doing</word>
+      <word start="2153" end="2159" id="s.6.w.7">things</word>
+      <word start="2160" end="2162" id="s.6.w.8">is</word>
+      <word start="2163" end="2166" id="s.6.w.9">the</word>
+      <word start="2167" end="2171" id="s.6.w.10">best</word>
+      <word start="2172" end="2175" id="s.6.w.11">way</word>
+      <word start="2176" end="2179" id="s.6.w.12">and</word>
+      <word start="2180" end="2183" id="s.6.w.13">the</word>
+      <word start="2184" end="2188" id="s.6.w.14">best</word>
+      <word start="2189" end="2195" id="s.6.w.15">method</word>
+      <word start="2196" end="2198" id="s.6.w.16">to</word>
+      <word start="2199" end="2204" id="s.6.w.17">learn</word>
+      <word start="2205" end="2212" id="s.6.w.18">things.</word>
+      <word start="2213" end="2219" id="s.6.w.19">People</word>
+      <word start="2220" end="2226" id="s.6.w.20">should</word>
+      <word start="2227" end="2230" id="s.6.w.21">not</word>
+      <word start="2231" end="2237" id="s.6.w.22">depend</word>
+      <word start="2238" end="2242" id="s.6.w.23">only</word>
+      <word start="2243" end="2245" id="s.6.w.24">on</word>
+      <word start="2246" end="2253" id="s.6.w.25">reading</word>
+      <word start="2254" end="2256" id="s.6.w.26">or</word>
+      <word start="2257" end="2266" id="s.6.w.27">listening</word>
+      <word start="2267" end="2269" id="s.6.w.28">to</word>
+      <word start="2270" end="2276" id="s.6.w.29">people</word>
+      <word start="2277" end="2284" id="s.6.w.30">talking</word>
+      <word start="2285" end="2290" id="s.6.w.31">about</word>
+      <word start="2291" end="2297" id="s.6.w.32">things</word>
+      <word start="2298" end="2300" id="s.6.w.33">to</word>
+      <word start="2301" end="2307" id="s.6.w.34">learn.</word>
+      <word start="2308" end="2312" id="s.6.w.35">They</word>
+      <word start="2313" end="2319" id="s.6.w.36">should</word>
+      <word start="2320" end="2323" id="s.6.w.37">try</word>
+      <word start="2324" end="2327" id="s.6.w.38">and</word>
+      <word start="2328" end="2332" id="s.6.w.39">keep</word>
+      <word start="2333" end="2339" id="s.6.w.40">trying</word>
+      <word start="2340" end="2345" id="s.6.w.41">until</word>
+      <word start="2346" end="2350" id="s.6.w.42">they</word>
+      <word start="2351" end="2356" id="s.6.w.43">learn</word>
+      <word start="2357" end="2361" id="s.6.w.44">what</word>
+      <word start="2362" end="2366" id="s.6.w.45">they</word>
+      <word start="2367" end="2371" id="s.6.w.46">want</word>
+      <word start="2372" end="2374" id="s.6.w.47">to</word>
+      <word start="2375" end="2381" id="s.6.w.48">learn.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52" repr="One of these several ways of learning that I prefer is doing things by my self rather than learning by reading about things or learning by listening to people talking about" spans="192|364" MajorClaim=""/>
+    <annotation id="ann2" words="s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="learning by doing things develops our maturity" spans="493|539" Claim="" Stance="For" link.supports="ann4 ann3 ann6 ann7 ann5"/>
+    <annotation id="ann2" words="s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="learning by doing things develops our maturity" spans="493|539" Claim="" Stance="For" link.supports="ann4 ann3 ann6 ann7 ann5"/>
+    <annotation id="ann2" words="s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="learning by doing things develops our maturity" spans="493|539" Claim="" Stance="For" link.supports="ann4 ann3 ann6 ann7 ann5"/>
+    <annotation id="ann2" words="s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="learning by doing things develops our maturity" spans="493|539" Claim="" Stance="For" link.supports="ann4 ann3 ann6 ann7 ann5"/>
+    <annotation id="ann2" words="s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="learning by doing things develops our maturity" spans="493|539" Claim="" Stance="For" link.supports="ann4 ann3 ann6 ann7 ann5"/>
+    <annotation id="ann2" words="s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="learning by doing things develops our maturity" spans="493|539" Claim="" Stance="For" link.supports="ann4 ann3 ann6 ann7 ann5"/>
+    <annotation id="ann2" words="s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="learning by doing things develops our maturity" spans="493|539" Claim="" Stance="For" link.supports="ann4 ann3 ann6 ann7 ann5"/>
+    <annotation id="ann4" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="When you do things by your self, you learn to depend on yourself" spans="541|605" Premise=""/>
+    <annotation id="ann4" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="When you do things by your self, you learn to depend on yourself" spans="541|605" Premise=""/>
+    <annotation id="ann4" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="When you do things by your self, you learn to depend on yourself" spans="541|605" Premise=""/>
+    <annotation id="ann4" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="When you do things by your self, you learn to depend on yourself" spans="541|605" Premise=""/>
+    <annotation id="ann4" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="When you do things by your self, you learn to depend on yourself" spans="541|605" Premise=""/>
+    <annotation id="ann4" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="When you do things by your self, you learn to depend on yourself" spans="541|605" Premise=""/>
+    <annotation id="ann4" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="When you do things by your self, you learn to depend on yourself" spans="541|605" Premise=""/>
+    <annotation id="ann4" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="When you do things by your self, you learn to depend on yourself" spans="541|605" Premise=""/>
+    <annotation id="ann4" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="When you do things by your self, you learn to depend on yourself" spans="541|605" Premise=""/>
+    <annotation id="ann4" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="When you do things by your self, you learn to depend on yourself" spans="541|605" Premise=""/>
+    <annotation id="ann4" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="When you do things by your self, you learn to depend on yourself" spans="541|605" Premise=""/>
+    <annotation id="ann4" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="When you do things by your self, you learn to depend on yourself" spans="541|605" Premise=""/>
+    <annotation id="ann4" words="s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="When you do things by your self, you learn to depend on yourself" spans="541|605" Premise=""/>
+    <annotation id="ann3" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34" repr="You will not be in need to refer to books or persons" spans="607|659" Premise=""/>
+    <annotation id="ann3" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34" repr="You will not be in need to refer to books or persons" spans="607|659" Premise=""/>
+    <annotation id="ann3" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34" repr="You will not be in need to refer to books or persons" spans="607|659" Premise=""/>
+    <annotation id="ann3" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34" repr="You will not be in need to refer to books or persons" spans="607|659" Premise=""/>
+    <annotation id="ann3" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34" repr="You will not be in need to refer to books or persons" spans="607|659" Premise=""/>
+    <annotation id="ann3" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34" repr="You will not be in need to refer to books or persons" spans="607|659" Premise=""/>
+    <annotation id="ann3" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34" repr="You will not be in need to refer to books or persons" spans="607|659" Premise=""/>
+    <annotation id="ann3" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34" repr="You will not be in need to refer to books or persons" spans="607|659" Premise=""/>
+    <annotation id="ann3" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34" repr="You will not be in need to refer to books or persons" spans="607|659" Premise=""/>
+    <annotation id="ann3" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34" repr="You will not be in need to refer to books or persons" spans="607|659" Premise=""/>
+    <annotation id="ann3" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34" repr="You will not be in need to refer to books or persons" spans="607|659" Premise=""/>
+    <annotation id="ann3" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34" repr="You will not be in need to refer to books or persons" spans="607|659" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann5" words="s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53" repr="The fact of doing things by ourselves can help us to get some experiences that would strong our maturity" spans="661|765" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann6" words="s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88" repr="if some one wants to learn how to be a leader, they have to experience this by being in a real situation of leading a team or a group, or even a situation" spans="779|933" Premise=""/>
+    <annotation id="ann7" words="s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104" repr="We can not be leaders by reading books or by listening to person talking about leading" spans="935|1021" Premise=""/>
+    <annotation id="ann7" words="s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104" repr="We can not be leaders by reading books or by listening to person talking about leading" spans="935|1021" Premise=""/>
+    <annotation id="ann7" words="s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104" repr="We can not be leaders by reading books or by listening to person talking about leading" spans="935|1021" Premise=""/>
+    <annotation id="ann7" words="s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104" repr="We can not be leaders by reading books or by listening to person talking about leading" spans="935|1021" Premise=""/>
+    <annotation id="ann7" words="s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104" repr="We can not be leaders by reading books or by listening to person talking about leading" spans="935|1021" Premise=""/>
+    <annotation id="ann7" words="s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104" repr="We can not be leaders by reading books or by listening to person talking about leading" spans="935|1021" Premise=""/>
+    <annotation id="ann7" words="s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104" repr="We can not be leaders by reading books or by listening to person talking about leading" spans="935|1021" Premise=""/>
+    <annotation id="ann7" words="s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104" repr="We can not be leaders by reading books or by listening to person talking about leading" spans="935|1021" Premise=""/>
+    <annotation id="ann7" words="s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104" repr="We can not be leaders by reading books or by listening to person talking about leading" spans="935|1021" Premise=""/>
+    <annotation id="ann7" words="s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104" repr="We can not be leaders by reading books or by listening to person talking about leading" spans="935|1021" Premise=""/>
+    <annotation id="ann7" words="s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104" repr="We can not be leaders by reading books or by listening to person talking about leading" spans="935|1021" Premise=""/>
+    <annotation id="ann7" words="s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104" repr="We can not be leaders by reading books or by listening to person talking about leading" spans="935|1021" Premise=""/>
+    <annotation id="ann7" words="s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104" repr="We can not be leaders by reading books or by listening to person talking about leading" spans="935|1021" Premise=""/>
+    <annotation id="ann7" words="s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104" repr="We can not be leaders by reading books or by listening to person talking about leading" spans="935|1021" Premise=""/>
+    <annotation id="ann7" words="s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104" repr="We can not be leaders by reading books or by listening to person talking about leading" spans="935|1021" Premise=""/>
+    <annotation id="ann7" words="s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104" repr="We can not be leaders by reading books or by listening to person talking about leading" spans="935|1021" Premise=""/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann8" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19" repr="learning by doing things is more exciting than learning by reading about things or listening to people talking about" spans="1034|1150" Claim="" Stance="For" link.supports="ann9 ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34" repr="There are a lot of things in life that should be learnt by doing them" spans="1152|1221" Premise=""/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34" repr="There are a lot of things in life that should be learnt by doing them" spans="1152|1221" Premise=""/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34" repr="There are a lot of things in life that should be learnt by doing them" spans="1152|1221" Premise=""/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34" repr="There are a lot of things in life that should be learnt by doing them" spans="1152|1221" Premise=""/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34" repr="There are a lot of things in life that should be learnt by doing them" spans="1152|1221" Premise=""/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34" repr="There are a lot of things in life that should be learnt by doing them" spans="1152|1221" Premise=""/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34" repr="There are a lot of things in life that should be learnt by doing them" spans="1152|1221" Premise=""/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34" repr="There are a lot of things in life that should be learnt by doing them" spans="1152|1221" Premise=""/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34" repr="There are a lot of things in life that should be learnt by doing them" spans="1152|1221" Premise=""/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34" repr="There are a lot of things in life that should be learnt by doing them" spans="1152|1221" Premise=""/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34" repr="There are a lot of things in life that should be learnt by doing them" spans="1152|1221" Premise=""/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34" repr="There are a lot of things in life that should be learnt by doing them" spans="1152|1221" Premise=""/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34" repr="There are a lot of things in life that should be learnt by doing them" spans="1152|1221" Premise=""/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34" repr="There are a lot of things in life that should be learnt by doing them" spans="1152|1221" Premise=""/>
+    <annotation id="ann9" words="s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34" repr="There are a lot of things in life that should be learnt by doing them" spans="1152|1221" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann10" words="s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64" repr="Reading about things or listening to people talking about can rarely submit the same sensation or the same excitement to some one who wants to learn about the same thing" spans="1223|1392" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann11" words="s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="People who want to learn how to swim have to go to the beach or to the swimpool and laid themselves in the water to feel and know what is swimming" spans="1394|1540" Premise=""/>
+    <annotation id="ann12" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106" repr="Nor listening to people or reading about can teach them swimming" spans="1542|1606" Premise=""/>
+    <annotation id="ann12" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106" repr="Nor listening to people or reading about can teach them swimming" spans="1542|1606" Premise=""/>
+    <annotation id="ann12" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106" repr="Nor listening to people or reading about can teach them swimming" spans="1542|1606" Premise=""/>
+    <annotation id="ann12" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106" repr="Nor listening to people or reading about can teach them swimming" spans="1542|1606" Premise=""/>
+    <annotation id="ann12" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106" repr="Nor listening to people or reading about can teach them swimming" spans="1542|1606" Premise=""/>
+    <annotation id="ann12" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106" repr="Nor listening to people or reading about can teach them swimming" spans="1542|1606" Premise=""/>
+    <annotation id="ann12" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106" repr="Nor listening to people or reading about can teach them swimming" spans="1542|1606" Premise=""/>
+    <annotation id="ann12" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106" repr="Nor listening to people or reading about can teach them swimming" spans="1542|1606" Premise=""/>
+    <annotation id="ann12" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106" repr="Nor listening to people or reading about can teach them swimming" spans="1542|1606" Premise=""/>
+    <annotation id="ann12" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106" repr="Nor listening to people or reading about can teach them swimming" spans="1542|1606" Premise=""/>
+    <annotation id="ann12" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106" repr="Nor listening to people or reading about can teach them swimming" spans="1542|1606" Premise=""/>
+    <annotation id="ann13" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="we find more motivation to continuing on learning by doing things" spans="1760|1825" Premise=""/>
+    <annotation id="ann13" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="we find more motivation to continuing on learning by doing things" spans="1760|1825" Premise=""/>
+    <annotation id="ann13" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="we find more motivation to continuing on learning by doing things" spans="1760|1825" Premise=""/>
+    <annotation id="ann13" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="we find more motivation to continuing on learning by doing things" spans="1760|1825" Premise=""/>
+    <annotation id="ann13" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="we find more motivation to continuing on learning by doing things" spans="1760|1825" Premise=""/>
+    <annotation id="ann13" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="we find more motivation to continuing on learning by doing things" spans="1760|1825" Premise=""/>
+    <annotation id="ann13" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="we find more motivation to continuing on learning by doing things" spans="1760|1825" Premise=""/>
+    <annotation id="ann13" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="we find more motivation to continuing on learning by doing things" spans="1760|1825" Premise=""/>
+    <annotation id="ann13" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="we find more motivation to continuing on learning by doing things" spans="1760|1825" Premise=""/>
+    <annotation id="ann13" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="we find more motivation to continuing on learning by doing things" spans="1760|1825" Premise=""/>
+    <annotation id="ann13" words="s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="we find more motivation to continuing on learning by doing things" spans="1760|1825" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann14" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="With the time, Reading about things or listening to people talking about could become more and more boring" spans="1827|1933" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann15" words="s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71" repr="Learning by doing things gives us more and more pleasure especially if we success in learning perfectly this things" spans="1935|2050" Premise=""/>
+    <annotation id="ann16" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="we become motivated to learn other things by doing them" spans="2055|2110" Claim="" Stance="For" link.supports="ann14 ann15 ann13"/>
+    <annotation id="ann16" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="we become motivated to learn other things by doing them" spans="2055|2110" Claim="" Stance="For" link.supports="ann14 ann15 ann13"/>
+    <annotation id="ann16" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="we become motivated to learn other things by doing them" spans="2055|2110" Claim="" Stance="For" link.supports="ann14 ann15 ann13"/>
+    <annotation id="ann16" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="we become motivated to learn other things by doing them" spans="2055|2110" Claim="" Stance="For" link.supports="ann14 ann15 ann13"/>
+    <annotation id="ann16" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="we become motivated to learn other things by doing them" spans="2055|2110" Claim="" Stance="For" link.supports="ann14 ann15 ann13"/>
+    <annotation id="ann16" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="we become motivated to learn other things by doing them" spans="2055|2110" Claim="" Stance="For" link.supports="ann14 ann15 ann13"/>
+    <annotation id="ann16" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="we become motivated to learn other things by doing them" spans="2055|2110" Claim="" Stance="For" link.supports="ann14 ann15 ann13"/>
+    <annotation id="ann16" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="we become motivated to learn other things by doing them" spans="2055|2110" Claim="" Stance="For" link.supports="ann14 ann15 ann13"/>
+    <annotation id="ann16" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="we become motivated to learn other things by doing them" spans="2055|2110" Claim="" Stance="For" link.supports="ann14 ann15 ann13"/>
+    <annotation id="ann16" words="s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82" repr="we become motivated to learn other things by doing them" spans="2055|2110" Claim="" Stance="For" link.supports="ann14 ann15 ann13"/>
+    <annotation id="ann17" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18" repr="learning by doing things is the best way and the best method to learn things" spans="2135|2211" MajorClaim=""/>
+    <annotation id="ann17" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18" repr="learning by doing things is the best way and the best method to learn things" spans="2135|2211" MajorClaim=""/>
+    <annotation id="ann17" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18" repr="learning by doing things is the best way and the best method to learn things" spans="2135|2211" MajorClaim=""/>
+    <annotation id="ann17" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18" repr="learning by doing things is the best way and the best method to learn things" spans="2135|2211" MajorClaim=""/>
+    <annotation id="ann17" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18" repr="learning by doing things is the best way and the best method to learn things" spans="2135|2211" MajorClaim=""/>
+    <annotation id="ann17" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18" repr="learning by doing things is the best way and the best method to learn things" spans="2135|2211" MajorClaim=""/>
+    <annotation id="ann17" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18" repr="learning by doing things is the best way and the best method to learn things" spans="2135|2211" MajorClaim=""/>
+    <annotation id="ann17" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18" repr="learning by doing things is the best way and the best method to learn things" spans="2135|2211" MajorClaim=""/>
+    <annotation id="ann17" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18" repr="learning by doing things is the best way and the best method to learn things" spans="2135|2211" MajorClaim=""/>
+    <annotation id="ann17" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18" repr="learning by doing things is the best way and the best method to learn things" spans="2135|2211" MajorClaim=""/>
+    <annotation id="ann17" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18" repr="learning by doing things is the best way and the best method to learn things" spans="2135|2211" MajorClaim=""/>
+    <annotation id="ann17" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18" repr="learning by doing things is the best way and the best method to learn things" spans="2135|2211" MajorClaim=""/>
+    <annotation id="ann17" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18" repr="learning by doing things is the best way and the best method to learn things" spans="2135|2211" MajorClaim=""/>
+    <annotation id="ann17" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18" repr="learning by doing things is the best way and the best method to learn things" spans="2135|2211" MajorClaim=""/>
+    <annotation id="ann17" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18" repr="learning by doing things is the best way and the best method to learn things" spans="2135|2211" MajorClaim=""/>
+  </annotations>
+</document>

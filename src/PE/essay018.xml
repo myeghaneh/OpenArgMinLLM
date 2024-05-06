@@ -1,0 +1,511 @@
+<document source="essay018">
+  <sentences>
+    <sentence id="s.0" start="0" end="40">
+      <word start="0" end="6" id="s.0.w.0">Gender</word>
+      <word start="7" end="15" id="s.0.w.1">Equality</word>
+      <word start="16" end="18" id="s.0.w.2">at</word>
+      <word start="19" end="29" id="s.0.w.3">university</word>
+      <word start="30" end="39" id="s.0.w.4">admission</word>
+    </sentence>
+    <sentence id="s.1" start="40" end="41"/>
+    <sentence id="s.2" start="41" end="407">
+      <word start="41" end="49" id="s.2.w.0">Nowadays</word>
+      <word start="50" end="53" id="s.2.w.1">men</word>
+      <word start="54" end="57" id="s.2.w.2">and</word>
+      <word start="58" end="63" id="s.2.w.3">women</word>
+      <word start="64" end="67" id="s.2.w.4">are</word>
+      <word start="68" end="75" id="s.2.w.5">equally</word>
+      <word start="76" end="89" id="s.2.w.6">participating</word>
+      <word start="90" end="92" id="s.2.w.7">in</word>
+      <word start="93" end="98" id="s.2.w.8">every</word>
+      <word start="99" end="105" id="s.2.w.9">field.</word>
+      <word start="106" end="120" id="s.2.w.10">Contrastingly,</word>
+      <word start="121" end="123" id="s.2.w.11">in</word>
+      <word start="124" end="127" id="s.2.w.12">the</word>
+      <word start="128" end="132" id="s.2.w.13">past</word>
+      <word start="133" end="138" id="s.2.w.14">time,</word>
+      <word start="139" end="144" id="s.2.w.15">women</word>
+      <word start="145" end="151" id="s.2.w.16">worked</word>
+      <word start="152" end="154" id="s.2.w.17">at</word>
+      <word start="155" end="159" id="s.2.w.18">home</word>
+      <word start="160" end="163" id="s.2.w.19">and</word>
+      <word start="164" end="173" id="s.2.w.20">performed</word>
+      <word start="174" end="187" id="s.2.w.21">sophisticated</word>
+      <word start="188" end="193" id="s.2.w.22">work.</word>
+      <word start="194" end="198" id="s.2.w.23">This</word>
+      <word start="199" end="205" id="s.2.w.24">factor</word>
+      <word start="206" end="208" id="s.2.w.25">is</word>
+      <word start="209" end="214" id="s.2.w.26">still</word>
+      <word start="215" end="224" id="s.2.w.27">affecting</word>
+      <word start="225" end="233" id="s.2.w.28">thinking</word>
+      <word start="234" end="236" id="s.2.w.29">of</word>
+      <word start="237" end="241" id="s.2.w.30">many</word>
+      <word start="242" end="249" id="s.2.w.31">people.</word>
+      <word start="250" end="254" id="s.2.w.32">They</word>
+      <word start="255" end="260" id="s.2.w.33">still</word>
+      <word start="261" end="268" id="s.2.w.34">believe</word>
+      <word start="269" end="273" id="s.2.w.35">that</word>
+      <word start="274" end="276" id="s.2.w.36">in</word>
+      <word start="277" end="284" id="s.2.w.37">present</word>
+      <word start="285" end="289" id="s.2.w.38">time</word>
+      <word start="290" end="295" id="s.2.w.39">women</word>
+      <word start="296" end="300" id="s.2.w.40">must</word>
+      <word start="301" end="303" id="s.2.w.41">do</word>
+      <word start="304" end="308" id="s.2.w.42">such</word>
+      <word start="309" end="313" id="s.2.w.43">type</word>
+      <word start="314" end="316" id="s.2.w.44">of</word>
+      <word start="317" end="321" id="s.2.w.45">work</word>
+      <word start="322" end="327" id="s.2.w.46">only.</word>
+      <word start="328" end="332" id="s.2.w.47">This</word>
+      <word start="333" end="341" id="s.2.w.48">tendency</word>
+      <word start="342" end="350" id="s.2.w.49">enforces</word>
+      <word start="351" end="363" id="s.2.w.50">universities</word>
+      <word start="364" end="366" id="s.2.w.51">to</word>
+      <word start="367" end="373" id="s.2.w.52">accept</word>
+      <word start="374" end="381" id="s.2.w.53">student</word>
+      <word start="382" end="391" id="s.2.w.54">according</word>
+      <word start="392" end="394" id="s.2.w.55">to</word>
+      <word start="395" end="398" id="s.2.w.56">the</word>
+      <word start="399" end="406" id="s.2.w.57">gender.</word>
+    </sentence>
+    <sentence id="s.3" start="407" end="910">
+      <word start="407" end="419" id="s.3.w.0">Universities</word>
+      <word start="420" end="426" id="s.3.w.1">should</word>
+      <word start="427" end="433" id="s.3.w.2">accept</word>
+      <word start="434" end="439" id="s.3.w.3">equal</word>
+      <word start="440" end="447" id="s.3.w.4">numbers</word>
+      <word start="448" end="450" id="s.3.w.5">of</word>
+      <word start="451" end="459" id="s.3.w.6">students</word>
+      <word start="460" end="462" id="s.3.w.7">of</word>
+      <word start="463" end="467" id="s.3.w.8">both</word>
+      <word start="468" end="476" id="s.3.w.9">genders.</word>
+      <word start="477" end="487" id="s.3.w.10">Initially,</word>
+      <word start="488" end="490" id="s.3.w.11">if</word>
+      <word start="491" end="493" id="s.3.w.12">we</word>
+      <word start="494" end="498" id="s.3.w.13">look</word>
+      <word start="499" end="503" id="s.3.w.14">into</word>
+      <word start="504" end="507" id="s.3.w.15">the</word>
+      <word start="508" end="513" id="s.3.w.16">fact,</word>
+      <word start="514" end="519" id="s.3.w.17">women</word>
+      <word start="520" end="524" id="s.3.w.18">have</word>
+      <word start="525" end="531" id="s.3.w.19">proved</word>
+      <word start="532" end="542" id="s.3.w.20">themselves</word>
+      <word start="543" end="545" id="s.3.w.21">in</word>
+      <word start="546" end="551" id="s.3.w.22">every</word>
+      <word start="552" end="557" id="s.3.w.23">field</word>
+      <word start="558" end="565" id="s.3.w.24">whether</word>
+      <word start="566" end="568" id="s.3.w.25">it</word>
+      <word start="569" end="571" id="s.3.w.26">is</word>
+      <word start="572" end="578" id="s.3.w.27">indoor</word>
+      <word start="579" end="581" id="s.3.w.28">or</word>
+      <word start="582" end="590" id="s.3.w.29">outdoor.</word>
+      <word start="591" end="594" id="s.3.w.30">For</word>
+      <word start="595" end="603" id="s.3.w.31">example,</word>
+      <word start="604" end="612" id="s.3.w.32">nowadays</word>
+      <word start="613" end="618" id="s.3.w.33">women</word>
+      <word start="619" end="622" id="s.3.w.34">are</word>
+      <word start="623" end="630" id="s.3.w.35">working</word>
+      <word start="631" end="633" id="s.3.w.36">in</word>
+      <word start="634" end="638" id="s.3.w.37">home</word>
+      <word start="639" end="641" id="s.3.w.38">as</word>
+      <word start="642" end="646" id="s.3.w.39">well</word>
+      <word start="647" end="649" id="s.3.w.40">as</word>
+      <word start="650" end="652" id="s.3.w.41">in</word>
+      <word start="653" end="656" id="s.3.w.42">the</word>
+      <word start="657" end="661" id="s.3.w.43">sky.</word>
+      <word start="662" end="666" id="s.3.w.44">They</word>
+      <word start="667" end="670" id="s.3.w.45">are</word>
+      <word start="671" end="677" id="s.3.w.46">acting</word>
+      <word start="678" end="680" id="s.3.w.47">as</word>
+      <word start="681" end="682" id="s.3.w.48">a</word>
+      <word start="683" end="687" id="s.3.w.49">good</word>
+      <word start="688" end="697" id="s.3.w.50">housewife</word>
+      <word start="698" end="701" id="s.3.w.51">and</word>
+      <word start="702" end="706" id="s.3.w.52">they</word>
+      <word start="707" end="710" id="s.3.w.53">are</word>
+      <word start="711" end="717" id="s.3.w.54">flying</word>
+      <word start="718" end="724" id="s.3.w.55">planes</word>
+      <word start="725" end="730" id="s.3.w.56">also.</word>
+      <word start="731" end="743" id="s.3.w.57">Furthermore,</word>
+      <word start="744" end="754" id="s.3.w.58">university</word>
+      <word start="755" end="764" id="s.3.w.59">authority</word>
+      <word start="765" end="769" id="s.3.w.60">must</word>
+      <word start="770" end="773" id="s.3.w.61">not</word>
+      <word start="774" end="776" id="s.3.w.62">be</word>
+      <word start="777" end="783" id="s.3.w.63">biased</word>
+      <word start="784" end="786" id="s.3.w.64">on</word>
+      <word start="787" end="793" id="s.3.w.65">ground</word>
+      <word start="794" end="796" id="s.3.w.66">of</word>
+      <word start="797" end="800" id="s.3.w.67">the</word>
+      <word start="801" end="807" id="s.3.w.68">gender</word>
+      <word start="808" end="823" id="s.3.w.69">discrimination.</word>
+      <word start="824" end="828" id="s.3.w.70">They</word>
+      <word start="829" end="833" id="s.3.w.71">must</word>
+      <word start="834" end="842" id="s.3.w.72">consider</word>
+      <word start="843" end="846" id="s.3.w.73">the</word>
+      <word start="847" end="855" id="s.3.w.74">academic</word>
+      <word start="856" end="862" id="s.3.w.75">record</word>
+      <word start="863" end="865" id="s.3.w.76">of</word>
+      <word start="866" end="869" id="s.3.w.77">the</word>
+      <word start="870" end="877" id="s.3.w.78">student</word>
+      <word start="878" end="880" id="s.3.w.79">as</word>
+      <word start="881" end="885" id="s.3.w.80">main</word>
+      <word start="886" end="894" id="s.3.w.81">criteria</word>
+      <word start="895" end="897" id="s.3.w.82">of</word>
+      <word start="898" end="908" id="s.3.w.83">admission.</word>
+    </sentence>
+    <sentence id="s.4" start="910" end="1461">
+      <word start="910" end="918" id="s.4.w.0">However,</word>
+      <word start="919" end="922" id="s.4.w.1">the</word>
+      <word start="923" end="930" id="s.4.w.2">current</word>
+      <word start="931" end="934" id="s.4.w.3">job</word>
+      <word start="935" end="941" id="s.4.w.4">market</word>
+      <word start="942" end="949" id="s.4.w.5">affects</word>
+      <word start="950" end="953" id="s.4.w.6">the</word>
+      <word start="954" end="962" id="s.4.w.7">decision</word>
+      <word start="963" end="965" id="s.4.w.8">of</word>
+      <word start="966" end="979" id="s.4.w.9">universities.</word>
+      <word start="980" end="985" id="s.4.w.10">Every</word>
+      <word start="986" end="996" id="s.4.w.11">university</word>
+      <word start="997" end="1004" id="s.4.w.12">designs</word>
+      <word start="1005" end="1008" id="s.4.w.13">its</word>
+      <word start="1009" end="1016" id="s.4.w.14">courses</word>
+      <word start="1017" end="1026" id="s.4.w.15">according</word>
+      <word start="1027" end="1029" id="s.4.w.16">to</word>
+      <word start="1030" end="1033" id="s.4.w.17">the</word>
+      <word start="1034" end="1038" id="s.4.w.18">need</word>
+      <word start="1039" end="1041" id="s.4.w.19">of</word>
+      <word start="1042" end="1052" id="s.4.w.20">employers.</word>
+      <word start="1053" end="1056" id="s.4.w.21">The</word>
+      <word start="1057" end="1060" id="s.4.w.22">job</word>
+      <word start="1061" end="1070" id="s.4.w.23">selection</word>
+      <word start="1071" end="1079" id="s.4.w.24">criteria</word>
+      <word start="1080" end="1083" id="s.4.w.25">are</word>
+      <word start="1084" end="1087" id="s.4.w.26">pre</word>
+      <word start="1088" end="1096" id="s.4.w.27">decided.</word>
+      <word start="1097" end="1100" id="s.4.w.28">For</word>
+      <word start="1101" end="1109" id="s.4.w.29">instance</word>
+      <word start="1110" end="1119" id="s.4.w.30">employers</word>
+      <word start="1120" end="1124" id="s.4.w.31">need</word>
+      <word start="1125" end="1129" id="s.4.w.32">male</word>
+      <word start="1130" end="1140" id="s.4.w.33">candidates</word>
+      <word start="1141" end="1144" id="s.4.w.34">for</word>
+      <word start="1145" end="1148" id="s.4.w.35">the</word>
+      <word start="1149" end="1154" id="s.4.w.36">heavy</word>
+      <word start="1155" end="1159" id="s.4.w.37">work</word>
+      <word start="1160" end="1164" id="s.4.w.38">such</word>
+      <word start="1165" end="1167" id="s.4.w.39">as</word>
+      <word start="1168" end="1177" id="s.4.w.40">repairing</word>
+      <word start="1178" end="1181" id="s.4.w.41">and</word>
+      <word start="1182" end="1194" id="s.4.w.42">installation</word>
+      <word start="1195" end="1197" id="s.4.w.43">of</word>
+      <word start="1198" end="1203" id="s.4.w.44">heavy</word>
+      <word start="1204" end="1212" id="s.4.w.45">machine.</word>
+      <word start="1213" end="1217" id="s.4.w.46">They</word>
+      <word start="1218" end="1224" id="s.4.w.47">prefer</word>
+      <word start="1225" end="1229" id="s.4.w.48">male</word>
+      <word start="1230" end="1235" id="s.4.w.49">staff</word>
+      <word start="1236" end="1239" id="s.4.w.50">for</word>
+      <word start="1240" end="1245" id="s.4.w.51">night</word>
+      <word start="1246" end="1253" id="s.4.w.52">shifts.</word>
+      <word start="1254" end="1258" id="s.4.w.53">They</word>
+      <word start="1259" end="1263" id="s.4.w.54">want</word>
+      <word start="1264" end="1270" id="s.4.w.55">female</word>
+      <word start="1271" end="1281" id="s.4.w.56">candidates</word>
+      <word start="1282" end="1285" id="s.4.w.57">for</word>
+      <word start="1286" end="1290" id="s.4.w.58">soft</word>
+      <word start="1291" end="1298" id="s.4.w.59">natured</word>
+      <word start="1299" end="1303" id="s.4.w.60">work</word>
+      <word start="1304" end="1308" id="s.4.w.61">like</word>
+      <word start="1309" end="1320" id="s.4.w.62">counseling,</word>
+      <word start="1321" end="1330" id="s.4.w.63">teaching,</word>
+      <word start="1331" end="1340" id="s.4.w.64">designing</word>
+      <word start="1341" end="1345" id="s.4.w.65">etc.</word>
+      <word start="1346" end="1356" id="s.4.w.66">Therefore,</word>
+      <word start="1357" end="1369" id="s.4.w.67">universities</word>
+      <word start="1370" end="1376" id="s.4.w.68">follow</word>
+      <word start="1377" end="1380" id="s.4.w.69">the</word>
+      <word start="1381" end="1392" id="s.4.w.70">requirement</word>
+      <word start="1393" end="1395" id="s.4.w.71">of</word>
+      <word start="1396" end="1399" id="s.4.w.72">job</word>
+      <word start="1400" end="1409" id="s.4.w.73">providers</word>
+      <word start="1410" end="1413" id="s.4.w.74">and</word>
+      <word start="1414" end="1420" id="s.4.w.75">decide</word>
+      <word start="1421" end="1428" id="s.4.w.76">subject</word>
+      <word start="1429" end="1437" id="s.4.w.77">suitable</word>
+      <word start="1438" end="1441" id="s.4.w.78">for</word>
+      <word start="1442" end="1452" id="s.4.w.79">particular</word>
+      <word start="1453" end="1460" id="s.4.w.80">gender.</word>
+    </sentence>
+    <sentence id="s.5" start="1461" end="1826">
+      <word start="1461" end="1463" id="s.5.w.0">To</word>
+      <word start="1464" end="1473" id="s.5.w.1">conclude,</word>
+      <word start="1474" end="1475" id="s.5.w.2">I</word>
+      <word start="1476" end="1484" id="s.5.w.3">strongly</word>
+      <word start="1485" end="1492" id="s.5.w.4">believe</word>
+      <word start="1493" end="1497" id="s.5.w.5">that</word>
+      <word start="1498" end="1510" id="s.5.w.6">universities</word>
+      <word start="1511" end="1515" id="s.5.w.7">must</word>
+      <word start="1516" end="1520" id="s.5.w.8">open</word>
+      <word start="1521" end="1527" id="s.5.w.9">choice</word>
+      <word start="1528" end="1531" id="s.5.w.10">for</word>
+      <word start="1532" end="1540" id="s.5.w.11">everyone</word>
+      <word start="1541" end="1543" id="s.5.w.12">to</word>
+      <word start="1544" end="1550" id="s.5.w.13">select</word>
+      <word start="1551" end="1554" id="s.5.w.14">his</word>
+      <word start="1555" end="1563" id="s.5.w.15">subject.</word>
+      <word start="1564" end="1567" id="s.5.w.16">Our</word>
+      <word start="1568" end="1573" id="s.5.w.17">youth</word>
+      <word start="1574" end="1577" id="s.5.w.18">has</word>
+      <word start="1578" end="1584" id="s.5.w.19">become</word>
+      <word start="1585" end="1589" id="s.5.w.20">very</word>
+      <word start="1590" end="1599" id="s.5.w.21">confident</word>
+      <word start="1600" end="1607" id="s.5.w.22">towards</word>
+      <word start="1608" end="1611" id="s.5.w.23">his</word>
+      <word start="1612" end="1619" id="s.5.w.24">career.</word>
+      <word start="1620" end="1624" id="s.5.w.25">They</word>
+      <word start="1625" end="1628" id="s.5.w.26">are</word>
+      <word start="1629" end="1632" id="s.5.w.27">not</word>
+      <word start="1633" end="1638" id="s.5.w.28">ready</word>
+      <word start="1639" end="1641" id="s.5.w.29">to</word>
+      <word start="1642" end="1644" id="s.5.w.30">be</word>
+      <word start="1645" end="1650" id="s.5.w.31">bound</word>
+      <word start="1651" end="1653" id="s.5.w.32">in</word>
+      <word start="1654" end="1661" id="s.5.w.33">certain</word>
+      <word start="1662" end="1674" id="s.5.w.34">limitations.</word>
+      <word start="1675" end="1681" id="s.5.w.35">Female</word>
+      <word start="1682" end="1692" id="s.5.w.36">candidates</word>
+      <word start="1693" end="1697" id="s.5.w.37">also</word>
+      <word start="1698" end="1700" id="s.5.w.38">do</word>
+      <word start="1701" end="1704" id="s.5.w.39">not</word>
+      <word start="1705" end="1709" id="s.5.w.40">care</word>
+      <word start="1710" end="1715" id="s.5.w.41">about</word>
+      <word start="1716" end="1719" id="s.5.w.42">any</word>
+      <word start="1720" end="1731" id="s.5.w.43">restriction</word>
+      <word start="1732" end="1737" id="s.5.w.44">posed</word>
+      <word start="1738" end="1740" id="s.5.w.45">by</word>
+      <word start="1741" end="1744" id="s.5.w.46">the</word>
+      <word start="1745" end="1752" id="s.5.w.47">society</word>
+      <word start="1753" end="1756" id="s.5.w.48">and</word>
+      <word start="1757" end="1760" id="s.5.w.49">the</word>
+      <word start="1761" end="1770" id="s.5.w.50">employer.</word>
+      <word start="1771" end="1773" id="s.5.w.51">So</word>
+      <word start="1774" end="1776" id="s.5.w.52">we</word>
+      <word start="1777" end="1781" id="s.5.w.53">must</word>
+      <word start="1782" end="1786" id="s.5.w.54">give</word>
+      <word start="1787" end="1791" id="s.5.w.55">them</word>
+      <word start="1792" end="1803" id="s.5.w.56">opportunity</word>
+      <word start="1804" end="1806" id="s.5.w.57">to</word>
+      <word start="1807" end="1814" id="s.5.w.58">achieve</word>
+      <word start="1815" end="1820" id="s.5.w.59">their</word>
+      <word start="1821" end="1826" id="s.5.w.60">goal.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann6" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="Universities should accept equal numbers of students of both genders" spans="407|475" Claim="" Stance="For" link.supports="ann7 ann10"/>
+    <annotation id="ann6" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="Universities should accept equal numbers of students of both genders" spans="407|475" Claim="" Stance="For" link.supports="ann7 ann10"/>
+    <annotation id="ann6" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="Universities should accept equal numbers of students of both genders" spans="407|475" Claim="" Stance="For" link.supports="ann7 ann10"/>
+    <annotation id="ann6" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="Universities should accept equal numbers of students of both genders" spans="407|475" Claim="" Stance="For" link.supports="ann7 ann10"/>
+    <annotation id="ann6" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="Universities should accept equal numbers of students of both genders" spans="407|475" Claim="" Stance="For" link.supports="ann7 ann10"/>
+    <annotation id="ann6" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="Universities should accept equal numbers of students of both genders" spans="407|475" Claim="" Stance="For" link.supports="ann7 ann10"/>
+    <annotation id="ann6" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="Universities should accept equal numbers of students of both genders" spans="407|475" Claim="" Stance="For" link.supports="ann7 ann10"/>
+    <annotation id="ann6" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="Universities should accept equal numbers of students of both genders" spans="407|475" Claim="" Stance="For" link.supports="ann7 ann10"/>
+    <annotation id="ann6" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="Universities should accept equal numbers of students of both genders" spans="407|475" Claim="" Stance="For" link.supports="ann7 ann10"/>
+    <annotation id="ann6" words="s.3.w.0 s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9" repr="Universities should accept equal numbers of students of both genders" spans="407|475" Claim="" Stance="For" link.supports="ann7 ann10"/>
+    <annotation id="ann7" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="women have proved themselves in every field whether it is indoor or outdoor" spans="514|589" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="women have proved themselves in every field whether it is indoor or outdoor" spans="514|589" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="women have proved themselves in every field whether it is indoor or outdoor" spans="514|589" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="women have proved themselves in every field whether it is indoor or outdoor" spans="514|589" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="women have proved themselves in every field whether it is indoor or outdoor" spans="514|589" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="women have proved themselves in every field whether it is indoor or outdoor" spans="514|589" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="women have proved themselves in every field whether it is indoor or outdoor" spans="514|589" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="women have proved themselves in every field whether it is indoor or outdoor" spans="514|589" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="women have proved themselves in every field whether it is indoor or outdoor" spans="514|589" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="women have proved themselves in every field whether it is indoor or outdoor" spans="514|589" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="women have proved themselves in every field whether it is indoor or outdoor" spans="514|589" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="women have proved themselves in every field whether it is indoor or outdoor" spans="514|589" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann7" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="women have proved themselves in every field whether it is indoor or outdoor" spans="514|589" Premise="" link.supports="ann8 ann9"/>
+    <annotation id="ann8" words="s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43" repr="nowadays women are working in home as well as in the sky" spans="604|660" Premise=""/>
+    <annotation id="ann8" words="s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43" repr="nowadays women are working in home as well as in the sky" spans="604|660" Premise=""/>
+    <annotation id="ann8" words="s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43" repr="nowadays women are working in home as well as in the sky" spans="604|660" Premise=""/>
+    <annotation id="ann8" words="s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43" repr="nowadays women are working in home as well as in the sky" spans="604|660" Premise=""/>
+    <annotation id="ann8" words="s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43" repr="nowadays women are working in home as well as in the sky" spans="604|660" Premise=""/>
+    <annotation id="ann8" words="s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43" repr="nowadays women are working in home as well as in the sky" spans="604|660" Premise=""/>
+    <annotation id="ann8" words="s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43" repr="nowadays women are working in home as well as in the sky" spans="604|660" Premise=""/>
+    <annotation id="ann8" words="s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43" repr="nowadays women are working in home as well as in the sky" spans="604|660" Premise=""/>
+    <annotation id="ann8" words="s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43" repr="nowadays women are working in home as well as in the sky" spans="604|660" Premise=""/>
+    <annotation id="ann8" words="s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43" repr="nowadays women are working in home as well as in the sky" spans="604|660" Premise=""/>
+    <annotation id="ann8" words="s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43" repr="nowadays women are working in home as well as in the sky" spans="604|660" Premise=""/>
+    <annotation id="ann8" words="s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43" repr="nowadays women are working in home as well as in the sky" spans="604|660" Premise=""/>
+    <annotation id="ann9" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56" repr="They are acting as a good housewife and they are flying planes also" spans="662|729" Premise=""/>
+    <annotation id="ann9" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56" repr="They are acting as a good housewife and they are flying planes also" spans="662|729" Premise=""/>
+    <annotation id="ann9" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56" repr="They are acting as a good housewife and they are flying planes also" spans="662|729" Premise=""/>
+    <annotation id="ann9" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56" repr="They are acting as a good housewife and they are flying planes also" spans="662|729" Premise=""/>
+    <annotation id="ann9" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56" repr="They are acting as a good housewife and they are flying planes also" spans="662|729" Premise=""/>
+    <annotation id="ann9" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56" repr="They are acting as a good housewife and they are flying planes also" spans="662|729" Premise=""/>
+    <annotation id="ann9" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56" repr="They are acting as a good housewife and they are flying planes also" spans="662|729" Premise=""/>
+    <annotation id="ann9" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56" repr="They are acting as a good housewife and they are flying planes also" spans="662|729" Premise=""/>
+    <annotation id="ann9" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56" repr="They are acting as a good housewife and they are flying planes also" spans="662|729" Premise=""/>
+    <annotation id="ann9" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56" repr="They are acting as a good housewife and they are flying planes also" spans="662|729" Premise=""/>
+    <annotation id="ann9" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56" repr="They are acting as a good housewife and they are flying planes also" spans="662|729" Premise=""/>
+    <annotation id="ann9" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56" repr="They are acting as a good housewife and they are flying planes also" spans="662|729" Premise=""/>
+    <annotation id="ann9" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56" repr="They are acting as a good housewife and they are flying planes also" spans="662|729" Premise=""/>
+    <annotation id="ann10" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69" repr="university authority must not be biased on ground of the gender discrimination" spans="744|822" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69" repr="university authority must not be biased on ground of the gender discrimination" spans="744|822" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69" repr="university authority must not be biased on ground of the gender discrimination" spans="744|822" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69" repr="university authority must not be biased on ground of the gender discrimination" spans="744|822" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69" repr="university authority must not be biased on ground of the gender discrimination" spans="744|822" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69" repr="university authority must not be biased on ground of the gender discrimination" spans="744|822" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69" repr="university authority must not be biased on ground of the gender discrimination" spans="744|822" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69" repr="university authority must not be biased on ground of the gender discrimination" spans="744|822" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69" repr="university authority must not be biased on ground of the gender discrimination" spans="744|822" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69" repr="university authority must not be biased on ground of the gender discrimination" spans="744|822" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69" repr="university authority must not be biased on ground of the gender discrimination" spans="744|822" Premise="" link.supports="ann11"/>
+    <annotation id="ann10" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69" repr="university authority must not be biased on ground of the gender discrimination" spans="744|822" Premise="" link.supports="ann11"/>
+    <annotation id="ann11" words="s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="They must consider the academic record of the student as main criteria of admission" spans="824|907" Premise=""/>
+    <annotation id="ann11" words="s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="They must consider the academic record of the student as main criteria of admission" spans="824|907" Premise=""/>
+    <annotation id="ann11" words="s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="They must consider the academic record of the student as main criteria of admission" spans="824|907" Premise=""/>
+    <annotation id="ann11" words="s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="They must consider the academic record of the student as main criteria of admission" spans="824|907" Premise=""/>
+    <annotation id="ann11" words="s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="They must consider the academic record of the student as main criteria of admission" spans="824|907" Premise=""/>
+    <annotation id="ann11" words="s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="They must consider the academic record of the student as main criteria of admission" spans="824|907" Premise=""/>
+    <annotation id="ann11" words="s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="They must consider the academic record of the student as main criteria of admission" spans="824|907" Premise=""/>
+    <annotation id="ann11" words="s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="They must consider the academic record of the student as main criteria of admission" spans="824|907" Premise=""/>
+    <annotation id="ann11" words="s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="They must consider the academic record of the student as main criteria of admission" spans="824|907" Premise=""/>
+    <annotation id="ann11" words="s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="They must consider the academic record of the student as main criteria of admission" spans="824|907" Premise=""/>
+    <annotation id="ann11" words="s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="They must consider the academic record of the student as main criteria of admission" spans="824|907" Premise=""/>
+    <annotation id="ann11" words="s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="They must consider the academic record of the student as main criteria of admission" spans="824|907" Premise=""/>
+    <annotation id="ann11" words="s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="They must consider the academic record of the student as main criteria of admission" spans="824|907" Premise=""/>
+    <annotation id="ann11" words="s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="They must consider the academic record of the student as main criteria of admission" spans="824|907" Premise=""/>
+    <annotation id="ann13" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9" repr="the current job market affects the decision of universities" spans="919|978" Premise=""/>
+    <annotation id="ann13" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9" repr="the current job market affects the decision of universities" spans="919|978" Premise=""/>
+    <annotation id="ann13" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9" repr="the current job market affects the decision of universities" spans="919|978" Premise=""/>
+    <annotation id="ann13" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9" repr="the current job market affects the decision of universities" spans="919|978" Premise=""/>
+    <annotation id="ann13" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9" repr="the current job market affects the decision of universities" spans="919|978" Premise=""/>
+    <annotation id="ann13" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9" repr="the current job market affects the decision of universities" spans="919|978" Premise=""/>
+    <annotation id="ann13" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9" repr="the current job market affects the decision of universities" spans="919|978" Premise=""/>
+    <annotation id="ann13" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9" repr="the current job market affects the decision of universities" spans="919|978" Premise=""/>
+    <annotation id="ann13" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9" repr="the current job market affects the decision of universities" spans="919|978" Premise=""/>
+    <annotation id="ann14" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20" repr="Every university designs its courses according to the need of employers" spans="980|1051" Premise=""/>
+    <annotation id="ann14" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20" repr="Every university designs its courses according to the need of employers" spans="980|1051" Premise=""/>
+    <annotation id="ann14" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20" repr="Every university designs its courses according to the need of employers" spans="980|1051" Premise=""/>
+    <annotation id="ann14" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20" repr="Every university designs its courses according to the need of employers" spans="980|1051" Premise=""/>
+    <annotation id="ann14" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20" repr="Every university designs its courses according to the need of employers" spans="980|1051" Premise=""/>
+    <annotation id="ann14" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20" repr="Every university designs its courses according to the need of employers" spans="980|1051" Premise=""/>
+    <annotation id="ann14" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20" repr="Every university designs its courses according to the need of employers" spans="980|1051" Premise=""/>
+    <annotation id="ann14" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20" repr="Every university designs its courses according to the need of employers" spans="980|1051" Premise=""/>
+    <annotation id="ann14" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20" repr="Every university designs its courses according to the need of employers" spans="980|1051" Premise=""/>
+    <annotation id="ann14" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20" repr="Every university designs its courses according to the need of employers" spans="980|1051" Premise=""/>
+    <annotation id="ann14" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20" repr="Every university designs its courses according to the need of employers" spans="980|1051" Premise=""/>
+    <annotation id="ann15" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27" repr="The job selection criteria are pre decided" spans="1053|1095" Premise="" link.supports="ann16"/>
+    <annotation id="ann15" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27" repr="The job selection criteria are pre decided" spans="1053|1095" Premise="" link.supports="ann16"/>
+    <annotation id="ann15" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27" repr="The job selection criteria are pre decided" spans="1053|1095" Premise="" link.supports="ann16"/>
+    <annotation id="ann15" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27" repr="The job selection criteria are pre decided" spans="1053|1095" Premise="" link.supports="ann16"/>
+    <annotation id="ann15" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27" repr="The job selection criteria are pre decided" spans="1053|1095" Premise="" link.supports="ann16"/>
+    <annotation id="ann15" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27" repr="The job selection criteria are pre decided" spans="1053|1095" Premise="" link.supports="ann16"/>
+    <annotation id="ann15" words="s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27" repr="The job selection criteria are pre decided" spans="1053|1095" Premise="" link.supports="ann16"/>
+    <annotation id="ann16" words="s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45" repr="employers need male candidates for the heavy work such as repairing and installation of heavy machine" spans="1110|1211" Premise="" link.supports="ann18 ann17"/>
+    <annotation id="ann16" words="s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45" repr="employers need male candidates for the heavy work such as repairing and installation of heavy machine" spans="1110|1211" Premise="" link.supports="ann18 ann17"/>
+    <annotation id="ann16" words="s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45" repr="employers need male candidates for the heavy work such as repairing and installation of heavy machine" spans="1110|1211" Premise="" link.supports="ann18 ann17"/>
+    <annotation id="ann16" words="s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45" repr="employers need male candidates for the heavy work such as repairing and installation of heavy machine" spans="1110|1211" Premise="" link.supports="ann18 ann17"/>
+    <annotation id="ann16" words="s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45" repr="employers need male candidates for the heavy work such as repairing and installation of heavy machine" spans="1110|1211" Premise="" link.supports="ann18 ann17"/>
+    <annotation id="ann16" words="s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45" repr="employers need male candidates for the heavy work such as repairing and installation of heavy machine" spans="1110|1211" Premise="" link.supports="ann18 ann17"/>
+    <annotation id="ann16" words="s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45" repr="employers need male candidates for the heavy work such as repairing and installation of heavy machine" spans="1110|1211" Premise="" link.supports="ann18 ann17"/>
+    <annotation id="ann16" words="s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45" repr="employers need male candidates for the heavy work such as repairing and installation of heavy machine" spans="1110|1211" Premise="" link.supports="ann18 ann17"/>
+    <annotation id="ann16" words="s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45" repr="employers need male candidates for the heavy work such as repairing and installation of heavy machine" spans="1110|1211" Premise="" link.supports="ann18 ann17"/>
+    <annotation id="ann16" words="s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45" repr="employers need male candidates for the heavy work such as repairing and installation of heavy machine" spans="1110|1211" Premise="" link.supports="ann18 ann17"/>
+    <annotation id="ann16" words="s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45" repr="employers need male candidates for the heavy work such as repairing and installation of heavy machine" spans="1110|1211" Premise="" link.supports="ann18 ann17"/>
+    <annotation id="ann16" words="s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45" repr="employers need male candidates for the heavy work such as repairing and installation of heavy machine" spans="1110|1211" Premise="" link.supports="ann18 ann17"/>
+    <annotation id="ann16" words="s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45" repr="employers need male candidates for the heavy work such as repairing and installation of heavy machine" spans="1110|1211" Premise="" link.supports="ann18 ann17"/>
+    <annotation id="ann16" words="s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45" repr="employers need male candidates for the heavy work such as repairing and installation of heavy machine" spans="1110|1211" Premise="" link.supports="ann18 ann17"/>
+    <annotation id="ann16" words="s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45" repr="employers need male candidates for the heavy work such as repairing and installation of heavy machine" spans="1110|1211" Premise="" link.supports="ann18 ann17"/>
+    <annotation id="ann16" words="s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45" repr="employers need male candidates for the heavy work such as repairing and installation of heavy machine" spans="1110|1211" Premise="" link.supports="ann18 ann17"/>
+    <annotation id="ann17" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52" repr="They prefer male staff for night shifts" spans="1213|1252" Premise=""/>
+    <annotation id="ann17" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52" repr="They prefer male staff for night shifts" spans="1213|1252" Premise=""/>
+    <annotation id="ann17" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52" repr="They prefer male staff for night shifts" spans="1213|1252" Premise=""/>
+    <annotation id="ann17" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52" repr="They prefer male staff for night shifts" spans="1213|1252" Premise=""/>
+    <annotation id="ann17" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52" repr="They prefer male staff for night shifts" spans="1213|1252" Premise=""/>
+    <annotation id="ann17" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52" repr="They prefer male staff for night shifts" spans="1213|1252" Premise=""/>
+    <annotation id="ann17" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52" repr="They prefer male staff for night shifts" spans="1213|1252" Premise=""/>
+    <annotation id="ann18" words="s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="They want female candidates for soft natured work like counseling, teaching, designing etc" spans="1254|1344" Premise=""/>
+    <annotation id="ann18" words="s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="They want female candidates for soft natured work like counseling, teaching, designing etc" spans="1254|1344" Premise=""/>
+    <annotation id="ann18" words="s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="They want female candidates for soft natured work like counseling, teaching, designing etc" spans="1254|1344" Premise=""/>
+    <annotation id="ann18" words="s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="They want female candidates for soft natured work like counseling, teaching, designing etc" spans="1254|1344" Premise=""/>
+    <annotation id="ann18" words="s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="They want female candidates for soft natured work like counseling, teaching, designing etc" spans="1254|1344" Premise=""/>
+    <annotation id="ann18" words="s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="They want female candidates for soft natured work like counseling, teaching, designing etc" spans="1254|1344" Premise=""/>
+    <annotation id="ann18" words="s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="They want female candidates for soft natured work like counseling, teaching, designing etc" spans="1254|1344" Premise=""/>
+    <annotation id="ann18" words="s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="They want female candidates for soft natured work like counseling, teaching, designing etc" spans="1254|1344" Premise=""/>
+    <annotation id="ann18" words="s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="They want female candidates for soft natured work like counseling, teaching, designing etc" spans="1254|1344" Premise=""/>
+    <annotation id="ann18" words="s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="They want female candidates for soft natured work like counseling, teaching, designing etc" spans="1254|1344" Premise=""/>
+    <annotation id="ann18" words="s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="They want female candidates for soft natured work like counseling, teaching, designing etc" spans="1254|1344" Premise=""/>
+    <annotation id="ann18" words="s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="They want female candidates for soft natured work like counseling, teaching, designing etc" spans="1254|1344" Premise=""/>
+    <annotation id="ann18" words="s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="They want female candidates for soft natured work like counseling, teaching, designing etc" spans="1254|1344" Premise=""/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="universities follow the requirement of job providers and decide subject suitable for particular gender" spans="1357|1459" Claim="" Stance="Against" link.supports="ann14 ann13 ann15"/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="universities follow the requirement of job providers and decide subject suitable for particular gender" spans="1357|1459" Claim="" Stance="Against" link.supports="ann14 ann13 ann15"/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="universities follow the requirement of job providers and decide subject suitable for particular gender" spans="1357|1459" Claim="" Stance="Against" link.supports="ann14 ann13 ann15"/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="universities follow the requirement of job providers and decide subject suitable for particular gender" spans="1357|1459" Claim="" Stance="Against" link.supports="ann14 ann13 ann15"/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="universities follow the requirement of job providers and decide subject suitable for particular gender" spans="1357|1459" Claim="" Stance="Against" link.supports="ann14 ann13 ann15"/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="universities follow the requirement of job providers and decide subject suitable for particular gender" spans="1357|1459" Claim="" Stance="Against" link.supports="ann14 ann13 ann15"/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="universities follow the requirement of job providers and decide subject suitable for particular gender" spans="1357|1459" Claim="" Stance="Against" link.supports="ann14 ann13 ann15"/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="universities follow the requirement of job providers and decide subject suitable for particular gender" spans="1357|1459" Claim="" Stance="Against" link.supports="ann14 ann13 ann15"/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="universities follow the requirement of job providers and decide subject suitable for particular gender" spans="1357|1459" Claim="" Stance="Against" link.supports="ann14 ann13 ann15"/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="universities follow the requirement of job providers and decide subject suitable for particular gender" spans="1357|1459" Claim="" Stance="Against" link.supports="ann14 ann13 ann15"/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="universities follow the requirement of job providers and decide subject suitable for particular gender" spans="1357|1459" Claim="" Stance="Against" link.supports="ann14 ann13 ann15"/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="universities follow the requirement of job providers and decide subject suitable for particular gender" spans="1357|1459" Claim="" Stance="Against" link.supports="ann14 ann13 ann15"/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="universities follow the requirement of job providers and decide subject suitable for particular gender" spans="1357|1459" Claim="" Stance="Against" link.supports="ann14 ann13 ann15"/>
+    <annotation id="ann12" words="s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="universities follow the requirement of job providers and decide subject suitable for particular gender" spans="1357|1459" Claim="" Stance="Against" link.supports="ann14 ann13 ann15"/>
+    <annotation id="ann1" words="s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="universities must open choice for everyone to select his subject" spans="1498|1562" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="universities must open choice for everyone to select his subject" spans="1498|1562" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="universities must open choice for everyone to select his subject" spans="1498|1562" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="universities must open choice for everyone to select his subject" spans="1498|1562" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="universities must open choice for everyone to select his subject" spans="1498|1562" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="universities must open choice for everyone to select his subject" spans="1498|1562" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="universities must open choice for everyone to select his subject" spans="1498|1562" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="universities must open choice for everyone to select his subject" spans="1498|1562" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="universities must open choice for everyone to select his subject" spans="1498|1562" MajorClaim=""/>
+    <annotation id="ann1" words="s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="universities must open choice for everyone to select his subject" spans="1498|1562" MajorClaim=""/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="Our youth has become very confident towards his career" spans="1564|1618" Premise=""/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="Our youth has become very confident towards his career" spans="1564|1618" Premise=""/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="Our youth has become very confident towards his career" spans="1564|1618" Premise=""/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="Our youth has become very confident towards his career" spans="1564|1618" Premise=""/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="Our youth has become very confident towards his career" spans="1564|1618" Premise=""/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="Our youth has become very confident towards his career" spans="1564|1618" Premise=""/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="Our youth has become very confident towards his career" spans="1564|1618" Premise=""/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="Our youth has become very confident towards his career" spans="1564|1618" Premise=""/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24" repr="Our youth has become very confident towards his career" spans="1564|1618" Premise=""/>
+    <annotation id="ann4" words="s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="They are not ready to be bound in certain limitations" spans="1620|1673" Premise=""/>
+    <annotation id="ann4" words="s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="They are not ready to be bound in certain limitations" spans="1620|1673" Premise=""/>
+    <annotation id="ann4" words="s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="They are not ready to be bound in certain limitations" spans="1620|1673" Premise=""/>
+    <annotation id="ann4" words="s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="They are not ready to be bound in certain limitations" spans="1620|1673" Premise=""/>
+    <annotation id="ann4" words="s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="They are not ready to be bound in certain limitations" spans="1620|1673" Premise=""/>
+    <annotation id="ann4" words="s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="They are not ready to be bound in certain limitations" spans="1620|1673" Premise=""/>
+    <annotation id="ann4" words="s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="They are not ready to be bound in certain limitations" spans="1620|1673" Premise=""/>
+    <annotation id="ann4" words="s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="They are not ready to be bound in certain limitations" spans="1620|1673" Premise=""/>
+    <annotation id="ann4" words="s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="They are not ready to be bound in certain limitations" spans="1620|1673" Premise=""/>
+    <annotation id="ann4" words="s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34" repr="They are not ready to be bound in certain limitations" spans="1620|1673" Premise=""/>
+    <annotation id="ann5" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50" repr="Female candidates also do not care about any restriction posed by the society and the employer" spans="1675|1769" Premise=""/>
+    <annotation id="ann5" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50" repr="Female candidates also do not care about any restriction posed by the society and the employer" spans="1675|1769" Premise=""/>
+    <annotation id="ann5" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50" repr="Female candidates also do not care about any restriction posed by the society and the employer" spans="1675|1769" Premise=""/>
+    <annotation id="ann5" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50" repr="Female candidates also do not care about any restriction posed by the society and the employer" spans="1675|1769" Premise=""/>
+    <annotation id="ann5" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50" repr="Female candidates also do not care about any restriction posed by the society and the employer" spans="1675|1769" Premise=""/>
+    <annotation id="ann5" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50" repr="Female candidates also do not care about any restriction posed by the society and the employer" spans="1675|1769" Premise=""/>
+    <annotation id="ann5" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50" repr="Female candidates also do not care about any restriction posed by the society and the employer" spans="1675|1769" Premise=""/>
+    <annotation id="ann5" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50" repr="Female candidates also do not care about any restriction posed by the society and the employer" spans="1675|1769" Premise=""/>
+    <annotation id="ann5" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50" repr="Female candidates also do not care about any restriction posed by the society and the employer" spans="1675|1769" Premise=""/>
+    <annotation id="ann5" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50" repr="Female candidates also do not care about any restriction posed by the society and the employer" spans="1675|1769" Premise=""/>
+    <annotation id="ann5" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50" repr="Female candidates also do not care about any restriction posed by the society and the employer" spans="1675|1769" Premise=""/>
+    <annotation id="ann5" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50" repr="Female candidates also do not care about any restriction posed by the society and the employer" spans="1675|1769" Premise=""/>
+    <annotation id="ann5" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50" repr="Female candidates also do not care about any restriction posed by the society and the employer" spans="1675|1769" Premise=""/>
+    <annotation id="ann5" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50" repr="Female candidates also do not care about any restriction posed by the society and the employer" spans="1675|1769" Premise=""/>
+    <annotation id="ann5" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50" repr="Female candidates also do not care about any restriction posed by the society and the employer" spans="1675|1769" Premise=""/>
+    <annotation id="ann5" words="s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50" repr="Female candidates also do not care about any restriction posed by the society and the employer" spans="1675|1769" Premise=""/>
+    <annotation id="ann2" words="s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="we must give them opportunity to achieve their goal" spans="1774|1825" Claim="" Stance="For" link.supports="ann4 ann5 ann3"/>
+    <annotation id="ann2" words="s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="we must give them opportunity to achieve their goal" spans="1774|1825" Claim="" Stance="For" link.supports="ann4 ann5 ann3"/>
+    <annotation id="ann2" words="s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="we must give them opportunity to achieve their goal" spans="1774|1825" Claim="" Stance="For" link.supports="ann4 ann5 ann3"/>
+    <annotation id="ann2" words="s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="we must give them opportunity to achieve their goal" spans="1774|1825" Claim="" Stance="For" link.supports="ann4 ann5 ann3"/>
+    <annotation id="ann2" words="s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="we must give them opportunity to achieve their goal" spans="1774|1825" Claim="" Stance="For" link.supports="ann4 ann5 ann3"/>
+    <annotation id="ann2" words="s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="we must give them opportunity to achieve their goal" spans="1774|1825" Claim="" Stance="For" link.supports="ann4 ann5 ann3"/>
+    <annotation id="ann2" words="s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="we must give them opportunity to achieve their goal" spans="1774|1825" Claim="" Stance="For" link.supports="ann4 ann5 ann3"/>
+    <annotation id="ann2" words="s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="we must give them opportunity to achieve their goal" spans="1774|1825" Claim="" Stance="For" link.supports="ann4 ann5 ann3"/>
+    <annotation id="ann2" words="s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60" repr="we must give them opportunity to achieve their goal" spans="1774|1825" Claim="" Stance="For" link.supports="ann4 ann5 ann3"/>
+  </annotations>
+</document>

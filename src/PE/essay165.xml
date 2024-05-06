@@ -1,0 +1,513 @@
+<document source="essay165">
+  <sentences>
+    <sentence id="s.0" start="0" end="60">
+      <word start="0" end="9" id="s.0.w.0">Attending</word>
+      <word start="10" end="20" id="s.0.w.1">university</word>
+      <word start="21" end="28" id="s.0.w.2">classes</word>
+      <word start="29" end="35" id="s.0.w.3">should</word>
+      <word start="36" end="38" id="s.0.w.4">be</word>
+      <word start="39" end="47" id="s.0.w.5">required</word>
+      <word start="48" end="50" id="s.0.w.6">or</word>
+      <word start="51" end="59" id="s.0.w.7">optional</word>
+    </sentence>
+    <sentence id="s.1" start="60" end="61"/>
+    <sentence id="s.2" start="61" end="362">
+      <word start="61" end="70" id="s.2.w.0">Attending</word>
+      <word start="71" end="83" id="s.2.w.1">university's</word>
+      <word start="84" end="91" id="s.2.w.2">classes</word>
+      <word start="92" end="94" id="s.2.w.3">is</word>
+      <word start="95" end="98" id="s.2.w.4">one</word>
+      <word start="99" end="101" id="s.2.w.5">of</word>
+      <word start="102" end="112" id="s.2.w.6">activities</word>
+      <word start="113" end="117" id="s.2.w.7">that</word>
+      <word start="118" end="126" id="s.2.w.8">students</word>
+      <word start="127" end="131" id="s.2.w.9">have</word>
+      <word start="132" end="134" id="s.2.w.10">to</word>
+      <word start="135" end="138" id="s.2.w.11">do.</word>
+      <word start="139" end="147" id="s.2.w.12">However,</word>
+      <word start="148" end="153" id="s.2.w.13">class</word>
+      <word start="154" end="156" id="s.2.w.14">is</word>
+      <word start="157" end="160" id="s.2.w.15">not</word>
+      <word start="161" end="164" id="s.2.w.16">the</word>
+      <word start="165" end="169" id="s.2.w.17">only</word>
+      <word start="170" end="176" id="s.2.w.18">source</word>
+      <word start="177" end="179" id="s.2.w.19">of</word>
+      <word start="180" end="190" id="s.2.w.20">knowledge.</word>
+      <word start="191" end="199" id="s.2.w.21">Students</word>
+      <word start="200" end="204" id="s.2.w.22">also</word>
+      <word start="205" end="210" id="s.2.w.23">learn</word>
+      <word start="211" end="215" id="s.2.w.24">from</word>
+      <word start="216" end="221" id="s.2.w.25">other</word>
+      <word start="222" end="229" id="s.2.w.26">sources</word>
+      <word start="230" end="234" id="s.2.w.27">such</word>
+      <word start="235" end="237" id="s.2.w.28">as</word>
+      <word start="238" end="249" id="s.2.w.29">experience,</word>
+      <word start="250" end="259" id="s.2.w.30">libraries</word>
+      <word start="260" end="263" id="s.2.w.31">and</word>
+      <word start="264" end="269" id="s.2.w.32">other</word>
+      <word start="270" end="277" id="s.2.w.33">people.</word>
+      <word start="278" end="279" id="s.2.w.34">I</word>
+      <word start="280" end="285" id="s.2.w.35">think</word>
+      <word start="286" end="291" id="s.2.w.36">going</word>
+      <word start="292" end="294" id="s.2.w.37">to</word>
+      <word start="295" end="302" id="s.2.w.38">classes</word>
+      <word start="303" end="309" id="s.2.w.39">should</word>
+      <word start="310" end="312" id="s.2.w.40">be</word>
+      <word start="313" end="321" id="s.2.w.41">optional</word>
+      <word start="322" end="325" id="s.2.w.42">for</word>
+      <word start="326" end="334" id="s.2.w.43">students</word>
+      <word start="335" end="338" id="s.2.w.44">for</word>
+      <word start="339" end="342" id="s.2.w.45">the</word>
+      <word start="343" end="352" id="s.2.w.46">following</word>
+      <word start="353" end="361" id="s.2.w.47">reasons.</word>
+    </sentence>
+    <sentence id="s.3" start="362" end="950">
+      <word start="362" end="370" id="s.3.w.0">Firstly,</word>
+      <word start="371" end="374" id="s.3.w.1">the</word>
+      <word start="375" end="381" id="s.3.w.2">reason</word>
+      <word start="382" end="385" id="s.3.w.3">why</word>
+      <word start="386" end="396" id="s.3.w.4">university</word>
+      <word start="397" end="405" id="s.3.w.5">students</word>
+      <word start="406" end="412" id="s.3.w.6">should</word>
+      <word start="413" end="416" id="s.3.w.7">not</word>
+      <word start="417" end="419" id="s.3.w.8">be</word>
+      <word start="420" end="428" id="s.3.w.9">required</word>
+      <word start="429" end="431" id="s.3.w.10">to</word>
+      <word start="432" end="438" id="s.3.w.11">attend</word>
+      <word start="439" end="444" id="s.3.w.12">class</word>
+      <word start="445" end="447" id="s.3.w.13">is</word>
+      <word start="448" end="457" id="s.3.w.14">sometimes</word>
+      <word start="458" end="461" id="s.3.w.15">the</word>
+      <word start="462" end="470" id="s.3.w.16">students</word>
+      <word start="471" end="473" id="s.3.w.17">in</word>
+      <word start="474" end="477" id="s.3.w.18">the</word>
+      <word start="478" end="488" id="s.3.w.19">university</word>
+      <word start="489" end="492" id="s.3.w.20">can</word>
+      <word start="493" end="498" id="s.3.w.21">learn</word>
+      <word start="499" end="505" id="s.3.w.22">better</word>
+      <word start="506" end="510" id="s.3.w.23">from</word>
+      <word start="511" end="516" id="s.3.w.24">other</word>
+      <word start="517" end="524" id="s.3.w.25">sources</word>
+      <word start="525" end="532" id="s.3.w.26">outside</word>
+      <word start="533" end="536" id="s.3.w.27">the</word>
+      <word start="537" end="542" id="s.3.w.28">class</word>
+      <word start="543" end="548" id="s.3.w.29">room.</word>
+      <word start="549" end="556" id="s.3.w.30">Student</word>
+      <word start="557" end="560" id="s.3.w.31">can</word>
+      <word start="561" end="565" id="s.3.w.32">also</word>
+      <word start="566" end="571" id="s.3.w.33">study</word>
+      <word start="572" end="574" id="s.3.w.34">by</word>
+      <word start="575" end="585" id="s.3.w.35">themselves</word>
+      <word start="586" end="588" id="s.3.w.36">in</word>
+      <word start="589" end="592" id="s.3.w.37">the</word>
+      <word start="593" end="600" id="s.3.w.38">library</word>
+      <word start="601" end="604" id="s.3.w.39">and</word>
+      <word start="605" end="610" id="s.3.w.40">focus</word>
+      <word start="611" end="613" id="s.3.w.41">on</word>
+      <word start="614" end="618" id="s.3.w.42">only</word>
+      <word start="619" end="622" id="s.3.w.43">the</word>
+      <word start="623" end="628" id="s.3.w.44">topic</word>
+      <word start="629" end="633" id="s.3.w.45">they</word>
+      <word start="634" end="636" id="s.3.w.46">do</word>
+      <word start="637" end="640" id="s.3.w.47">not</word>
+      <word start="641" end="652" id="s.3.w.48">understand.</word>
+      <word start="653" end="656" id="s.3.w.49">For</word>
+      <word start="657" end="665" id="s.3.w.50">example,</word>
+      <word start="666" end="667" id="s.3.w.51">I</word>
+      <word start="668" end="672" id="s.3.w.52">have</word>
+      <word start="673" end="674" id="s.3.w.53">a</word>
+      <word start="675" end="680" id="s.3.w.54">close</word>
+      <word start="681" end="687" id="s.3.w.55">friend</word>
+      <word start="688" end="691" id="s.3.w.56">who</word>
+      <word start="692" end="695" id="s.3.w.57">was</word>
+      <word start="696" end="698" id="s.3.w.58">in</word>
+      <word start="699" end="702" id="s.3.w.59">the</word>
+      <word start="703" end="707" id="s.3.w.60">same</word>
+      <word start="708" end="718" id="s.3.w.61">department</word>
+      <word start="719" end="723" id="s.3.w.62">with</word>
+      <word start="724" end="726" id="s.3.w.63">me</word>
+      <word start="727" end="729" id="s.3.w.64">in</word>
+      <word start="730" end="733" id="s.3.w.65">the</word>
+      <word start="734" end="745" id="s.3.w.66">university.</word>
+      <word start="746" end="749" id="s.3.w.67">She</word>
+      <word start="750" end="757" id="s.3.w.68">learned</word>
+      <word start="758" end="765" id="s.3.w.69">quickly</word>
+      <word start="766" end="769" id="s.3.w.70">and</word>
+      <word start="770" end="780" id="s.3.w.71">understood</word>
+      <word start="781" end="791" id="s.3.w.72">everything</word>
+      <word start="792" end="794" id="s.3.w.73">in</word>
+      <word start="795" end="800" id="s.3.w.74">class</word>
+      <word start="801" end="803" id="s.3.w.75">so</word>
+      <word start="804" end="809" id="s.3.w.76">fast.</word>
+      <word start="810" end="815" id="s.3.w.77">Thus,</word>
+      <word start="816" end="819" id="s.3.w.78">she</word>
+      <word start="820" end="826" id="s.3.w.79">rarely</word>
+      <word start="827" end="831" id="s.3.w.80">went</word>
+      <word start="832" end="834" id="s.3.w.81">to</word>
+      <word start="835" end="840" id="s.3.w.82">class</word>
+      <word start="841" end="844" id="s.3.w.83">but</word>
+      <word start="845" end="850" id="s.3.w.84">spent</word>
+      <word start="851" end="855" id="s.3.w.85">most</word>
+      <word start="856" end="860" id="s.3.w.86">time</word>
+      <word start="861" end="863" id="s.3.w.87">to</word>
+      <word start="864" end="874" id="s.3.w.88">understand</word>
+      <word start="875" end="884" id="s.3.w.89">confusing</word>
+      <word start="885" end="891" id="s.3.w.90">topic.</word>
+      <word start="892" end="900" id="s.3.w.91">Finally,</word>
+      <word start="901" end="904" id="s.3.w.92">she</word>
+      <word start="905" end="908" id="s.3.w.93">got</word>
+      <word start="909" end="913" id="s.3.w.94">very</word>
+      <word start="914" end="918" id="s.3.w.95">good</word>
+      <word start="919" end="924" id="s.3.w.96">grade</word>
+      <word start="925" end="929" id="s.3.w.97">when</word>
+      <word start="930" end="933" id="s.3.w.98">she</word>
+      <word start="934" end="937" id="s.3.w.99">was</word>
+      <word start="938" end="949" id="s.3.w.100">graduation.</word>
+    </sentence>
+    <sentence id="s.4" start="950" end="1473">
+      <word start="950" end="959" id="s.4.w.0">Secondly,</word>
+      <word start="960" end="968" id="s.4.w.1">students</word>
+      <word start="969" end="975" id="s.4.w.2">should</word>
+      <word start="976" end="979" id="s.4.w.3">not</word>
+      <word start="980" end="982" id="s.4.w.4">be</word>
+      <word start="983" end="991" id="s.4.w.5">required</word>
+      <word start="992" end="994" id="s.4.w.6">to</word>
+      <word start="995" end="1001" id="s.4.w.7">attend</word>
+      <word start="1002" end="1009" id="s.4.w.8">classes</word>
+      <word start="1010" end="1017" id="s.4.w.9">because</word>
+      <word start="1018" end="1022" id="s.4.w.10">they</word>
+      <word start="1023" end="1026" id="s.4.w.11">can</word>
+      <word start="1027" end="1033" id="s.4.w.12">manage</word>
+      <word start="1034" end="1037" id="s.4.w.13">the</word>
+      <word start="1038" end="1042" id="s.4.w.14">time</word>
+      <word start="1043" end="1051" id="s.4.w.15">spending</word>
+      <word start="1052" end="1054" id="s.4.w.16">on</word>
+      <word start="1055" end="1062" id="s.4.w.17">classes</word>
+      <word start="1063" end="1065" id="s.4.w.18">to</word>
+      <word start="1066" end="1068" id="s.4.w.19">do</word>
+      <word start="1069" end="1074" id="s.4.w.20">other</word>
+      <word start="1075" end="1082" id="s.4.w.21">benefit</word>
+      <word start="1083" end="1089" id="s.4.w.22">things</word>
+      <word start="1090" end="1092" id="s.4.w.23">if</word>
+      <word start="1093" end="1097" id="s.4.w.24">they</word>
+      <word start="1098" end="1105" id="s.4.w.25">already</word>
+      <word start="1106" end="1116" id="s.4.w.26">understand</word>
+      <word start="1117" end="1122" id="s.4.w.27">topic</word>
+      <word start="1123" end="1125" id="s.4.w.28">in</word>
+      <word start="1126" end="1129" id="s.4.w.29">the</word>
+      <word start="1130" end="1135" id="s.4.w.30">class</word>
+      <word start="1136" end="1140" id="s.4.w.31">very</word>
+      <word start="1141" end="1146" id="s.4.w.32">well.</word>
+      <word start="1147" end="1149" id="s.4.w.33">In</word>
+      <word start="1150" end="1152" id="s.4.w.34">my</word>
+      <word start="1153" end="1164" id="s.4.w.35">experience,</word>
+      <word start="1165" end="1169" id="s.4.w.36">many</word>
+      <word start="1170" end="1175" id="s.4.w.37">times</word>
+      <word start="1176" end="1177" id="s.4.w.38">I</word>
+      <word start="1178" end="1181" id="s.4.w.39">did</word>
+      <word start="1182" end="1185" id="s.4.w.40">not</word>
+      <word start="1186" end="1192" id="s.4.w.41">attend</word>
+      <word start="1193" end="1200" id="s.4.w.42">biology</word>
+      <word start="1201" end="1206" id="s.4.w.43">class</word>
+      <word start="1207" end="1214" id="s.4.w.44">because</word>
+      <word start="1215" end="1217" id="s.4.w.45">my</word>
+      <word start="1218" end="1228" id="s.4.w.46">university</word>
+      <word start="1229" end="1233" id="s.4.w.47">does</word>
+      <word start="1234" end="1237" id="s.4.w.48">not</word>
+      <word start="1238" end="1245" id="s.4.w.49">require</word>
+      <word start="1246" end="1249" id="s.4.w.50">the</word>
+      <word start="1250" end="1258" id="s.4.w.51">students</word>
+      <word start="1259" end="1261" id="s.4.w.52">to</word>
+      <word start="1262" end="1268" id="s.4.w.53">attend</word>
+      <word start="1269" end="1277" id="s.4.w.54">classes.</word>
+      <word start="1278" end="1283" id="s.4.w.55">Also,</word>
+      <word start="1284" end="1285" id="s.4.w.56">I</word>
+      <word start="1286" end="1289" id="s.4.w.57">had</word>
+      <word start="1290" end="1297" id="s.4.w.58">already</word>
+      <word start="1298" end="1305" id="s.4.w.59">studied</word>
+      <word start="1306" end="1309" id="s.4.w.60">all</word>
+      <word start="1310" end="1317" id="s.4.w.61">biology</word>
+      <word start="1318" end="1324" id="s.4.w.62">topics</word>
+      <word start="1325" end="1331" id="s.4.w.63">before</word>
+      <word start="1332" end="1341" id="s.4.w.64">attending</word>
+      <word start="1342" end="1353" id="s.4.w.65">university.</word>
+      <word start="1354" end="1356" id="s.4.w.66">As</word>
+      <word start="1357" end="1358" id="s.4.w.67">a</word>
+      <word start="1359" end="1366" id="s.4.w.68">result,</word>
+      <word start="1367" end="1368" id="s.4.w.69">I</word>
+      <word start="1369" end="1374" id="s.4.w.70">spent</word>
+      <word start="1375" end="1378" id="s.4.w.71">the</word>
+      <word start="1379" end="1383" id="s.4.w.72">time</word>
+      <word start="1384" end="1386" id="s.4.w.73">of</word>
+      <word start="1387" end="1394" id="s.4.w.74">biology</word>
+      <word start="1395" end="1400" id="s.4.w.75">class</word>
+      <word start="1401" end="1403" id="s.4.w.76">to</word>
+      <word start="1404" end="1406" id="s.4.w.77">do</word>
+      <word start="1407" end="1409" id="s.4.w.78">my</word>
+      <word start="1410" end="1419" id="s.4.w.79">Chemistry</word>
+      <word start="1420" end="1428" id="s.4.w.80">research</word>
+      <word start="1429" end="1432" id="s.4.w.81">and</word>
+      <word start="1433" end="1436" id="s.4.w.82">got</word>
+      <word start="1437" end="1439" id="s.4.w.83">A+</word>
+      <word start="1440" end="1443" id="s.4.w.84">for</word>
+      <word start="1444" end="1448" id="s.4.w.85">both</word>
+      <word start="1449" end="1456" id="s.4.w.86">biology</word>
+      <word start="1457" end="1460" id="s.4.w.87">and</word>
+      <word start="1461" end="1471" id="s.4.w.88">chemistry.</word>
+    </sentence>
+    <sentence id="s.5" start="1473" end="1785">
+      <word start="1473" end="1475" id="s.5.w.0">In</word>
+      <word start="1476" end="1487" id="s.5.w.1">conclusion,</word>
+      <word start="1488" end="1489" id="s.5.w.2">I</word>
+      <word start="1490" end="1495" id="s.5.w.3">think</word>
+      <word start="1496" end="1499" id="s.5.w.4">the</word>
+      <word start="1500" end="1508" id="s.5.w.5">students</word>
+      <word start="1509" end="1515" id="s.5.w.6">should</word>
+      <word start="1516" end="1520" id="s.5.w.7">know</word>
+      <word start="1521" end="1525" id="s.5.w.8">what</word>
+      <word start="1526" end="1536" id="s.5.w.9">activities</word>
+      <word start="1537" end="1541" id="s.5.w.10">they</word>
+      <word start="1542" end="1548" id="s.5.w.11">should</word>
+      <word start="1549" end="1551" id="s.5.w.12">do</word>
+      <word start="1552" end="1554" id="s.5.w.13">at</word>
+      <word start="1555" end="1558" id="s.5.w.14">the</word>
+      <word start="1559" end="1563" id="s.5.w.15">time</word>
+      <word start="1564" end="1567" id="s.5.w.16">and</word>
+      <word start="1568" end="1572" id="s.5.w.17">have</word>
+      <word start="1573" end="1577" id="s.5.w.18">good</word>
+      <word start="1578" end="1588" id="s.5.w.19">management</word>
+      <word start="1589" end="1592" id="s.5.w.20">for</word>
+      <word start="1593" end="1598" id="s.5.w.21">their</word>
+      <word start="1599" end="1607" id="s.5.w.22">learning</word>
+      <word start="1608" end="1613" id="s.5.w.23">time.</word>
+      <word start="1614" end="1619" id="s.5.w.24">Also,</word>
+      <word start="1620" end="1624" id="s.5.w.25">they</word>
+      <word start="1625" end="1629" id="s.5.w.26">have</word>
+      <word start="1630" end="1632" id="s.5.w.27">to</word>
+      <word start="1633" end="1637" id="s.5.w.28">know</word>
+      <word start="1638" end="1641" id="s.5.w.29">how</word>
+      <word start="1642" end="1644" id="s.5.w.30">to</word>
+      <word start="1645" end="1649" id="s.5.w.31">deal</word>
+      <word start="1650" end="1654" id="s.5.w.32">with</word>
+      <word start="1655" end="1658" id="s.5.w.33">the</word>
+      <word start="1659" end="1666" id="s.5.w.34">effects</word>
+      <word start="1667" end="1671" id="s.5.w.35">from</word>
+      <word start="1672" end="1675" id="s.5.w.36">not</word>
+      <word start="1676" end="1685" id="s.5.w.37">attending</word>
+      <word start="1686" end="1694" id="s.5.w.38">classes.</word>
+      <word start="1695" end="1697" id="s.5.w.39">So</word>
+      <word start="1698" end="1703" id="s.5.w.40">that,</word>
+      <word start="1704" end="1713" id="s.5.w.41">attending</word>
+      <word start="1714" end="1721" id="s.5.w.42">classes</word>
+      <word start="1722" end="1724" id="s.5.w.43">in</word>
+      <word start="1725" end="1728" id="s.5.w.44">the</word>
+      <word start="1729" end="1739" id="s.5.w.45">university</word>
+      <word start="1740" end="1744" id="s.5.w.46">will</word>
+      <word start="1745" end="1748" id="s.5.w.47">not</word>
+      <word start="1749" end="1751" id="s.5.w.48">be</word>
+      <word start="1752" end="1760" id="s.5.w.49">required</word>
+      <word start="1761" end="1763" id="s.5.w.50">to</word>
+      <word start="1764" end="1767" id="s.5.w.51">the</word>
+      <word start="1768" end="1776" id="s.5.w.52">students</word>
+      <word start="1777" end="1785" id="s.5.w.53">anymore.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann1" words="s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="going to classes should be optional for students" spans="286|334" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="going to classes should be optional for students" spans="286|334" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="going to classes should be optional for students" spans="286|334" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="going to classes should be optional for students" spans="286|334" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="going to classes should be optional for students" spans="286|334" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="going to classes should be optional for students" spans="286|334" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="going to classes should be optional for students" spans="286|334" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="going to classes should be optional for students" spans="286|334" MajorClaim=""/>
+    <annotation id="ann2" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="sometimes the students in the university can learn better from other sources outside the class room" spans="448|547" Claim="" Stance="For" link.supports="ann6 ann3"/>
+    <annotation id="ann2" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="sometimes the students in the university can learn better from other sources outside the class room" spans="448|547" Claim="" Stance="For" link.supports="ann6 ann3"/>
+    <annotation id="ann2" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="sometimes the students in the university can learn better from other sources outside the class room" spans="448|547" Claim="" Stance="For" link.supports="ann6 ann3"/>
+    <annotation id="ann2" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="sometimes the students in the university can learn better from other sources outside the class room" spans="448|547" Claim="" Stance="For" link.supports="ann6 ann3"/>
+    <annotation id="ann2" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="sometimes the students in the university can learn better from other sources outside the class room" spans="448|547" Claim="" Stance="For" link.supports="ann6 ann3"/>
+    <annotation id="ann2" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="sometimes the students in the university can learn better from other sources outside the class room" spans="448|547" Claim="" Stance="For" link.supports="ann6 ann3"/>
+    <annotation id="ann2" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="sometimes the students in the university can learn better from other sources outside the class room" spans="448|547" Claim="" Stance="For" link.supports="ann6 ann3"/>
+    <annotation id="ann2" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="sometimes the students in the university can learn better from other sources outside the class room" spans="448|547" Claim="" Stance="For" link.supports="ann6 ann3"/>
+    <annotation id="ann2" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="sometimes the students in the university can learn better from other sources outside the class room" spans="448|547" Claim="" Stance="For" link.supports="ann6 ann3"/>
+    <annotation id="ann2" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="sometimes the students in the university can learn better from other sources outside the class room" spans="448|547" Claim="" Stance="For" link.supports="ann6 ann3"/>
+    <annotation id="ann2" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="sometimes the students in the university can learn better from other sources outside the class room" spans="448|547" Claim="" Stance="For" link.supports="ann6 ann3"/>
+    <annotation id="ann2" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="sometimes the students in the university can learn better from other sources outside the class room" spans="448|547" Claim="" Stance="For" link.supports="ann6 ann3"/>
+    <annotation id="ann2" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="sometimes the students in the university can learn better from other sources outside the class room" spans="448|547" Claim="" Stance="For" link.supports="ann6 ann3"/>
+    <annotation id="ann2" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="sometimes the students in the university can learn better from other sources outside the class room" spans="448|547" Claim="" Stance="For" link.supports="ann6 ann3"/>
+    <annotation id="ann2" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="sometimes the students in the university can learn better from other sources outside the class room" spans="448|547" Claim="" Stance="For" link.supports="ann6 ann3"/>
+    <annotation id="ann2" words="s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29" repr="sometimes the students in the university can learn better from other sources outside the class room" spans="448|547" Claim="" Stance="For" link.supports="ann6 ann3"/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann3" words="s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="Student can also study by themselves in the library and focus on only the topic they do not understand" spans="549|651" Premise=""/>
+    <annotation id="ann4" words="s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66" repr="I have a close friend who was in the same department with me in the university" spans="666|744" Premise=""/>
+    <annotation id="ann4" words="s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66" repr="I have a close friend who was in the same department with me in the university" spans="666|744" Premise=""/>
+    <annotation id="ann4" words="s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66" repr="I have a close friend who was in the same department with me in the university" spans="666|744" Premise=""/>
+    <annotation id="ann4" words="s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66" repr="I have a close friend who was in the same department with me in the university" spans="666|744" Premise=""/>
+    <annotation id="ann4" words="s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66" repr="I have a close friend who was in the same department with me in the university" spans="666|744" Premise=""/>
+    <annotation id="ann4" words="s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66" repr="I have a close friend who was in the same department with me in the university" spans="666|744" Premise=""/>
+    <annotation id="ann4" words="s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66" repr="I have a close friend who was in the same department with me in the university" spans="666|744" Premise=""/>
+    <annotation id="ann4" words="s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66" repr="I have a close friend who was in the same department with me in the university" spans="666|744" Premise=""/>
+    <annotation id="ann4" words="s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66" repr="I have a close friend who was in the same department with me in the university" spans="666|744" Premise=""/>
+    <annotation id="ann4" words="s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66" repr="I have a close friend who was in the same department with me in the university" spans="666|744" Premise=""/>
+    <annotation id="ann4" words="s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66" repr="I have a close friend who was in the same department with me in the university" spans="666|744" Premise=""/>
+    <annotation id="ann4" words="s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66" repr="I have a close friend who was in the same department with me in the university" spans="666|744" Premise=""/>
+    <annotation id="ann4" words="s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66" repr="I have a close friend who was in the same department with me in the university" spans="666|744" Premise=""/>
+    <annotation id="ann4" words="s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66" repr="I have a close friend who was in the same department with me in the university" spans="666|744" Premise=""/>
+    <annotation id="ann4" words="s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66" repr="I have a close friend who was in the same department with me in the university" spans="666|744" Premise=""/>
+    <annotation id="ann4" words="s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66" repr="I have a close friend who was in the same department with me in the university" spans="666|744" Premise=""/>
+    <annotation id="ann5" words="s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76" repr="She learned quickly and understood everything in class so fast" spans="746|808" Premise=""/>
+    <annotation id="ann5" words="s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76" repr="She learned quickly and understood everything in class so fast" spans="746|808" Premise=""/>
+    <annotation id="ann5" words="s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76" repr="She learned quickly and understood everything in class so fast" spans="746|808" Premise=""/>
+    <annotation id="ann5" words="s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76" repr="She learned quickly and understood everything in class so fast" spans="746|808" Premise=""/>
+    <annotation id="ann5" words="s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76" repr="She learned quickly and understood everything in class so fast" spans="746|808" Premise=""/>
+    <annotation id="ann5" words="s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76" repr="She learned quickly and understood everything in class so fast" spans="746|808" Premise=""/>
+    <annotation id="ann5" words="s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76" repr="She learned quickly and understood everything in class so fast" spans="746|808" Premise=""/>
+    <annotation id="ann5" words="s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76" repr="She learned quickly and understood everything in class so fast" spans="746|808" Premise=""/>
+    <annotation id="ann5" words="s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76" repr="She learned quickly and understood everything in class so fast" spans="746|808" Premise=""/>
+    <annotation id="ann5" words="s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76" repr="She learned quickly and understood everything in class so fast" spans="746|808" Premise=""/>
+    <annotation id="ann6" words="s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90" repr="she rarely went to class but spent most time to understand confusing topic" spans="816|890" Premise="" link.supports="ann7 ann5 ann4"/>
+    <annotation id="ann6" words="s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90" repr="she rarely went to class but spent most time to understand confusing topic" spans="816|890" Premise="" link.supports="ann7 ann5 ann4"/>
+    <annotation id="ann6" words="s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90" repr="she rarely went to class but spent most time to understand confusing topic" spans="816|890" Premise="" link.supports="ann7 ann5 ann4"/>
+    <annotation id="ann6" words="s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90" repr="she rarely went to class but spent most time to understand confusing topic" spans="816|890" Premise="" link.supports="ann7 ann5 ann4"/>
+    <annotation id="ann6" words="s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90" repr="she rarely went to class but spent most time to understand confusing topic" spans="816|890" Premise="" link.supports="ann7 ann5 ann4"/>
+    <annotation id="ann6" words="s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90" repr="she rarely went to class but spent most time to understand confusing topic" spans="816|890" Premise="" link.supports="ann7 ann5 ann4"/>
+    <annotation id="ann6" words="s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90" repr="she rarely went to class but spent most time to understand confusing topic" spans="816|890" Premise="" link.supports="ann7 ann5 ann4"/>
+    <annotation id="ann6" words="s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90" repr="she rarely went to class but spent most time to understand confusing topic" spans="816|890" Premise="" link.supports="ann7 ann5 ann4"/>
+    <annotation id="ann6" words="s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90" repr="she rarely went to class but spent most time to understand confusing topic" spans="816|890" Premise="" link.supports="ann7 ann5 ann4"/>
+    <annotation id="ann6" words="s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90" repr="she rarely went to class but spent most time to understand confusing topic" spans="816|890" Premise="" link.supports="ann7 ann5 ann4"/>
+    <annotation id="ann6" words="s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90" repr="she rarely went to class but spent most time to understand confusing topic" spans="816|890" Premise="" link.supports="ann7 ann5 ann4"/>
+    <annotation id="ann6" words="s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90" repr="she rarely went to class but spent most time to understand confusing topic" spans="816|890" Premise="" link.supports="ann7 ann5 ann4"/>
+    <annotation id="ann6" words="s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90" repr="she rarely went to class but spent most time to understand confusing topic" spans="816|890" Premise="" link.supports="ann7 ann5 ann4"/>
+    <annotation id="ann7" words="s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100" repr="she got very good grade when she was graduation" spans="901|948" Premise=""/>
+    <annotation id="ann7" words="s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100" repr="she got very good grade when she was graduation" spans="901|948" Premise=""/>
+    <annotation id="ann7" words="s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100" repr="she got very good grade when she was graduation" spans="901|948" Premise=""/>
+    <annotation id="ann7" words="s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100" repr="she got very good grade when she was graduation" spans="901|948" Premise=""/>
+    <annotation id="ann7" words="s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100" repr="she got very good grade when she was graduation" spans="901|948" Premise=""/>
+    <annotation id="ann7" words="s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100" repr="she got very good grade when she was graduation" spans="901|948" Premise=""/>
+    <annotation id="ann7" words="s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100" repr="she got very good grade when she was graduation" spans="901|948" Premise=""/>
+    <annotation id="ann7" words="s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100" repr="she got very good grade when she was graduation" spans="901|948" Premise=""/>
+    <annotation id="ann7" words="s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100" repr="she got very good grade when she was graduation" spans="901|948" Premise=""/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann8" words="s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32" repr="they can manage the time spending on classes to do other benefit things if they already understand topic in the class very well" spans="1018|1145" Claim="" Stance="For" link.supports="ann11"/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann9" words="s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54" repr="many times I did not attend biology class because my university does not require the students to attend classes" spans="1165|1276" Premise=""/>
+    <annotation id="ann10" words="s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="I had already studied all biology topics before attending university" spans="1284|1352" Premise=""/>
+    <annotation id="ann10" words="s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="I had already studied all biology topics before attending university" spans="1284|1352" Premise=""/>
+    <annotation id="ann10" words="s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="I had already studied all biology topics before attending university" spans="1284|1352" Premise=""/>
+    <annotation id="ann10" words="s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="I had already studied all biology topics before attending university" spans="1284|1352" Premise=""/>
+    <annotation id="ann10" words="s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="I had already studied all biology topics before attending university" spans="1284|1352" Premise=""/>
+    <annotation id="ann10" words="s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="I had already studied all biology topics before attending university" spans="1284|1352" Premise=""/>
+    <annotation id="ann10" words="s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="I had already studied all biology topics before attending university" spans="1284|1352" Premise=""/>
+    <annotation id="ann10" words="s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="I had already studied all biology topics before attending university" spans="1284|1352" Premise=""/>
+    <annotation id="ann10" words="s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="I had already studied all biology topics before attending university" spans="1284|1352" Premise=""/>
+    <annotation id="ann10" words="s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="I had already studied all biology topics before attending university" spans="1284|1352" Premise=""/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann11" words="s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88" repr="I spent the time of biology class to do my Chemistry research and got A+ for both biology and chemistry" spans="1367|1470" Premise="" link.supports="ann9 ann10"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23" repr="the students should know what activities they should do at the time and have good management for their learning time" spans="1496|1612" Claim="" Stance="For"/>
+    <annotation id="ann12" words="s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53" repr="attending classes in the university will not be required to the students anymore" spans="1704|1784" MajorClaim=""/>
+    <annotation id="ann12" words="s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53" repr="attending classes in the university will not be required to the students anymore" spans="1704|1784" MajorClaim=""/>
+    <annotation id="ann12" words="s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53" repr="attending classes in the university will not be required to the students anymore" spans="1704|1784" MajorClaim=""/>
+    <annotation id="ann12" words="s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53" repr="attending classes in the university will not be required to the students anymore" spans="1704|1784" MajorClaim=""/>
+    <annotation id="ann12" words="s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53" repr="attending classes in the university will not be required to the students anymore" spans="1704|1784" MajorClaim=""/>
+    <annotation id="ann12" words="s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53" repr="attending classes in the university will not be required to the students anymore" spans="1704|1784" MajorClaim=""/>
+    <annotation id="ann12" words="s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53" repr="attending classes in the university will not be required to the students anymore" spans="1704|1784" MajorClaim=""/>
+    <annotation id="ann12" words="s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53" repr="attending classes in the university will not be required to the students anymore" spans="1704|1784" MajorClaim=""/>
+    <annotation id="ann12" words="s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53" repr="attending classes in the university will not be required to the students anymore" spans="1704|1784" MajorClaim=""/>
+    <annotation id="ann12" words="s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53" repr="attending classes in the university will not be required to the students anymore" spans="1704|1784" MajorClaim=""/>
+    <annotation id="ann12" words="s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53" repr="attending classes in the university will not be required to the students anymore" spans="1704|1784" MajorClaim=""/>
+    <annotation id="ann12" words="s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53" repr="attending classes in the university will not be required to the students anymore" spans="1704|1784" MajorClaim=""/>
+    <annotation id="ann12" words="s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53" repr="attending classes in the university will not be required to the students anymore" spans="1704|1784" MajorClaim=""/>
+  </annotations>
+</document>

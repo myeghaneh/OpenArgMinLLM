@@ -1,0 +1,513 @@
+<document source="essay115">
+  <sentences>
+    <sentence id="s.0" start="0" end="59">
+      <word start="0" end="8" id="s.0.w.0">Advanced</word>
+      <word start="9" end="20" id="s.0.w.1">fertilizers</word>
+      <word start="21" end="24" id="s.0.w.2">and</word>
+      <word start="25" end="32" id="s.0.w.3">machine</word>
+      <word start="33" end="36" id="s.0.w.4">for</word>
+      <word start="37" end="45" id="s.0.w.5">farmers,</word>
+      <word start="46" end="50" id="s.0.w.6">good</word>
+      <word start="51" end="53" id="s.0.w.7">or</word>
+      <word start="54" end="58" id="s.0.w.8">bad?</word>
+    </sentence>
+    <sentence id="s.1" start="59" end="60"/>
+    <sentence id="s.2" start="60" end="425">
+      <word start="60" end="62" id="s.2.w.0">In</word>
+      <word start="63" end="69" id="s.2.w.1">recent</word>
+      <word start="70" end="76" id="s.2.w.2">years,</word>
+      <word start="77" end="80" id="s.2.w.3">the</word>
+      <word start="81" end="91" id="s.2.w.4">discussion</word>
+      <word start="92" end="97" id="s.2.w.5">about</word>
+      <word start="98" end="101" id="s.2.w.6">the</word>
+      <word start="102" end="113" id="s.2.w.7">agriculture</word>
+      <word start="114" end="125" id="s.2.w.8">development</word>
+      <word start="126" end="129" id="s.2.w.9">has</word>
+      <word start="130" end="136" id="s.2.w.10">become</word>
+      <word start="137" end="138" id="s.2.w.11">a</word>
+      <word start="139" end="151" id="s.2.w.12">controversy.</word>
+      <word start="152" end="157" id="s.2.w.13">While</word>
+      <word start="158" end="162" id="s.2.w.14">some</word>
+      <word start="163" end="169" id="s.2.w.15">appear</word>
+      <word start="170" end="172" id="s.2.w.16">to</word>
+      <word start="173" end="180" id="s.2.w.17">believe</word>
+      <word start="181" end="185" id="s.2.w.18">that</word>
+      <word start="186" end="194" id="s.2.w.19">advanced</word>
+      <word start="195" end="200" id="s.2.w.20">plant</word>
+      <word start="201" end="206" id="s.2.w.21">foods</word>
+      <word start="207" end="218" id="s.2.w.22">incorporate</word>
+      <word start="219" end="223" id="s.2.w.23">with</word>
+      <word start="224" end="229" id="s.2.w.24">newly</word>
+      <word start="230" end="239" id="s.2.w.25">developed</word>
+      <word start="240" end="247" id="s.2.w.26">devices</word>
+      <word start="248" end="261" id="s.2.w.27">significantly</word>
+      <word start="262" end="268" id="s.2.w.28">reduce</word>
+      <word start="269" end="272" id="s.2.w.29">the</word>
+      <word start="273" end="277" id="s.2.w.30">cost</word>
+      <word start="278" end="280" id="s.2.w.31">of</word>
+      <word start="281" end="290" id="s.2.w.32">producing</word>
+      <word start="291" end="295" id="s.2.w.33">farm</word>
+      <word start="296" end="305" id="s.2.w.34">products,</word>
+      <word start="306" end="312" id="s.2.w.35">others</word>
+      <word start="313" end="318" id="s.2.w.36">argue</word>
+      <word start="319" end="323" id="s.2.w.37">that</word>
+      <word start="324" end="328" id="s.2.w.38">this</word>
+      <word start="329" end="342" id="s.2.w.39">collaboration</word>
+      <word start="343" end="349" id="s.2.w.40">exerts</word>
+      <word start="350" end="351" id="s.2.w.41">a</word>
+      <word start="352" end="358" id="s.2.w.42">series</word>
+      <word start="359" end="361" id="s.2.w.43">of</word>
+      <word start="362" end="370" id="s.2.w.44">negative</word>
+      <word start="371" end="378" id="s.2.w.45">effects</word>
+      <word start="379" end="381" id="s.2.w.46">to</word>
+      <word start="382" end="390" id="s.2.w.47">people's</word>
+      <word start="391" end="397" id="s.2.w.48">health</word>
+      <word start="398" end="407" id="s.2.w.49">condition</word>
+      <word start="408" end="411" id="s.2.w.50">and</word>
+      <word start="412" end="415" id="s.2.w.51">the</word>
+      <word start="416" end="424" id="s.2.w.52">society.</word>
+    </sentence>
+    <sentence id="s.3" start="425" end="856">
+      <word start="425" end="436" id="s.3.w.0">Admittedly,</word>
+      <word start="437" end="445" id="s.3.w.1">applying</word>
+      <word start="446" end="449" id="s.3.w.2">the</word>
+      <word start="450" end="458" id="s.3.w.3">advanced</word>
+      <word start="459" end="470" id="s.3.w.4">fertilizers</word>
+      <word start="471" end="473" id="s.3.w.5">in</word>
+      <word start="474" end="481" id="s.3.w.6">combine</word>
+      <word start="482" end="486" id="s.3.w.7">with</word>
+      <word start="487" end="490" id="s.3.w.8">the</word>
+      <word start="491" end="500" id="s.3.w.9">automatic</word>
+      <word start="501" end="508" id="s.3.w.10">reaping</word>
+      <word start="509" end="518" id="s.3.w.11">resources</word>
+      <word start="519" end="527" id="s.3.w.12">increase</word>
+      <word start="528" end="536" id="s.3.w.13">farmers'</word>
+      <word start="537" end="545" id="s.3.w.14">economic</word>
+      <word start="546" end="553" id="s.3.w.15">profit.</word>
+      <word start="554" end="558" id="s.3.w.16">This</word>
+      <word start="559" end="561" id="s.3.w.17">is</word>
+      <word start="562" end="569" id="s.3.w.18">because</word>
+      <word start="570" end="580" id="s.3.w.19">artificial</word>
+      <word start="581" end="592" id="s.3.w.20">fertilizers</word>
+      <word start="593" end="601" id="s.3.w.21">catalyze</word>
+      <word start="602" end="605" id="s.3.w.22">the</word>
+      <word start="606" end="614" id="s.3.w.23">capacity</word>
+      <word start="615" end="617" id="s.3.w.24">of</word>
+      <word start="618" end="622" id="s.3.w.25">each</word>
+      <word start="623" end="627" id="s.3.w.26">inch</word>
+      <word start="628" end="630" id="s.3.w.27">of</word>
+      <word start="631" end="639" id="s.3.w.28">farmland</word>
+      <word start="640" end="642" id="s.3.w.29">in</word>
+      <word start="643" end="648" id="s.3.w.30">order</word>
+      <word start="649" end="651" id="s.3.w.31">to</word>
+      <word start="652" end="657" id="s.3.w.32">churn</word>
+      <word start="658" end="661" id="s.3.w.33">out</word>
+      <word start="662" end="665" id="s.3.w.34">the</word>
+      <word start="666" end="672" id="s.3.w.35">crops,</word>
+      <word start="673" end="676" id="s.3.w.36">and</word>
+      <word start="677" end="686" id="s.3.w.37">automatic</word>
+      <word start="687" end="696" id="s.3.w.38">machinery</word>
+      <word start="697" end="705" id="s.3.w.39">enhances</word>
+      <word start="706" end="709" id="s.3.w.40">the</word>
+      <word start="710" end="714" id="s.3.w.41">work</word>
+      <word start="715" end="725" id="s.3.w.42">efficiency</word>
+      <word start="726" end="728" id="s.3.w.43">of</word>
+      <word start="729" end="732" id="s.3.w.44">the</word>
+      <word start="733" end="741" id="s.3.w.45">harvest.</word>
+      <word start="742" end="755" id="s.3.w.46">Consequently,</word>
+      <word start="756" end="759" id="s.3.w.47">the</word>
+      <word start="760" end="770" id="s.3.w.48">production</word>
+      <word start="771" end="774" id="s.3.w.49">and</word>
+      <word start="775" end="781" id="s.3.w.50">labour</word>
+      <word start="782" end="786" id="s.3.w.51">cost</word>
+      <word start="787" end="789" id="s.3.w.52">of</word>
+      <word start="790" end="794" id="s.3.w.53">each</word>
+      <word start="795" end="803" id="s.3.w.54">kilogram</word>
+      <word start="804" end="806" id="s.3.w.55">of</word>
+      <word start="807" end="810" id="s.3.w.56">the</word>
+      <word start="811" end="822" id="s.3.w.57">agriculture</word>
+      <word start="823" end="831" id="s.3.w.58">products</word>
+      <word start="832" end="844" id="s.3.w.59">dramatically</word>
+      <word start="845" end="855" id="s.3.w.60">decreased.</word>
+    </sentence>
+    <sentence id="s.4" start="856" end="1289">
+      <word start="856" end="864" id="s.4.w.0">However,</word>
+      <word start="865" end="874" id="s.4.w.1">high-tech</word>
+      <word start="875" end="886" id="s.4.w.2">fertilizers</word>
+      <word start="887" end="891" id="s.4.w.3">pose</word>
+      <word start="892" end="893" id="s.4.w.4">a</word>
+      <word start="894" end="903" id="s.4.w.5">potential</word>
+      <word start="904" end="910" id="s.4.w.6">threat</word>
+      <word start="911" end="913" id="s.4.w.7">to</word>
+      <word start="914" end="926" id="s.4.w.8">individuals'</word>
+      <word start="927" end="933" id="s.4.w.9">health</word>
+      <word start="934" end="945" id="s.4.w.10">well-being.</word>
+      <word start="946" end="952" id="s.4.w.11">Unlike</word>
+      <word start="953" end="956" id="s.4.w.12">the</word>
+      <word start="957" end="964" id="s.4.w.13">organic</word>
+      <word start="965" end="970" id="s.4.w.14">plant</word>
+      <word start="971" end="977" id="s.4.w.15">foods,</word>
+      <word start="978" end="992" id="s.4.w.16">industrialized</word>
+      <word start="993" end="1004" id="s.4.w.17">fertilizers</word>
+      <word start="1005" end="1008" id="s.4.w.18">are</word>
+      <word start="1009" end="1013" id="s.4.w.19">made</word>
+      <word start="1014" end="1016" id="s.4.w.20">of</word>
+      <word start="1017" end="1024" id="s.4.w.21">unusual</word>
+      <word start="1025" end="1035" id="s.4.w.22">chemicals,</word>
+      <word start="1036" end="1041" id="s.4.w.23">which</word>
+      <word start="1042" end="1045" id="s.4.w.24">are</word>
+      <word start="1046" end="1049" id="s.4.w.25">not</word>
+      <word start="1050" end="1054" id="s.4.w.26">only</word>
+      <word start="1055" end="1062" id="s.4.w.27">varying</word>
+      <word start="1063" end="1066" id="s.4.w.28">the</word>
+      <word start="1067" end="1071" id="s.4.w.29">gene</word>
+      <word start="1072" end="1074" id="s.4.w.30">of</word>
+      <word start="1075" end="1080" id="s.4.w.31">crops</word>
+      <word start="1081" end="1085" id="s.4.w.32">into</word>
+      <word start="1086" end="1091" id="s.4.w.33">those</word>
+      <word start="1092" end="1099" id="s.4.w.34">unknown</word>
+      <word start="1100" end="1110" id="s.4.w.35">substances</word>
+      <word start="1111" end="1114" id="s.4.w.36">but</word>
+      <word start="1115" end="1119" id="s.4.w.37">also</word>
+      <word start="1120" end="1129" id="s.4.w.38">remaining</word>
+      <word start="1130" end="1136" id="s.4.w.39">inside</word>
+      <word start="1137" end="1139" id="s.4.w.40">of</word>
+      <word start="1140" end="1146" id="s.4.w.41">plants</word>
+      <word start="1147" end="1159" id="s.4.w.42">permanently.</word>
+      <word start="1160" end="1162" id="s.4.w.43">In</word>
+      <word start="1163" end="1167" id="s.4.w.44">this</word>
+      <word start="1168" end="1173" id="s.4.w.45">case,</word>
+      <word start="1174" end="1183" id="s.4.w.46">consumers</word>
+      <word start="1184" end="1187" id="s.4.w.47">who</word>
+      <word start="1188" end="1194" id="s.4.w.48">intake</word>
+      <word start="1195" end="1200" id="s.4.w.49">those</word>
+      <word start="1201" end="1211" id="s.4.w.50">fertilized</word>
+      <word start="1212" end="1220" id="s.4.w.51">products</word>
+      <word start="1221" end="1223" id="s.4.w.52">on</word>
+      <word start="1224" end="1225" id="s.4.w.53">a</word>
+      <word start="1226" end="1233" id="s.4.w.54">regular</word>
+      <word start="1234" end="1238" id="s.4.w.55">base</word>
+      <word start="1239" end="1243" id="s.4.w.56">tend</word>
+      <word start="1244" end="1246" id="s.4.w.57">to</word>
+      <word start="1247" end="1253" id="s.4.w.58">suffer</word>
+      <word start="1254" end="1255" id="s.4.w.59">a</word>
+      <word start="1256" end="1262" id="s.4.w.60">series</word>
+      <word start="1263" end="1265" id="s.4.w.61">of</word>
+      <word start="1266" end="1273" id="s.4.w.62">disease</word>
+      <word start="1274" end="1276" id="s.4.w.63">in</word>
+      <word start="1277" end="1280" id="s.4.w.64">the</word>
+      <word start="1281" end="1288" id="s.4.w.65">future.</word>
+    </sentence>
+    <sentence id="s.5" start="1289" end="1738">
+      <word start="1289" end="1298" id="s.5.w.0">Moreover,</word>
+      <word start="1299" end="1310" id="s.5.w.1">excessively</word>
+      <word start="1311" end="1318" id="s.5.w.2">relying</word>
+      <word start="1319" end="1321" id="s.5.w.3">on</word>
+      <word start="1322" end="1325" id="s.5.w.4">the</word>
+      <word start="1326" end="1336" id="s.5.w.5">electronic</word>
+      <word start="1337" end="1346" id="s.5.w.6">equipment</word>
+      <word start="1347" end="1350" id="s.5.w.7">for</word>
+      <word start="1351" end="1358" id="s.5.w.8">harvest</word>
+      <word start="1359" end="1365" id="s.5.w.9">causes</word>
+      <word start="1366" end="1373" id="s.5.w.10">several</word>
+      <word start="1374" end="1381" id="s.5.w.11">impacts</word>
+      <word start="1382" end="1384" id="s.5.w.12">to</word>
+      <word start="1385" end="1388" id="s.5.w.13">the</word>
+      <word start="1389" end="1397" id="s.5.w.14">society.</word>
+      <word start="1398" end="1401" id="s.5.w.15">One</word>
+      <word start="1402" end="1404" id="s.5.w.16">is</word>
+      <word start="1405" end="1409" id="s.5.w.17">that</word>
+      <word start="1410" end="1412" id="s.5.w.18">it</word>
+      <word start="1413" end="1420" id="s.5.w.19">worsens</word>
+      <word start="1421" end="1424" id="s.5.w.20">the</word>
+      <word start="1425" end="1428" id="s.5.w.21">air</word>
+      <word start="1429" end="1438" id="s.5.w.22">pollution</word>
+      <word start="1439" end="1441" id="s.5.w.23">by</word>
+      <word start="1442" end="1451" id="s.5.w.24">releasing</word>
+      <word start="1452" end="1455" id="s.5.w.25">the</word>
+      <word start="1456" end="1465" id="s.5.w.26">excessive</word>
+      <word start="1466" end="1473" id="s.5.w.27">exhaust</word>
+      <word start="1474" end="1483" id="s.5.w.28">emission.</word>
+      <word start="1484" end="1486" id="s.5.w.29">In</word>
+      <word start="1487" end="1496" id="s.5.w.30">contrast,</word>
+      <word start="1497" end="1503" id="s.5.w.31">manual</word>
+      <word start="1504" end="1511" id="s.5.w.32">harvest</word>
+      <word start="1512" end="1520" id="s.5.w.33">prevents</word>
+      <word start="1521" end="1527" id="s.5.w.34">severe</word>
+      <word start="1528" end="1541" id="s.5.w.35">environmental</word>
+      <word start="1542" end="1550" id="s.5.w.36">damages.</word>
+      <word start="1551" end="1554" id="s.5.w.37">For</word>
+      <word start="1555" end="1563" id="s.5.w.38">another,</word>
+      <word start="1564" end="1574" id="s.5.w.39">mechanical</word>
+      <word start="1575" end="1581" id="s.5.w.40">reaper</word>
+      <word start="1582" end="1588" id="s.5.w.41">causes</word>
+      <word start="1589" end="1592" id="s.5.w.42">the</word>
+      <word start="1593" end="1597" id="s.5.w.43">rise</word>
+      <word start="1598" end="1600" id="s.5.w.44">of</word>
+      <word start="1601" end="1604" id="s.5.w.45">the</word>
+      <word start="1605" end="1617" id="s.5.w.46">unemployment</word>
+      <word start="1618" end="1622" id="s.5.w.47">rate</word>
+      <word start="1623" end="1625" id="s.5.w.48">in</word>
+      <word start="1626" end="1629" id="s.5.w.49">the</word>
+      <word start="1630" end="1637" id="s.5.w.50">farming</word>
+      <word start="1638" end="1647" id="s.5.w.51">industry,</word>
+      <word start="1648" end="1656" id="s.5.w.52">possibly</word>
+      <word start="1657" end="1664" id="s.5.w.53">because</word>
+      <word start="1665" end="1673" id="s.5.w.54">high-end</word>
+      <word start="1674" end="1681" id="s.5.w.55">reaping</word>
+      <word start="1682" end="1688" id="s.5.w.56">plants</word>
+      <word start="1689" end="1696" id="s.5.w.57">replace</word>
+      <word start="1697" end="1698" id="s.5.w.58">a</word>
+      <word start="1699" end="1704" id="s.5.w.59">large</word>
+      <word start="1705" end="1711" id="s.5.w.60">number</word>
+      <word start="1712" end="1714" id="s.5.w.61">of</word>
+      <word start="1715" end="1722" id="s.5.w.62">workers</word>
+      <word start="1723" end="1725" id="s.5.w.63">in</word>
+      <word start="1726" end="1729" id="s.5.w.64">the</word>
+      <word start="1730" end="1737" id="s.5.w.65">fields.</word>
+    </sentence>
+    <sentence id="s.6" start="1738" end="1979">
+      <word start="1738" end="1740" id="s.6.w.0">In</word>
+      <word start="1741" end="1752" id="s.6.w.1">conclusion,</word>
+      <word start="1753" end="1757" id="s.6.w.2">even</word>
+      <word start="1758" end="1764" id="s.6.w.3">though</word>
+      <word start="1765" end="1770" id="s.6.w.4">newly</word>
+      <word start="1771" end="1780" id="s.6.w.5">developed</word>
+      <word start="1781" end="1786" id="s.6.w.6">plant</word>
+      <word start="1787" end="1792" id="s.6.w.7">foods</word>
+      <word start="1793" end="1796" id="s.6.w.8">and</word>
+      <word start="1797" end="1806" id="s.6.w.9">machinery</word>
+      <word start="1807" end="1811" id="s.6.w.10">make</word>
+      <word start="1812" end="1823" id="s.6.w.11">significant</word>
+      <word start="1824" end="1833" id="s.6.w.12">financial</word>
+      <word start="1834" end="1841" id="s.6.w.13">success</word>
+      <word start="1842" end="1845" id="s.6.w.14">for</word>
+      <word start="1846" end="1849" id="s.6.w.15">the</word>
+      <word start="1850" end="1858" id="s.6.w.16">farmers,</word>
+      <word start="1859" end="1861" id="s.6.w.17">it</word>
+      <word start="1862" end="1864" id="s.6.w.18">is</word>
+      <word start="1865" end="1875" id="s.6.w.19">convincing</word>
+      <word start="1876" end="1880" id="s.6.w.20">that</word>
+      <word start="1881" end="1884" id="s.6.w.21">the</word>
+      <word start="1885" end="1893" id="s.6.w.22">demerits</word>
+      <word start="1894" end="1896" id="s.6.w.23">of</word>
+      <word start="1897" end="1905" id="s.6.w.24">applying</word>
+      <word start="1906" end="1911" id="s.6.w.25">these</word>
+      <word start="1912" end="1915" id="s.6.w.26">new</word>
+      <word start="1916" end="1928" id="s.6.w.27">developments</word>
+      <word start="1929" end="1931" id="s.6.w.28">in</word>
+      <word start="1932" end="1935" id="s.6.w.29">the</word>
+      <word start="1936" end="1947" id="s.6.w.30">agriculture</word>
+      <word start="1948" end="1956" id="s.6.w.31">industry</word>
+      <word start="1957" end="1963" id="s.6.w.32">cannot</word>
+      <word start="1964" end="1966" id="s.6.w.33">be</word>
+      <word start="1967" end="1978" id="s.6.w.34">overlooked.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="applying the advanced fertilizers in combine with the automatic reaping resources increase farmers' economic profit" spans="437|552" Premise="" link.supports="ann4"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="applying the advanced fertilizers in combine with the automatic reaping resources increase farmers' economic profit" spans="437|552" Premise="" link.supports="ann4"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="applying the advanced fertilizers in combine with the automatic reaping resources increase farmers' economic profit" spans="437|552" Premise="" link.supports="ann4"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="applying the advanced fertilizers in combine with the automatic reaping resources increase farmers' economic profit" spans="437|552" Premise="" link.supports="ann4"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="applying the advanced fertilizers in combine with the automatic reaping resources increase farmers' economic profit" spans="437|552" Premise="" link.supports="ann4"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="applying the advanced fertilizers in combine with the automatic reaping resources increase farmers' economic profit" spans="437|552" Premise="" link.supports="ann4"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="applying the advanced fertilizers in combine with the automatic reaping resources increase farmers' economic profit" spans="437|552" Premise="" link.supports="ann4"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="applying the advanced fertilizers in combine with the automatic reaping resources increase farmers' economic profit" spans="437|552" Premise="" link.supports="ann4"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="applying the advanced fertilizers in combine with the automatic reaping resources increase farmers' economic profit" spans="437|552" Premise="" link.supports="ann4"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="applying the advanced fertilizers in combine with the automatic reaping resources increase farmers' economic profit" spans="437|552" Premise="" link.supports="ann4"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="applying the advanced fertilizers in combine with the automatic reaping resources increase farmers' economic profit" spans="437|552" Premise="" link.supports="ann4"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="applying the advanced fertilizers in combine with the automatic reaping resources increase farmers' economic profit" spans="437|552" Premise="" link.supports="ann4"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="applying the advanced fertilizers in combine with the automatic reaping resources increase farmers' economic profit" spans="437|552" Premise="" link.supports="ann4"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="applying the advanced fertilizers in combine with the automatic reaping resources increase farmers' economic profit" spans="437|552" Premise="" link.supports="ann4"/>
+    <annotation id="ann3" words="s.3.w.1 s.3.w.2 s.3.w.3 s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="applying the advanced fertilizers in combine with the automatic reaping resources increase farmers' economic profit" spans="437|552" Premise="" link.supports="ann4"/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann4" words="s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="artificial fertilizers catalyze the capacity of each inch of farmland in order to churn out the crops, and automatic machinery enhances the work efficiency of the harvest" spans="570|740" Premise=""/>
+    <annotation id="ann5" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="the production and labour cost of each kilogram of the agriculture products dramatically decreased" spans="756|854" Claim="" Stance="Against" link.supports="ann3"/>
+    <annotation id="ann5" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="the production and labour cost of each kilogram of the agriculture products dramatically decreased" spans="756|854" Claim="" Stance="Against" link.supports="ann3"/>
+    <annotation id="ann5" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="the production and labour cost of each kilogram of the agriculture products dramatically decreased" spans="756|854" Claim="" Stance="Against" link.supports="ann3"/>
+    <annotation id="ann5" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="the production and labour cost of each kilogram of the agriculture products dramatically decreased" spans="756|854" Claim="" Stance="Against" link.supports="ann3"/>
+    <annotation id="ann5" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="the production and labour cost of each kilogram of the agriculture products dramatically decreased" spans="756|854" Claim="" Stance="Against" link.supports="ann3"/>
+    <annotation id="ann5" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="the production and labour cost of each kilogram of the agriculture products dramatically decreased" spans="756|854" Claim="" Stance="Against" link.supports="ann3"/>
+    <annotation id="ann5" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="the production and labour cost of each kilogram of the agriculture products dramatically decreased" spans="756|854" Claim="" Stance="Against" link.supports="ann3"/>
+    <annotation id="ann5" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="the production and labour cost of each kilogram of the agriculture products dramatically decreased" spans="756|854" Claim="" Stance="Against" link.supports="ann3"/>
+    <annotation id="ann5" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="the production and labour cost of each kilogram of the agriculture products dramatically decreased" spans="756|854" Claim="" Stance="Against" link.supports="ann3"/>
+    <annotation id="ann5" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="the production and labour cost of each kilogram of the agriculture products dramatically decreased" spans="756|854" Claim="" Stance="Against" link.supports="ann3"/>
+    <annotation id="ann5" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="the production and labour cost of each kilogram of the agriculture products dramatically decreased" spans="756|854" Claim="" Stance="Against" link.supports="ann3"/>
+    <annotation id="ann5" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="the production and labour cost of each kilogram of the agriculture products dramatically decreased" spans="756|854" Claim="" Stance="Against" link.supports="ann3"/>
+    <annotation id="ann5" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="the production and labour cost of each kilogram of the agriculture products dramatically decreased" spans="756|854" Claim="" Stance="Against" link.supports="ann3"/>
+    <annotation id="ann5" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60" repr="the production and labour cost of each kilogram of the agriculture products dramatically decreased" spans="756|854" Claim="" Stance="Against" link.supports="ann3"/>
+    <annotation id="ann6" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10" repr="high-tech fertilizers pose a potential threat to individuals' health well-being" spans="865|944" Claim="" Stance="For" link.supports="ann8"/>
+    <annotation id="ann6" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10" repr="high-tech fertilizers pose a potential threat to individuals' health well-being" spans="865|944" Claim="" Stance="For" link.supports="ann8"/>
+    <annotation id="ann6" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10" repr="high-tech fertilizers pose a potential threat to individuals' health well-being" spans="865|944" Claim="" Stance="For" link.supports="ann8"/>
+    <annotation id="ann6" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10" repr="high-tech fertilizers pose a potential threat to individuals' health well-being" spans="865|944" Claim="" Stance="For" link.supports="ann8"/>
+    <annotation id="ann6" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10" repr="high-tech fertilizers pose a potential threat to individuals' health well-being" spans="865|944" Claim="" Stance="For" link.supports="ann8"/>
+    <annotation id="ann6" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10" repr="high-tech fertilizers pose a potential threat to individuals' health well-being" spans="865|944" Claim="" Stance="For" link.supports="ann8"/>
+    <annotation id="ann6" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10" repr="high-tech fertilizers pose a potential threat to individuals' health well-being" spans="865|944" Claim="" Stance="For" link.supports="ann8"/>
+    <annotation id="ann6" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10" repr="high-tech fertilizers pose a potential threat to individuals' health well-being" spans="865|944" Claim="" Stance="For" link.supports="ann8"/>
+    <annotation id="ann6" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10" repr="high-tech fertilizers pose a potential threat to individuals' health well-being" spans="865|944" Claim="" Stance="For" link.supports="ann8"/>
+    <annotation id="ann6" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10" repr="high-tech fertilizers pose a potential threat to individuals' health well-being" spans="865|944" Claim="" Stance="For" link.supports="ann8"/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann7" words="s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="Unlike the organic plant foods, industrialized fertilizers are made of unusual chemicals, which are not only varying the gene of crops into those unknown substances but also remaining inside of plants permanently" spans="946|1158" Premise=""/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann8" words="s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="consumers who intake those fertilized products on a regular base tend to suffer a series of disease in the future" spans="1174|1287" Premise="" link.supports="ann7"/>
+    <annotation id="ann9" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="excessively relying on the electronic equipment for harvest causes several impacts to the society" spans="1299|1396" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="excessively relying on the electronic equipment for harvest causes several impacts to the society" spans="1299|1396" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="excessively relying on the electronic equipment for harvest causes several impacts to the society" spans="1299|1396" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="excessively relying on the electronic equipment for harvest causes several impacts to the society" spans="1299|1396" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="excessively relying on the electronic equipment for harvest causes several impacts to the society" spans="1299|1396" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="excessively relying on the electronic equipment for harvest causes several impacts to the society" spans="1299|1396" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="excessively relying on the electronic equipment for harvest causes several impacts to the society" spans="1299|1396" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="excessively relying on the electronic equipment for harvest causes several impacts to the society" spans="1299|1396" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="excessively relying on the electronic equipment for harvest causes several impacts to the society" spans="1299|1396" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="excessively relying on the electronic equipment for harvest causes several impacts to the society" spans="1299|1396" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="excessively relying on the electronic equipment for harvest causes several impacts to the society" spans="1299|1396" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="excessively relying on the electronic equipment for harvest causes several impacts to the society" spans="1299|1396" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="excessively relying on the electronic equipment for harvest causes several impacts to the society" spans="1299|1396" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.5.w.1 s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="excessively relying on the electronic equipment for harvest causes several impacts to the society" spans="1299|1396" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann10" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28" repr="One is that it worsens the air pollution by releasing the excessive exhaust emission" spans="1398|1482" Premise=""/>
+    <annotation id="ann10" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28" repr="One is that it worsens the air pollution by releasing the excessive exhaust emission" spans="1398|1482" Premise=""/>
+    <annotation id="ann10" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28" repr="One is that it worsens the air pollution by releasing the excessive exhaust emission" spans="1398|1482" Premise=""/>
+    <annotation id="ann10" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28" repr="One is that it worsens the air pollution by releasing the excessive exhaust emission" spans="1398|1482" Premise=""/>
+    <annotation id="ann10" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28" repr="One is that it worsens the air pollution by releasing the excessive exhaust emission" spans="1398|1482" Premise=""/>
+    <annotation id="ann10" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28" repr="One is that it worsens the air pollution by releasing the excessive exhaust emission" spans="1398|1482" Premise=""/>
+    <annotation id="ann10" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28" repr="One is that it worsens the air pollution by releasing the excessive exhaust emission" spans="1398|1482" Premise=""/>
+    <annotation id="ann10" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28" repr="One is that it worsens the air pollution by releasing the excessive exhaust emission" spans="1398|1482" Premise=""/>
+    <annotation id="ann10" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28" repr="One is that it worsens the air pollution by releasing the excessive exhaust emission" spans="1398|1482" Premise=""/>
+    <annotation id="ann10" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28" repr="One is that it worsens the air pollution by releasing the excessive exhaust emission" spans="1398|1482" Premise=""/>
+    <annotation id="ann10" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28" repr="One is that it worsens the air pollution by releasing the excessive exhaust emission" spans="1398|1482" Premise=""/>
+    <annotation id="ann10" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28" repr="One is that it worsens the air pollution by releasing the excessive exhaust emission" spans="1398|1482" Premise=""/>
+    <annotation id="ann10" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28" repr="One is that it worsens the air pollution by releasing the excessive exhaust emission" spans="1398|1482" Premise=""/>
+    <annotation id="ann10" words="s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28" repr="One is that it worsens the air pollution by releasing the excessive exhaust emission" spans="1398|1482" Premise=""/>
+    <annotation id="ann11" words="s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="manual harvest prevents severe environmental damages" spans="1497|1549" Premise=""/>
+    <annotation id="ann11" words="s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="manual harvest prevents severe environmental damages" spans="1497|1549" Premise=""/>
+    <annotation id="ann11" words="s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="manual harvest prevents severe environmental damages" spans="1497|1549" Premise=""/>
+    <annotation id="ann11" words="s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="manual harvest prevents severe environmental damages" spans="1497|1549" Premise=""/>
+    <annotation id="ann11" words="s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="manual harvest prevents severe environmental damages" spans="1497|1549" Premise=""/>
+    <annotation id="ann11" words="s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="manual harvest prevents severe environmental damages" spans="1497|1549" Premise=""/>
+    <annotation id="ann12" words="s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="mechanical reaper causes the rise of the unemployment rate in the farming industry" spans="1564|1646" Premise="" link.supports="ann13"/>
+    <annotation id="ann12" words="s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="mechanical reaper causes the rise of the unemployment rate in the farming industry" spans="1564|1646" Premise="" link.supports="ann13"/>
+    <annotation id="ann12" words="s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="mechanical reaper causes the rise of the unemployment rate in the farming industry" spans="1564|1646" Premise="" link.supports="ann13"/>
+    <annotation id="ann12" words="s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="mechanical reaper causes the rise of the unemployment rate in the farming industry" spans="1564|1646" Premise="" link.supports="ann13"/>
+    <annotation id="ann12" words="s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="mechanical reaper causes the rise of the unemployment rate in the farming industry" spans="1564|1646" Premise="" link.supports="ann13"/>
+    <annotation id="ann12" words="s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="mechanical reaper causes the rise of the unemployment rate in the farming industry" spans="1564|1646" Premise="" link.supports="ann13"/>
+    <annotation id="ann12" words="s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="mechanical reaper causes the rise of the unemployment rate in the farming industry" spans="1564|1646" Premise="" link.supports="ann13"/>
+    <annotation id="ann12" words="s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="mechanical reaper causes the rise of the unemployment rate in the farming industry" spans="1564|1646" Premise="" link.supports="ann13"/>
+    <annotation id="ann12" words="s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="mechanical reaper causes the rise of the unemployment rate in the farming industry" spans="1564|1646" Premise="" link.supports="ann13"/>
+    <annotation id="ann12" words="s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="mechanical reaper causes the rise of the unemployment rate in the farming industry" spans="1564|1646" Premise="" link.supports="ann13"/>
+    <annotation id="ann12" words="s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="mechanical reaper causes the rise of the unemployment rate in the farming industry" spans="1564|1646" Premise="" link.supports="ann13"/>
+    <annotation id="ann12" words="s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="mechanical reaper causes the rise of the unemployment rate in the farming industry" spans="1564|1646" Premise="" link.supports="ann13"/>
+    <annotation id="ann12" words="s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="mechanical reaper causes the rise of the unemployment rate in the farming industry" spans="1564|1646" Premise="" link.supports="ann13"/>
+    <annotation id="ann13" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65" repr="high-end reaping plants replace a large number of workers in the fields" spans="1665|1736" Premise=""/>
+    <annotation id="ann13" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65" repr="high-end reaping plants replace a large number of workers in the fields" spans="1665|1736" Premise=""/>
+    <annotation id="ann13" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65" repr="high-end reaping plants replace a large number of workers in the fields" spans="1665|1736" Premise=""/>
+    <annotation id="ann13" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65" repr="high-end reaping plants replace a large number of workers in the fields" spans="1665|1736" Premise=""/>
+    <annotation id="ann13" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65" repr="high-end reaping plants replace a large number of workers in the fields" spans="1665|1736" Premise=""/>
+    <annotation id="ann13" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65" repr="high-end reaping plants replace a large number of workers in the fields" spans="1665|1736" Premise=""/>
+    <annotation id="ann13" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65" repr="high-end reaping plants replace a large number of workers in the fields" spans="1665|1736" Premise=""/>
+    <annotation id="ann13" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65" repr="high-end reaping plants replace a large number of workers in the fields" spans="1665|1736" Premise=""/>
+    <annotation id="ann13" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65" repr="high-end reaping plants replace a large number of workers in the fields" spans="1665|1736" Premise=""/>
+    <annotation id="ann13" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65" repr="high-end reaping plants replace a large number of workers in the fields" spans="1665|1736" Premise=""/>
+    <annotation id="ann13" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65" repr="high-end reaping plants replace a large number of workers in the fields" spans="1665|1736" Premise=""/>
+    <annotation id="ann13" words="s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65" repr="high-end reaping plants replace a large number of workers in the fields" spans="1665|1736" Premise=""/>
+    <annotation id="ann1" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="newly developed plant foods and machinery make significant financial success for the farmers" spans="1765|1857" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="newly developed plant foods and machinery make significant financial success for the farmers" spans="1765|1857" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="newly developed plant foods and machinery make significant financial success for the farmers" spans="1765|1857" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="newly developed plant foods and machinery make significant financial success for the farmers" spans="1765|1857" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="newly developed plant foods and machinery make significant financial success for the farmers" spans="1765|1857" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="newly developed plant foods and machinery make significant financial success for the farmers" spans="1765|1857" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="newly developed plant foods and machinery make significant financial success for the farmers" spans="1765|1857" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="newly developed plant foods and machinery make significant financial success for the farmers" spans="1765|1857" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="newly developed plant foods and machinery make significant financial success for the farmers" spans="1765|1857" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="newly developed plant foods and machinery make significant financial success for the farmers" spans="1765|1857" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="newly developed plant foods and machinery make significant financial success for the farmers" spans="1765|1857" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="newly developed plant foods and machinery make significant financial success for the farmers" spans="1765|1857" Claim="" Stance="Against"/>
+    <annotation id="ann1" words="s.6.w.4 s.6.w.5 s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16" repr="newly developed plant foods and machinery make significant financial success for the farmers" spans="1765|1857" Claim="" Stance="Against"/>
+    <annotation id="ann2" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34" repr="the demerits of applying these new developments in the agriculture industry cannot be overlooked" spans="1881|1977" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34" repr="the demerits of applying these new developments in the agriculture industry cannot be overlooked" spans="1881|1977" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34" repr="the demerits of applying these new developments in the agriculture industry cannot be overlooked" spans="1881|1977" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34" repr="the demerits of applying these new developments in the agriculture industry cannot be overlooked" spans="1881|1977" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34" repr="the demerits of applying these new developments in the agriculture industry cannot be overlooked" spans="1881|1977" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34" repr="the demerits of applying these new developments in the agriculture industry cannot be overlooked" spans="1881|1977" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34" repr="the demerits of applying these new developments in the agriculture industry cannot be overlooked" spans="1881|1977" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34" repr="the demerits of applying these new developments in the agriculture industry cannot be overlooked" spans="1881|1977" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34" repr="the demerits of applying these new developments in the agriculture industry cannot be overlooked" spans="1881|1977" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34" repr="the demerits of applying these new developments in the agriculture industry cannot be overlooked" spans="1881|1977" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34" repr="the demerits of applying these new developments in the agriculture industry cannot be overlooked" spans="1881|1977" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34" repr="the demerits of applying these new developments in the agriculture industry cannot be overlooked" spans="1881|1977" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34" repr="the demerits of applying these new developments in the agriculture industry cannot be overlooked" spans="1881|1977" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32 s.6.w.33 s.6.w.34" repr="the demerits of applying these new developments in the agriculture industry cannot be overlooked" spans="1881|1977" MajorClaim=""/>
+  </annotations>
+</document>

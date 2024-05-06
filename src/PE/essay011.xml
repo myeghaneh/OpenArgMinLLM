@@ -1,0 +1,646 @@
+<document source="essay011">
+  <sentences>
+    <sentence id="s.0" start="0" end="18">
+      <word start="0" end="8" id="s.0.w.0">Physical</word>
+      <word start="9" end="17" id="s.0.w.1">exercise</word>
+    </sentence>
+    <sentence id="s.1" start="18" end="19"/>
+    <sentence id="s.2" start="19" end="353">
+      <word start="19" end="27" id="s.2.w.0">Although</word>
+      <word start="28" end="32" id="s.2.w.1">some</word>
+      <word start="33" end="39" id="s.2.w.2">people</word>
+      <word start="40" end="45" id="s.2.w.3">think</word>
+      <word start="46" end="50" id="s.2.w.4">that</word>
+      <word start="51" end="54" id="s.2.w.5">the</word>
+      <word start="55" end="60" id="s.2.w.6">major</word>
+      <word start="61" end="65" id="s.2.w.7">part</word>
+      <word start="66" end="68" id="s.2.w.8">of</word>
+      <word start="69" end="75" id="s.2.w.9">school</word>
+      <word start="76" end="84" id="s.2.w.10">schedule</word>
+      <word start="85" end="91" id="s.2.w.11">should</word>
+      <word start="92" end="94" id="s.2.w.12">be</word>
+      <word start="95" end="103" id="s.2.w.13">entirely</word>
+      <word start="104" end="111" id="s.2.w.14">devoted</word>
+      <word start="112" end="114" id="s.2.w.15">to</word>
+      <word start="115" end="125" id="s.2.w.16">academics,</word>
+      <word start="126" end="127" id="s.2.w.17">I</word>
+      <word start="128" end="133" id="s.2.w.18">truly</word>
+      <word start="134" end="141" id="s.2.w.19">believe</word>
+      <word start="142" end="146" id="s.2.w.20">that</word>
+      <word start="147" end="150" id="s.2.w.21">the</word>
+      <word start="151" end="159" id="s.2.w.22">physical</word>
+      <word start="160" end="169" id="s.2.w.23">education</word>
+      <word start="170" end="174" id="s.2.w.24">part</word>
+      <word start="175" end="181" id="s.2.w.25">should</word>
+      <word start="182" end="185" id="s.2.w.26">not</word>
+      <word start="186" end="188" id="s.2.w.27">be</word>
+      <word start="189" end="200" id="s.2.w.28">outweighed.</word>
+      <word start="201" end="209" id="s.2.w.29">Physical</word>
+      <word start="210" end="219" id="s.2.w.30">exercises</word>
+      <word start="220" end="224" id="s.2.w.31">help</word>
+      <word start="225" end="227" id="s.2.w.32">to</word>
+      <word start="228" end="234" id="s.2.w.33">create</word>
+      <word start="235" end="242" id="s.2.w.34">healthy</word>
+      <word start="243" end="250" id="s.2.w.35">nation,</word>
+      <word start="251" end="257" id="s.2.w.36">assist</word>
+      <word start="258" end="260" id="s.2.w.37">to</word>
+      <word start="261" end="269" id="s.2.w.38">learning</word>
+      <word start="270" end="277" id="s.2.w.39">through</word>
+      <word start="278" end="284" id="s.2.w.40">direct</word>
+      <word start="285" end="296" id="s.2.w.41">observation</word>
+      <word start="297" end="300" id="s.2.w.42">and</word>
+      <word start="301" end="308" id="s.2.w.43">finally</word>
+      <word start="309" end="312" id="s.2.w.44">aid</word>
+      <word start="313" end="315" id="s.2.w.45">to</word>
+      <word start="316" end="325" id="s.2.w.46">financial</word>
+      <word start="326" end="337" id="s.2.w.47">development</word>
+      <word start="338" end="340" id="s.2.w.48">of</word>
+      <word start="341" end="342" id="s.2.w.49">a</word>
+      <word start="343" end="351" id="s.2.w.50">country.</word>
+    </sentence>
+    <sentence id="s.3" start="353" end="940">
+      <word start="353" end="358" id="s.3.w.0">First</word>
+      <word start="359" end="361" id="s.3.w.1">of</word>
+      <word start="362" end="366" id="s.3.w.2">all,</word>
+      <word start="367" end="370" id="s.3.w.3">the</word>
+      <word start="371" end="378" id="s.3.w.4">ancient</word>
+      <word start="379" end="384" id="s.3.w.5">Latin</word>
+      <word start="385" end="392" id="s.3.w.6">proverb</word>
+      <word start="393" end="398" id="s.3.w.7">says:</word>
+      <word start="399" end="405" id="s.3.w.8">"Anima</word>
+      <word start="406" end="410" id="s.3.w.9">sana</word>
+      <word start="411" end="413" id="s.3.w.10">in</word>
+      <word start="414" end="421" id="s.3.w.11">corpore</word>
+      <word start="422" end="428" id="s.3.w.12">sano",</word>
+      <word start="429" end="434" id="s.3.w.13">which</word>
+      <word start="435" end="440" id="s.3.w.14">means</word>
+      <word start="441" end="445" id="s.3.w.15">that</word>
+      <word start="446" end="453" id="s.3.w.16">healthy</word>
+      <word start="454" end="458" id="s.3.w.17">body</word>
+      <word start="459" end="461" id="s.3.w.18">is</word>
+      <word start="462" end="467" id="s.3.w.19">basis</word>
+      <word start="468" end="471" id="s.3.w.20">for</word>
+      <word start="472" end="479" id="s.3.w.21">healthy</word>
+      <word start="480" end="485" id="s.3.w.22">soul.</word>
+      <word start="486" end="491" id="s.3.w.23">There</word>
+      <word start="492" end="494" id="s.3.w.24">is</word>
+      <word start="495" end="496" id="s.3.w.25">a</word>
+      <word start="497" end="503" id="s.3.w.26">direct</word>
+      <word start="504" end="511" id="s.3.w.27">linkage</word>
+      <word start="512" end="519" id="s.3.w.28">between</word>
+      <word start="520" end="528" id="s.3.w.29">people's</word>
+      <word start="529" end="535" id="s.3.w.30">health</word>
+      <word start="536" end="539" id="s.3.w.31">and</word>
+      <word start="540" end="543" id="s.3.w.32">the</word>
+      <word start="544" end="553" id="s.3.w.33">frequency</word>
+      <word start="554" end="556" id="s.3.w.34">of</word>
+      <word start="557" end="562" id="s.3.w.35">doing</word>
+      <word start="563" end="571" id="s.3.w.36">physical</word>
+      <word start="572" end="582" id="s.3.w.37">exercises.</word>
+      <word start="583" end="586" id="s.3.w.38">The</word>
+      <word start="587" end="591" id="s.3.w.39">more</word>
+      <word start="592" end="594" id="s.3.w.40">we</word>
+      <word start="595" end="604" id="s.3.w.41">practice,</word>
+      <word start="605" end="608" id="s.3.w.42">the</word>
+      <word start="609" end="615" id="s.3.w.43">better</word>
+      <word start="616" end="618" id="s.3.w.44">we</word>
+      <word start="619" end="624" id="s.3.w.45">feel.</word>
+      <word start="625" end="638" id="s.3.w.46">Additionally,</word>
+      <word start="639" end="644" id="s.3.w.47">there</word>
+      <word start="645" end="647" id="s.3.w.48">is</word>
+      <word start="648" end="649" id="s.3.w.49">a</word>
+      <word start="650" end="654" id="s.3.w.50">fact</word>
+      <word start="655" end="659" id="s.3.w.51">that</word>
+      <word start="660" end="663" id="s.3.w.52">one</word>
+      <word start="664" end="667" id="s.3.w.53">can</word>
+      <word start="668" end="675" id="s.3.w.54">improve</word>
+      <word start="676" end="682" id="s.3.w.55">health</word>
+      <word start="683" end="693" id="s.3.w.56">conditions</word>
+      <word start="694" end="698" id="s.3.w.57">with</word>
+      <word start="699" end="707" id="s.3.w.58">everyday</word>
+      <word start="708" end="716" id="s.3.w.59">physical</word>
+      <word start="717" end="726" id="s.3.w.60">activity:</word>
+      <word start="727" end="737" id="s.3.w.61">gradually,</word>
+      <word start="738" end="742" id="s.3.w.62">step</word>
+      <word start="743" end="745" id="s.3.w.63">by</word>
+      <word start="746" end="750" id="s.3.w.64">step</word>
+      <word start="751" end="753" id="s.3.w.65">we</word>
+      <word start="754" end="760" id="s.3.w.66">change</word>
+      <word start="761" end="769" id="s.3.w.67">physical</word>
+      <word start="770" end="779" id="s.3.w.68">condition</word>
+      <word start="780" end="782" id="s.3.w.69">to</word>
+      <word start="783" end="790" id="s.3.w.70">better.</word>
+      <word start="791" end="794" id="s.3.w.71">So,</word>
+      <word start="795" end="797" id="s.3.w.72">if</word>
+      <word start="798" end="801" id="s.3.w.73">the</word>
+      <word start="802" end="808" id="s.3.w.74">entire</word>
+      <word start="809" end="816" id="s.3.w.75">nation,</word>
+      <word start="817" end="821" id="s.3.w.76">from</word>
+      <word start="822" end="827" id="s.3.w.77">their</word>
+      <word start="828" end="834" id="s.3.w.78">school</word>
+      <word start="835" end="839" id="s.3.w.79">ages</word>
+      <word start="840" end="845" id="s.3.w.80">begin</word>
+      <word start="846" end="851" id="s.3.w.81">going</word>
+      <word start="852" end="855" id="s.3.w.82">for</word>
+      <word start="856" end="862" id="s.3.w.83">sports</word>
+      <word start="863" end="866" id="s.3.w.84">and</word>
+      <word start="867" end="870" id="s.3.w.85">try</word>
+      <word start="871" end="876" id="s.3.w.86">doing</word>
+      <word start="877" end="881" id="s.3.w.87">that</word>
+      <word start="882" end="891" id="s.3.w.88">everyday,</word>
+      <word start="892" end="902" id="s.3.w.89">eventually</word>
+      <word start="903" end="905" id="s.3.w.90">it</word>
+      <word start="906" end="909" id="s.3.w.91">may</word>
+      <word start="910" end="914" id="s.3.w.92">help</word>
+      <word start="915" end="917" id="s.3.w.93">to</word>
+      <word start="918" end="923" id="s.3.w.94">build</word>
+      <word start="924" end="931" id="s.3.w.95">healthy</word>
+      <word start="932" end="939" id="s.3.w.96">nation.</word>
+    </sentence>
+    <sentence id="s.4" start="940" end="1449">
+      <word start="940" end="948" id="s.4.w.0">Besides,</word>
+      <word start="949" end="953" id="s.4.w.1">when</word>
+      <word start="954" end="956" id="s.4.w.2">we</word>
+      <word start="957" end="965" id="s.4.w.3">practice</word>
+      <word start="966" end="974" id="s.4.w.4">outdoors</word>
+      <word start="975" end="978" id="s.4.w.5">and</word>
+      <word start="979" end="986" id="s.4.w.6">indoors</word>
+      <word start="987" end="994" id="s.4.w.7">sports,</word>
+      <word start="995" end="999" id="s.4.w.8">many</word>
+      <word start="1000" end="1007" id="s.4.w.9">aspects</word>
+      <word start="1008" end="1011" id="s.4.w.10">are</word>
+      <word start="1012" end="1019" id="s.4.w.11">getting</word>
+      <word start="1020" end="1028" id="s.4.w.12">clearer.</word>
+      <word start="1029" end="1032" id="s.4.w.13">For</word>
+      <word start="1033" end="1041" id="s.4.w.14">example,</word>
+      <word start="1042" end="1046" id="s.4.w.15">when</word>
+      <word start="1047" end="1048" id="s.4.w.16">a</word>
+      <word start="1049" end="1055" id="s.4.w.17">person</word>
+      <word start="1056" end="1060" id="s.4.w.18">goes</word>
+      <word start="1061" end="1068" id="s.4.w.19">jogging</word>
+      <word start="1069" end="1078" id="s.4.w.20">everyday,</word>
+      <word start="1079" end="1089" id="s.4.w.21">eventually</word>
+      <word start="1090" end="1092" id="s.4.w.22">he</word>
+      <word start="1093" end="1096" id="s.4.w.23">can</word>
+      <word start="1097" end="1107" id="s.4.w.24">understand</word>
+      <word start="1108" end="1111" id="s.4.w.25">his</word>
+      <word start="1112" end="1115" id="s.4.w.26">own</word>
+      <word start="1116" end="1120" id="s.4.w.27">body</word>
+      <word start="1121" end="1128" id="s.4.w.28">through</word>
+      <word start="1129" end="1135" id="s.4.w.29">direct</word>
+      <word start="1136" end="1148" id="s.4.w.30">observation.</word>
+      <word start="1149" end="1155" id="s.4.w.31">Alike,</word>
+      <word start="1156" end="1159" id="s.4.w.32">the</word>
+      <word start="1160" end="1166" id="s.4.w.33">school</word>
+      <word start="1167" end="1177" id="s.4.w.34">basketball</word>
+      <word start="1178" end="1182" id="s.4.w.35">team</word>
+      <word start="1183" end="1188" id="s.4.w.36">gains</word>
+      <word start="1189" end="1193" id="s.4.w.37">more</word>
+      <word start="1194" end="1203" id="s.4.w.38">knowledge</word>
+      <word start="1204" end="1206" id="s.4.w.39">on</word>
+      <word start="1207" end="1210" id="s.4.w.40">how</word>
+      <word start="1211" end="1213" id="s.4.w.41">to</word>
+      <word start="1214" end="1221" id="s.4.w.42">succeed</word>
+      <word start="1222" end="1224" id="s.4.w.43">in</word>
+      <word start="1225" end="1229" id="s.4.w.44">some</word>
+      <word start="1230" end="1240" id="s.4.w.45">particular</word>
+      <word start="1241" end="1245" id="s.4.w.46">kind</word>
+      <word start="1246" end="1248" id="s.4.w.47">of</word>
+      <word start="1249" end="1257" id="s.4.w.48">throwing</word>
+      <word start="1258" end="1261" id="s.4.w.49">the</word>
+      <word start="1262" end="1266" id="s.4.w.50">ball</word>
+      <word start="1267" end="1271" id="s.4.w.51">into</word>
+      <word start="1272" end="1276" id="s.4.w.52">hoot</word>
+      <word start="1277" end="1287" id="s.4.w.53">practicing</word>
+      <word start="1288" end="1294" id="s.4.w.54">rather</word>
+      <word start="1295" end="1299" id="s.4.w.55">than</word>
+      <word start="1300" end="1308" id="s.4.w.56">learning</word>
+      <word start="1309" end="1323" id="s.4.w.57">theoretically.</word>
+      <word start="1324" end="1336" id="s.4.w.58">Furthermore,</word>
+      <word start="1337" end="1343" id="s.4.w.59">almost</word>
+      <word start="1344" end="1347" id="s.4.w.60">all</word>
+      <word start="1348" end="1355" id="s.4.w.61">natural</word>
+      <word start="1356" end="1363" id="s.4.w.62">science</word>
+      <word start="1364" end="1375" id="s.4.w.63">discoveries</word>
+      <word start="1376" end="1380" id="s.4.w.64">were</word>
+      <word start="1381" end="1385" id="s.4.w.65">made</word>
+      <word start="1386" end="1388" id="s.4.w.66">by</word>
+      <word start="1389" end="1395" id="s.4.w.67">direct</word>
+      <word start="1396" end="1408" id="s.4.w.68">observation,</word>
+      <word start="1409" end="1414" id="s.4.w.69">which</word>
+      <word start="1415" end="1417" id="s.4.w.70">is</word>
+      <word start="1418" end="1419" id="s.4.w.71">a</word>
+      <word start="1420" end="1424" id="s.4.w.72">part</word>
+      <word start="1425" end="1427" id="s.4.w.73">of</word>
+      <word start="1428" end="1436" id="s.4.w.74">physical</word>
+      <word start="1437" end="1447" id="s.4.w.75">education.</word>
+    </sentence>
+    <sentence id="s.5" start="1449" end="2067">
+      <word start="1449" end="1454" id="s.5.w.0">Last,</word>
+      <word start="1455" end="1458" id="s.5.w.1">but</word>
+      <word start="1459" end="1462" id="s.5.w.2">not</word>
+      <word start="1463" end="1469" id="s.5.w.3">least,</word>
+      <word start="1470" end="1479" id="s.5.w.4">financial</word>
+      <word start="1480" end="1494" id="s.5.w.5">sustainability</word>
+      <word start="1495" end="1497" id="s.5.w.6">of</word>
+      <word start="1498" end="1499" id="s.5.w.7">a</word>
+      <word start="1500" end="1506" id="s.5.w.8">region</word>
+      <word start="1507" end="1513" id="s.5.w.9">mostly</word>
+      <word start="1514" end="1521" id="s.5.w.10">depends</word>
+      <word start="1522" end="1524" id="s.5.w.11">on</word>
+      <word start="1525" end="1528" id="s.5.w.12">how</word>
+      <word start="1529" end="1536" id="s.5.w.13">healthy</word>
+      <word start="1537" end="1540" id="s.5.w.14">the</word>
+      <word start="1541" end="1551" id="s.5.w.15">population</word>
+      <word start="1552" end="1555" id="s.5.w.16">is.</word>
+      <word start="1556" end="1559" id="s.5.w.17">For</word>
+      <word start="1560" end="1569" id="s.5.w.18">instance,</word>
+      <word start="1570" end="1573" id="s.5.w.19">the</word>
+      <word start="1574" end="1579" id="s.5.w.20">money</word>
+      <word start="1580" end="1588" id="s.5.w.21">invested</word>
+      <word start="1589" end="1593" id="s.5.w.22">into</word>
+      <word start="1594" end="1602" id="s.5.w.23">physical</word>
+      <word start="1603" end="1612" id="s.5.w.24">education</word>
+      <word start="1613" end="1620" id="s.5.w.25">program</word>
+      <word start="1621" end="1624" id="s.5.w.26">can</word>
+      <word start="1625" end="1629" id="s.5.w.27">save</word>
+      <word start="1630" end="1641" id="s.5.w.28">allocations</word>
+      <word start="1642" end="1646" id="s.5.w.29">into</word>
+      <word start="1647" end="1658" id="s.5.w.30">healthcare,</word>
+      <word start="1659" end="1664" id="s.5.w.31">since</word>
+      <word start="1665" end="1668" id="s.5.w.32">the</word>
+      <word start="1669" end="1675" id="s.5.w.33">nation</word>
+      <word start="1676" end="1678" id="s.5.w.34">is</word>
+      <word start="1679" end="1692" id="s.5.w.35">comparatively</word>
+      <word start="1693" end="1701" id="s.5.w.36">healthy.</word>
+      <word start="1702" end="1707" id="s.5.w.37">Along</word>
+      <word start="1708" end="1712" id="s.5.w.38">with</word>
+      <word start="1713" end="1718" id="s.5.w.39">that,</word>
+      <word start="1719" end="1729" id="s.5.w.40">physically</word>
+      <word start="1730" end="1737" id="s.5.w.41">healthy</word>
+      <word start="1738" end="1744" id="s.5.w.42">people</word>
+      <word start="1745" end="1748" id="s.5.w.43">can</word>
+      <word start="1749" end="1759" id="s.5.w.44">contribute</word>
+      <word start="1760" end="1764" id="s.5.w.45">more</word>
+      <word start="1765" end="1769" id="s.5.w.46">both</word>
+      <word start="1770" end="1774" id="s.5.w.47">into</word>
+      <word start="1775" end="1785" id="s.5.w.48">economical</word>
+      <word start="1786" end="1789" id="s.5.w.49">and</word>
+      <word start="1790" end="1796" id="s.5.w.50">social</word>
+      <word start="1797" end="1809" id="s.5.w.51">development.</word>
+      <word start="1810" end="1812" id="s.5.w.52">As</word>
+      <word start="1813" end="1814" id="s.5.w.53">a</word>
+      <word start="1815" end="1821" id="s.5.w.54">matter</word>
+      <word start="1822" end="1824" id="s.5.w.55">of</word>
+      <word start="1825" end="1830" id="s.5.w.56">fact,</word>
+      <word start="1831" end="1834" id="s.5.w.57">the</word>
+      <word start="1835" end="1841" id="s.5.w.58">better</word>
+      <word start="1842" end="1843" id="s.5.w.59">a</word>
+      <word start="1844" end="1850" id="s.5.w.60">person</word>
+      <word start="1851" end="1857" id="s.5.w.61">feels,</word>
+      <word start="1858" end="1861" id="s.5.w.62">the</word>
+      <word start="1862" end="1868" id="s.5.w.63">better</word>
+      <word start="1869" end="1872" id="s.5.w.64">his</word>
+      <word start="1873" end="1878" id="s.5.w.65">brain</word>
+      <word start="1879" end="1885" id="s.5.w.66">works.</word>
+      <word start="1886" end="1896" id="s.5.w.67">Therefore,</word>
+      <word start="1897" end="1904" id="s.5.w.68">putting</word>
+      <word start="1905" end="1913" id="s.5.w.69">physical</word>
+      <word start="1914" end="1924" id="s.5.w.70">activities</word>
+      <word start="1925" end="1927" id="s.5.w.71">in</word>
+      <word start="1928" end="1933" id="s.5.w.72">early</word>
+      <word start="1934" end="1939" id="s.5.w.73">steps</word>
+      <word start="1940" end="1942" id="s.5.w.74">of</word>
+      <word start="1943" end="1948" id="s.5.w.75">human</word>
+      <word start="1949" end="1960" id="s.5.w.76">development</word>
+      <word start="1961" end="1966" id="s.5.w.77">would</word>
+      <word start="1967" end="1974" id="s.5.w.78">finally</word>
+      <word start="1975" end="1979" id="s.5.w.79">lead</word>
+      <word start="1980" end="1982" id="s.5.w.80">to</word>
+      <word start="1983" end="1991" id="s.5.w.81">mentally</word>
+      <word start="1992" end="1999" id="s.5.w.82">healthy</word>
+      <word start="2000" end="2008" id="s.5.w.83">society.</word>
+      <word start="2009" end="2011" id="s.5.w.84">As</word>
+      <word start="2012" end="2017" id="s.5.w.85">hence</word>
+      <word start="2018" end="2020" id="s.5.w.86">it</word>
+      <word start="2021" end="2025" id="s.5.w.87">ends</word>
+      <word start="2026" end="2028" id="s.5.w.88">up</word>
+      <word start="2029" end="2033" id="s.5.w.89">with</word>
+      <word start="2034" end="2045" id="s.5.w.90">financially</word>
+      <word start="2046" end="2057" id="s.5.w.91">competitive</word>
+      <word start="2058" end="2066" id="s.5.w.92">country.</word>
+    </sentence>
+    <sentence id="s.6" start="2067" end="2241">
+      <word start="2067" end="2069" id="s.6.w.0">In</word>
+      <word start="2070" end="2073" id="s.6.w.1">the</word>
+      <word start="2074" end="2085" id="s.6.w.2">conclusion,</word>
+      <word start="2086" end="2087" id="s.6.w.3">I</word>
+      <word start="2088" end="2093" id="s.6.w.4">would</word>
+      <word start="2094" end="2098" id="s.6.w.5">like</word>
+      <word start="2099" end="2101" id="s.6.w.6">to</word>
+      <word start="2102" end="2105" id="s.6.w.7">say</word>
+      <word start="2106" end="2110" id="s.6.w.8">that</word>
+      <word start="2111" end="2114" id="s.6.w.9">the</word>
+      <word start="2115" end="2119" id="s.6.w.10">more</word>
+      <word start="2120" end="2129" id="s.6.w.11">attention</word>
+      <word start="2130" end="2132" id="s.6.w.12">is</word>
+      <word start="2133" end="2142" id="s.6.w.13">withdrawn</word>
+      <word start="2143" end="2145" id="s.6.w.14">to</word>
+      <word start="2146" end="2147" id="s.6.w.15">a</word>
+      <word start="2148" end="2155" id="s.6.w.16">problem</word>
+      <word start="2156" end="2158" id="s.6.w.17">of</word>
+      <word start="2159" end="2167" id="s.6.w.18">physical</word>
+      <word start="2168" end="2178" id="s.6.w.19">education,</word>
+      <word start="2179" end="2182" id="s.6.w.20">the</word>
+      <word start="2183" end="2187" id="s.6.w.21">more</word>
+      <word start="2188" end="2197" id="s.6.w.22">influence</word>
+      <word start="2198" end="2200" id="s.6.w.23">we</word>
+      <word start="2201" end="2204" id="s.6.w.24">can</word>
+      <word start="2205" end="2208" id="s.6.w.25">get</word>
+      <word start="2209" end="2211" id="s.6.w.26">on</word>
+      <word start="2212" end="2220" id="s.6.w.27">academic</word>
+      <word start="2221" end="2228" id="s.6.w.28">success</word>
+      <word start="2229" end="2231" id="s.6.w.29">of</word>
+      <word start="2232" end="2241" id="s.6.w.30">students.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann1" words="s.2.w.21 s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28" repr="the physical education part should not be outweighed" spans="147|199" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.21 s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28" repr="the physical education part should not be outweighed" spans="147|199" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.21 s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28" repr="the physical education part should not be outweighed" spans="147|199" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.21 s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28" repr="the physical education part should not be outweighed" spans="147|199" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.21 s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28" repr="the physical education part should not be outweighed" spans="147|199" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.21 s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28" repr="the physical education part should not be outweighed" spans="147|199" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.21 s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28" repr="the physical education part should not be outweighed" spans="147|199" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.21 s.2.w.22 s.2.w.23 s.2.w.24 s.2.w.25 s.2.w.26 s.2.w.27 s.2.w.28" repr="the physical education part should not be outweighed" spans="147|199" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann2" words="s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43 s.2.w.44 s.2.w.45 s.2.w.46 s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50" repr="Physical exercises help to create healthy nation, assist to learning through direct observation and finally aid to financial development of a country" spans="201|350" Claim="" Stance="For"/>
+    <annotation id="ann5" words="s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="healthy body is basis for healthy soul" spans="446|484" Premise=""/>
+    <annotation id="ann5" words="s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="healthy body is basis for healthy soul" spans="446|484" Premise=""/>
+    <annotation id="ann5" words="s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="healthy body is basis for healthy soul" spans="446|484" Premise=""/>
+    <annotation id="ann5" words="s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="healthy body is basis for healthy soul" spans="446|484" Premise=""/>
+    <annotation id="ann5" words="s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="healthy body is basis for healthy soul" spans="446|484" Premise=""/>
+    <annotation id="ann5" words="s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="healthy body is basis for healthy soul" spans="446|484" Premise=""/>
+    <annotation id="ann5" words="s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22" repr="healthy body is basis for healthy soul" spans="446|484" Premise=""/>
+    <annotation id="ann6" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37" repr="There is a direct linkage between people's health and the frequency of doing physical exercises" spans="486|581" Premise=""/>
+    <annotation id="ann6" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37" repr="There is a direct linkage between people's health and the frequency of doing physical exercises" spans="486|581" Premise=""/>
+    <annotation id="ann6" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37" repr="There is a direct linkage between people's health and the frequency of doing physical exercises" spans="486|581" Premise=""/>
+    <annotation id="ann6" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37" repr="There is a direct linkage between people's health and the frequency of doing physical exercises" spans="486|581" Premise=""/>
+    <annotation id="ann6" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37" repr="There is a direct linkage between people's health and the frequency of doing physical exercises" spans="486|581" Premise=""/>
+    <annotation id="ann6" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37" repr="There is a direct linkage between people's health and the frequency of doing physical exercises" spans="486|581" Premise=""/>
+    <annotation id="ann6" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37" repr="There is a direct linkage between people's health and the frequency of doing physical exercises" spans="486|581" Premise=""/>
+    <annotation id="ann6" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37" repr="There is a direct linkage between people's health and the frequency of doing physical exercises" spans="486|581" Premise=""/>
+    <annotation id="ann6" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37" repr="There is a direct linkage between people's health and the frequency of doing physical exercises" spans="486|581" Premise=""/>
+    <annotation id="ann6" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37" repr="There is a direct linkage between people's health and the frequency of doing physical exercises" spans="486|581" Premise=""/>
+    <annotation id="ann6" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37" repr="There is a direct linkage between people's health and the frequency of doing physical exercises" spans="486|581" Premise=""/>
+    <annotation id="ann6" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37" repr="There is a direct linkage between people's health and the frequency of doing physical exercises" spans="486|581" Premise=""/>
+    <annotation id="ann6" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37" repr="There is a direct linkage between people's health and the frequency of doing physical exercises" spans="486|581" Premise=""/>
+    <annotation id="ann6" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37" repr="There is a direct linkage between people's health and the frequency of doing physical exercises" spans="486|581" Premise=""/>
+    <annotation id="ann6" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37" repr="There is a direct linkage between people's health and the frequency of doing physical exercises" spans="486|581" Premise=""/>
+    <annotation id="ann7" words="s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="The more we practice, the better we feel" spans="583|623" Premise=""/>
+    <annotation id="ann7" words="s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="The more we practice, the better we feel" spans="583|623" Premise=""/>
+    <annotation id="ann7" words="s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="The more we practice, the better we feel" spans="583|623" Premise=""/>
+    <annotation id="ann7" words="s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="The more we practice, the better we feel" spans="583|623" Premise=""/>
+    <annotation id="ann7" words="s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="The more we practice, the better we feel" spans="583|623" Premise=""/>
+    <annotation id="ann7" words="s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="The more we practice, the better we feel" spans="583|623" Premise=""/>
+    <annotation id="ann7" words="s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="The more we practice, the better we feel" spans="583|623" Premise=""/>
+    <annotation id="ann7" words="s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45" repr="The more we practice, the better we feel" spans="583|623" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann8" words="s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70" repr="there is a fact that one can improve health conditions with everyday physical activity: gradually, step by step we change physical condition to better" spans="639|789" Premise=""/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann4" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83 s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="if the entire nation, from their school ages begin going for sports and try doing that everyday, eventually it may help to build healthy nation" spans="795|938" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="when we practice outdoors and indoors sports, many aspects are getting clearer" spans="949|1027" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="when we practice outdoors and indoors sports, many aspects are getting clearer" spans="949|1027" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="when we practice outdoors and indoors sports, many aspects are getting clearer" spans="949|1027" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="when we practice outdoors and indoors sports, many aspects are getting clearer" spans="949|1027" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="when we practice outdoors and indoors sports, many aspects are getting clearer" spans="949|1027" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="when we practice outdoors and indoors sports, many aspects are getting clearer" spans="949|1027" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="when we practice outdoors and indoors sports, many aspects are getting clearer" spans="949|1027" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="when we practice outdoors and indoors sports, many aspects are getting clearer" spans="949|1027" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="when we practice outdoors and indoors sports, many aspects are getting clearer" spans="949|1027" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="when we practice outdoors and indoors sports, many aspects are getting clearer" spans="949|1027" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="when we practice outdoors and indoors sports, many aspects are getting clearer" spans="949|1027" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12" repr="when we practice outdoors and indoors sports, many aspects are getting clearer" spans="949|1027" Claim="" Stance="For" link.supports="ann10 ann11 ann12"/>
+    <annotation id="ann10" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="when a person goes jogging everyday, eventually he can understand his own body through direct observation" spans="1042|1147" Premise=""/>
+    <annotation id="ann10" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="when a person goes jogging everyday, eventually he can understand his own body through direct observation" spans="1042|1147" Premise=""/>
+    <annotation id="ann10" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="when a person goes jogging everyday, eventually he can understand his own body through direct observation" spans="1042|1147" Premise=""/>
+    <annotation id="ann10" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="when a person goes jogging everyday, eventually he can understand his own body through direct observation" spans="1042|1147" Premise=""/>
+    <annotation id="ann10" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="when a person goes jogging everyday, eventually he can understand his own body through direct observation" spans="1042|1147" Premise=""/>
+    <annotation id="ann10" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="when a person goes jogging everyday, eventually he can understand his own body through direct observation" spans="1042|1147" Premise=""/>
+    <annotation id="ann10" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="when a person goes jogging everyday, eventually he can understand his own body through direct observation" spans="1042|1147" Premise=""/>
+    <annotation id="ann10" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="when a person goes jogging everyday, eventually he can understand his own body through direct observation" spans="1042|1147" Premise=""/>
+    <annotation id="ann10" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="when a person goes jogging everyday, eventually he can understand his own body through direct observation" spans="1042|1147" Premise=""/>
+    <annotation id="ann10" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="when a person goes jogging everyday, eventually he can understand his own body through direct observation" spans="1042|1147" Premise=""/>
+    <annotation id="ann10" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="when a person goes jogging everyday, eventually he can understand his own body through direct observation" spans="1042|1147" Premise=""/>
+    <annotation id="ann10" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="when a person goes jogging everyday, eventually he can understand his own body through direct observation" spans="1042|1147" Premise=""/>
+    <annotation id="ann10" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="when a person goes jogging everyday, eventually he can understand his own body through direct observation" spans="1042|1147" Premise=""/>
+    <annotation id="ann10" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="when a person goes jogging everyday, eventually he can understand his own body through direct observation" spans="1042|1147" Premise=""/>
+    <annotation id="ann10" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="when a person goes jogging everyday, eventually he can understand his own body through direct observation" spans="1042|1147" Premise=""/>
+    <annotation id="ann10" words="s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30" repr="when a person goes jogging everyday, eventually he can understand his own body through direct observation" spans="1042|1147" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann11" words="s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57" repr="the school basketball team gains more knowledge on how to succeed in some particular kind of throwing the ball into hoot practicing rather than learning theoretically" spans="1156|1322" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann12" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="almost all natural science discoveries were made by direct observation, which is a part of physical education" spans="1337|1446" Premise=""/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16" repr="financial sustainability of a region mostly depends on how healthy the population is" spans="1470|1554" Claim="" Stance="For" link.supports="ann14"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16" repr="financial sustainability of a region mostly depends on how healthy the population is" spans="1470|1554" Claim="" Stance="For" link.supports="ann14"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16" repr="financial sustainability of a region mostly depends on how healthy the population is" spans="1470|1554" Claim="" Stance="For" link.supports="ann14"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16" repr="financial sustainability of a region mostly depends on how healthy the population is" spans="1470|1554" Claim="" Stance="For" link.supports="ann14"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16" repr="financial sustainability of a region mostly depends on how healthy the population is" spans="1470|1554" Claim="" Stance="For" link.supports="ann14"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16" repr="financial sustainability of a region mostly depends on how healthy the population is" spans="1470|1554" Claim="" Stance="For" link.supports="ann14"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16" repr="financial sustainability of a region mostly depends on how healthy the population is" spans="1470|1554" Claim="" Stance="For" link.supports="ann14"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16" repr="financial sustainability of a region mostly depends on how healthy the population is" spans="1470|1554" Claim="" Stance="For" link.supports="ann14"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16" repr="financial sustainability of a region mostly depends on how healthy the population is" spans="1470|1554" Claim="" Stance="For" link.supports="ann14"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16" repr="financial sustainability of a region mostly depends on how healthy the population is" spans="1470|1554" Claim="" Stance="For" link.supports="ann14"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16" repr="financial sustainability of a region mostly depends on how healthy the population is" spans="1470|1554" Claim="" Stance="For" link.supports="ann14"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16" repr="financial sustainability of a region mostly depends on how healthy the population is" spans="1470|1554" Claim="" Stance="For" link.supports="ann14"/>
+    <annotation id="ann13" words="s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16" repr="financial sustainability of a region mostly depends on how healthy the population is" spans="1470|1554" Claim="" Stance="For" link.supports="ann14"/>
+    <annotation id="ann14" words="s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="the money invested into physical education program can save allocations into healthcare" spans="1570|1657" Premise="" link.supports="ann15"/>
+    <annotation id="ann14" words="s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="the money invested into physical education program can save allocations into healthcare" spans="1570|1657" Premise="" link.supports="ann15"/>
+    <annotation id="ann14" words="s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="the money invested into physical education program can save allocations into healthcare" spans="1570|1657" Premise="" link.supports="ann15"/>
+    <annotation id="ann14" words="s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="the money invested into physical education program can save allocations into healthcare" spans="1570|1657" Premise="" link.supports="ann15"/>
+    <annotation id="ann14" words="s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="the money invested into physical education program can save allocations into healthcare" spans="1570|1657" Premise="" link.supports="ann15"/>
+    <annotation id="ann14" words="s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="the money invested into physical education program can save allocations into healthcare" spans="1570|1657" Premise="" link.supports="ann15"/>
+    <annotation id="ann14" words="s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="the money invested into physical education program can save allocations into healthcare" spans="1570|1657" Premise="" link.supports="ann15"/>
+    <annotation id="ann14" words="s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="the money invested into physical education program can save allocations into healthcare" spans="1570|1657" Premise="" link.supports="ann15"/>
+    <annotation id="ann14" words="s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="the money invested into physical education program can save allocations into healthcare" spans="1570|1657" Premise="" link.supports="ann15"/>
+    <annotation id="ann14" words="s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="the money invested into physical education program can save allocations into healthcare" spans="1570|1657" Premise="" link.supports="ann15"/>
+    <annotation id="ann14" words="s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="the money invested into physical education program can save allocations into healthcare" spans="1570|1657" Premise="" link.supports="ann15"/>
+    <annotation id="ann14" words="s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30" repr="the money invested into physical education program can save allocations into healthcare" spans="1570|1657" Premise="" link.supports="ann15"/>
+    <annotation id="ann15" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="the nation is comparatively healthy" spans="1665|1700" Premise=""/>
+    <annotation id="ann15" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="the nation is comparatively healthy" spans="1665|1700" Premise=""/>
+    <annotation id="ann15" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="the nation is comparatively healthy" spans="1665|1700" Premise=""/>
+    <annotation id="ann15" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="the nation is comparatively healthy" spans="1665|1700" Premise=""/>
+    <annotation id="ann15" words="s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="the nation is comparatively healthy" spans="1665|1700" Premise=""/>
+    <annotation id="ann16" words="s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="physically healthy people can contribute more both into economical and social development" spans="1719|1808" Premise=""/>
+    <annotation id="ann16" words="s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="physically healthy people can contribute more both into economical and social development" spans="1719|1808" Premise=""/>
+    <annotation id="ann16" words="s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="physically healthy people can contribute more both into economical and social development" spans="1719|1808" Premise=""/>
+    <annotation id="ann16" words="s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="physically healthy people can contribute more both into economical and social development" spans="1719|1808" Premise=""/>
+    <annotation id="ann16" words="s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="physically healthy people can contribute more both into economical and social development" spans="1719|1808" Premise=""/>
+    <annotation id="ann16" words="s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="physically healthy people can contribute more both into economical and social development" spans="1719|1808" Premise=""/>
+    <annotation id="ann16" words="s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="physically healthy people can contribute more both into economical and social development" spans="1719|1808" Premise=""/>
+    <annotation id="ann16" words="s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="physically healthy people can contribute more both into economical and social development" spans="1719|1808" Premise=""/>
+    <annotation id="ann16" words="s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="physically healthy people can contribute more both into economical and social development" spans="1719|1808" Premise=""/>
+    <annotation id="ann16" words="s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="physically healthy people can contribute more both into economical and social development" spans="1719|1808" Premise=""/>
+    <annotation id="ann16" words="s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="physically healthy people can contribute more both into economical and social development" spans="1719|1808" Premise=""/>
+    <annotation id="ann16" words="s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51" repr="physically healthy people can contribute more both into economical and social development" spans="1719|1808" Premise=""/>
+    <annotation id="ann17" words="s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="the better a person feels, the better his brain works" spans="1831|1884" Premise=""/>
+    <annotation id="ann17" words="s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="the better a person feels, the better his brain works" spans="1831|1884" Premise=""/>
+    <annotation id="ann17" words="s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="the better a person feels, the better his brain works" spans="1831|1884" Premise=""/>
+    <annotation id="ann17" words="s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="the better a person feels, the better his brain works" spans="1831|1884" Premise=""/>
+    <annotation id="ann17" words="s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="the better a person feels, the better his brain works" spans="1831|1884" Premise=""/>
+    <annotation id="ann17" words="s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="the better a person feels, the better his brain works" spans="1831|1884" Premise=""/>
+    <annotation id="ann17" words="s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="the better a person feels, the better his brain works" spans="1831|1884" Premise=""/>
+    <annotation id="ann17" words="s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="the better a person feels, the better his brain works" spans="1831|1884" Premise=""/>
+    <annotation id="ann17" words="s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="the better a person feels, the better his brain works" spans="1831|1884" Premise=""/>
+    <annotation id="ann17" words="s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="the better a person feels, the better his brain works" spans="1831|1884" Premise=""/>
+    <annotation id="ann18" words="s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83" repr="putting physical activities in early steps of human development would finally lead to mentally healthy society" spans="1897|2007" Claim="" Stance="For" link.supports="ann17 ann16 ann19"/>
+    <annotation id="ann18" words="s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83" repr="putting physical activities in early steps of human development would finally lead to mentally healthy society" spans="1897|2007" Claim="" Stance="For" link.supports="ann17 ann16 ann19"/>
+    <annotation id="ann18" words="s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83" repr="putting physical activities in early steps of human development would finally lead to mentally healthy society" spans="1897|2007" Claim="" Stance="For" link.supports="ann17 ann16 ann19"/>
+    <annotation id="ann18" words="s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83" repr="putting physical activities in early steps of human development would finally lead to mentally healthy society" spans="1897|2007" Claim="" Stance="For" link.supports="ann17 ann16 ann19"/>
+    <annotation id="ann18" words="s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83" repr="putting physical activities in early steps of human development would finally lead to mentally healthy society" spans="1897|2007" Claim="" Stance="For" link.supports="ann17 ann16 ann19"/>
+    <annotation id="ann18" words="s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83" repr="putting physical activities in early steps of human development would finally lead to mentally healthy society" spans="1897|2007" Claim="" Stance="For" link.supports="ann17 ann16 ann19"/>
+    <annotation id="ann18" words="s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83" repr="putting physical activities in early steps of human development would finally lead to mentally healthy society" spans="1897|2007" Claim="" Stance="For" link.supports="ann17 ann16 ann19"/>
+    <annotation id="ann18" words="s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83" repr="putting physical activities in early steps of human development would finally lead to mentally healthy society" spans="1897|2007" Claim="" Stance="For" link.supports="ann17 ann16 ann19"/>
+    <annotation id="ann18" words="s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83" repr="putting physical activities in early steps of human development would finally lead to mentally healthy society" spans="1897|2007" Claim="" Stance="For" link.supports="ann17 ann16 ann19"/>
+    <annotation id="ann18" words="s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83" repr="putting physical activities in early steps of human development would finally lead to mentally healthy society" spans="1897|2007" Claim="" Stance="For" link.supports="ann17 ann16 ann19"/>
+    <annotation id="ann18" words="s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83" repr="putting physical activities in early steps of human development would finally lead to mentally healthy society" spans="1897|2007" Claim="" Stance="For" link.supports="ann17 ann16 ann19"/>
+    <annotation id="ann18" words="s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83" repr="putting physical activities in early steps of human development would finally lead to mentally healthy society" spans="1897|2007" Claim="" Stance="For" link.supports="ann17 ann16 ann19"/>
+    <annotation id="ann18" words="s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83" repr="putting physical activities in early steps of human development would finally lead to mentally healthy society" spans="1897|2007" Claim="" Stance="For" link.supports="ann17 ann16 ann19"/>
+    <annotation id="ann18" words="s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83" repr="putting physical activities in early steps of human development would finally lead to mentally healthy society" spans="1897|2007" Claim="" Stance="For" link.supports="ann17 ann16 ann19"/>
+    <annotation id="ann18" words="s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83" repr="putting physical activities in early steps of human development would finally lead to mentally healthy society" spans="1897|2007" Claim="" Stance="For" link.supports="ann17 ann16 ann19"/>
+    <annotation id="ann18" words="s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83" repr="putting physical activities in early steps of human development would finally lead to mentally healthy society" spans="1897|2007" Claim="" Stance="For" link.supports="ann17 ann16 ann19"/>
+    <annotation id="ann19" words="s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92" repr="it ends up with financially competitive country" spans="2018|2065" Premise=""/>
+    <annotation id="ann19" words="s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92" repr="it ends up with financially competitive country" spans="2018|2065" Premise=""/>
+    <annotation id="ann19" words="s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92" repr="it ends up with financially competitive country" spans="2018|2065" Premise=""/>
+    <annotation id="ann19" words="s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92" repr="it ends up with financially competitive country" spans="2018|2065" Premise=""/>
+    <annotation id="ann19" words="s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92" repr="it ends up with financially competitive country" spans="2018|2065" Premise=""/>
+    <annotation id="ann19" words="s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92" repr="it ends up with financially competitive country" spans="2018|2065" Premise=""/>
+    <annotation id="ann19" words="s.5.w.86 s.5.w.87 s.5.w.88 s.5.w.89 s.5.w.90 s.5.w.91 s.5.w.92" repr="it ends up with financially competitive country" spans="2018|2065" Premise=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30" repr="the more attention is withdrawn to a problem of physical education, the more influence we can get on academic success of students" spans="2111|2240" MajorClaim=""/>
+  </annotations>
+</document>

@@ -1,0 +1,454 @@
+<document source="essay124">
+  <sentences>
+    <sentence id="s.0" start="0" end="18">
+      <word start="0" end="8" id="s.0.w.0">Children</word>
+      <word start="9" end="12" id="s.0.w.1">are</word>
+      <word start="13" end="17" id="s.0.w.2">free</word>
+    </sentence>
+    <sentence id="s.1" start="18" end="19"/>
+    <sentence id="s.2" start="19" end="371">
+      <word start="19" end="22" id="s.2.w.0">You</word>
+      <word start="23" end="29" id="s.2.w.1">hardly</word>
+      <word start="30" end="34" id="s.2.w.2">ever</word>
+      <word start="35" end="38" id="s.2.w.3">can</word>
+      <word start="39" end="43" id="s.2.w.4">find</word>
+      <word start="44" end="45" id="s.2.w.5">a</word>
+      <word start="46" end="52" id="s.2.w.6">person</word>
+      <word start="53" end="56" id="s.2.w.7">who</word>
+      <word start="57" end="61" id="s.2.w.8">says</word>
+      <word start="62" end="66" id="s.2.w.9">that</word>
+      <word start="67" end="69" id="s.2.w.10">he</word>
+      <word start="70" end="72" id="s.2.w.11">or</word>
+      <word start="73" end="76" id="s.2.w.12">she</word>
+      <word start="77" end="80" id="s.2.w.13">had</word>
+      <word start="81" end="91" id="s.2.w.14">unpleasant</word>
+      <word start="92" end="102" id="s.2.w.15">childhood.</word>
+      <word start="103" end="107" id="s.2.w.16">When</word>
+      <word start="108" end="119" id="s.2.w.17">individuals</word>
+      <word start="120" end="129" id="s.2.w.18">reminisce</word>
+      <word start="130" end="135" id="s.2.w.19">their</word>
+      <word start="136" end="144" id="s.2.w.20">memories</word>
+      <word start="145" end="149" id="s.2.w.21">they</word>
+      <word start="150" end="160" id="s.2.w.22">absolutely</word>
+      <word start="161" end="166" id="s.2.w.23">infer</word>
+      <word start="167" end="169" id="s.2.w.24">to</word>
+      <word start="170" end="174" id="s.2.w.25">some</word>
+      <word start="175" end="177" id="s.2.w.26">of</word>
+      <word start="178" end="183" id="s.2.w.27">their</word>
+      <word start="184" end="193" id="s.2.w.28">childhood</word>
+      <word start="194" end="201" id="s.2.w.29">events.</word>
+      <word start="202" end="204" id="s.2.w.30">As</word>
+      <word start="205" end="209" id="s.2.w.31">much</word>
+      <word start="210" end="212" id="s.2.w.32">as</word>
+      <word start="213" end="218" id="s.2.w.33">their</word>
+      <word start="219" end="225" id="s.2.w.34">events</word>
+      <word start="226" end="231" id="s.2.w.35">might</word>
+      <word start="232" end="236" id="s.2.w.36">were</word>
+      <word start="237" end="244" id="s.2.w.37">bitter,</word>
+      <word start="245" end="247" id="s.2.w.38">in</word>
+      <word start="248" end="253" id="s.2.w.39">their</word>
+      <word start="254" end="263" id="s.2.w.40">adulthood</word>
+      <word start="264" end="268" id="s.2.w.41">they</word>
+      <word start="269" end="272" id="s.2.w.42">are</word>
+      <word start="273" end="279" id="s.2.w.43">sweet.</word>
+      <word start="280" end="282" id="s.2.w.44">In</word>
+      <word start="283" end="285" id="s.2.w.45">my</word>
+      <word start="286" end="294" id="s.2.w.46">opinion,</word>
+      <word start="295" end="304" id="s.2.w.47">childhood</word>
+      <word start="305" end="307" id="s.2.w.48">is</word>
+      <word start="308" end="318" id="s.2.w.49">definitely</word>
+      <word start="319" end="322" id="s.2.w.50">the</word>
+      <word start="323" end="331" id="s.2.w.51">happiest</word>
+      <word start="332" end="336" id="s.2.w.52">time</word>
+      <word start="337" end="339" id="s.2.w.53">of</word>
+      <word start="340" end="346" id="s.2.w.54">people</word>
+      <word start="347" end="351" id="s.2.w.55">life</word>
+      <word start="352" end="354" id="s.2.w.56">in</word>
+      <word start="355" end="358" id="s.2.w.57">two</word>
+      <word start="359" end="363" id="s.2.w.58">main</word>
+      <word start="364" end="370" id="s.2.w.59">areas.</word>
+    </sentence>
+    <sentence id="s.3" start="371" end="663">
+      <word start="371" end="373" id="s.3.w.0">In</word>
+      <word start="374" end="377" id="s.3.w.1">the</word>
+      <word start="378" end="383" id="s.3.w.2">first</word>
+      <word start="384" end="390" id="s.3.w.3">place,</word>
+      <word start="391" end="399" id="s.3.w.4">children</word>
+      <word start="400" end="403" id="s.3.w.5">are</word>
+      <word start="404" end="408" id="s.3.w.6">free</word>
+      <word start="409" end="417" id="s.3.w.7">whatever</word>
+      <word start="418" end="422" id="s.3.w.8">they</word>
+      <word start="423" end="427" id="s.3.w.9">want</word>
+      <word start="428" end="430" id="s.3.w.10">to</word>
+      <word start="431" end="434" id="s.3.w.11">do,</word>
+      <word start="435" end="439" id="s.3.w.12">they</word>
+      <word start="440" end="443" id="s.3.w.13">are</word>
+      <word start="444" end="447" id="s.3.w.14">not</word>
+      <word start="448" end="458" id="s.3.w.15">restricted</word>
+      <word start="459" end="462" id="s.3.w.16">and</word>
+      <word start="463" end="468" id="s.3.w.17">their</word>
+      <word start="469" end="479" id="s.3.w.18">limitation</word>
+      <word start="480" end="483" id="s.3.w.19">are</word>
+      <word start="484" end="490" id="s.3.w.20">really</word>
+      <word start="491" end="496" id="s.3.w.21">rare.</word>
+      <word start="497" end="504" id="s.3.w.22">Because</word>
+      <word start="505" end="509" id="s.3.w.23">they</word>
+      <word start="510" end="513" id="s.3.w.24">are</word>
+      <word start="514" end="516" id="s.3.w.25">in</word>
+      <word start="517" end="520" id="s.3.w.26">the</word>
+      <word start="521" end="524" id="s.3.w.27">age</word>
+      <word start="525" end="527" id="s.3.w.28">of</word>
+      <word start="528" end="534" id="s.3.w.29">growth</word>
+      <word start="535" end="538" id="s.3.w.30">and</word>
+      <word start="539" end="543" id="s.3.w.31">they</word>
+      <word start="544" end="547" id="s.3.w.32">are</word>
+      <word start="548" end="555" id="s.3.w.33">allowed</word>
+      <word start="556" end="564" id="s.3.w.34">whatever</word>
+      <word start="565" end="569" id="s.3.w.35">they</word>
+      <word start="570" end="574" id="s.3.w.36">want</word>
+      <word start="575" end="577" id="s.3.w.37">to</word>
+      <word start="578" end="580" id="s.3.w.38">do</word>
+      <word start="581" end="583" id="s.3.w.39">to</word>
+      <word start="584" end="594" id="s.3.w.40">experience</word>
+      <word start="595" end="598" id="s.3.w.41">new</word>
+      <word start="599" end="606" id="s.3.w.42">stuffs.</word>
+      <word start="607" end="616" id="s.3.w.43">Therefore</word>
+      <word start="617" end="622" id="s.3.w.44">there</word>
+      <word start="623" end="625" id="s.3.w.45">is</word>
+      <word start="626" end="628" id="s.3.w.46">no</word>
+      <word start="629" end="637" id="s.3.w.47">argument</word>
+      <word start="638" end="641" id="s.3.w.48">and</word>
+      <word start="642" end="652" id="s.3.w.49">punishment</word>
+      <word start="653" end="656" id="s.3.w.50">for</word>
+      <word start="657" end="662" id="s.3.w.51">them.</word>
+    </sentence>
+    <sentence id="s.4" start="663" end="1088">
+      <word start="663" end="665" id="s.4.w.0">In</word>
+      <word start="666" end="675" id="s.4.w.1">addition,</word>
+      <word start="676" end="678" id="s.4.w.2">in</word>
+      <word start="679" end="683" id="s.4.w.3">this</word>
+      <word start="684" end="687" id="s.4.w.4">age</word>
+      <word start="688" end="692" id="s.4.w.5">they</word>
+      <word start="693" end="696" id="s.4.w.6">are</word>
+      <word start="697" end="700" id="s.4.w.7">not</word>
+      <word start="701" end="709" id="s.4.w.8">expected</word>
+      <word start="710" end="712" id="s.4.w.9">to</word>
+      <word start="713" end="715" id="s.4.w.10">be</word>
+      <word start="716" end="728" id="s.4.w.11">responsible.</word>
+      <word start="729" end="734" id="s.4.w.12">Also,</word>
+      <word start="735" end="739" id="s.4.w.13">they</word>
+      <word start="740" end="742" id="s.4.w.14">do</word>
+      <word start="743" end="746" id="s.4.w.15">not</word>
+      <word start="747" end="751" id="s.4.w.16">have</word>
+      <word start="752" end="754" id="s.4.w.17">to</word>
+      <word start="755" end="762" id="s.4.w.18">educate</word>
+      <word start="763" end="766" id="s.4.w.19">and</word>
+      <word start="767" end="771" id="s.4.w.20">they</word>
+      <word start="772" end="774" id="s.4.w.21">do</word>
+      <word start="775" end="778" id="s.4.w.22">not</word>
+      <word start="779" end="783" id="s.4.w.23">have</word>
+      <word start="784" end="786" id="s.4.w.24">to</word>
+      <word start="787" end="792" id="s.4.w.25">work,</word>
+      <word start="793" end="795" id="s.4.w.26">so</word>
+      <word start="796" end="800" id="s.4.w.27">they</word>
+      <word start="801" end="805" id="s.4.w.28">have</word>
+      <word start="806" end="807" id="s.4.w.29">a</word>
+      <word start="808" end="811" id="s.4.w.30">lot</word>
+      <word start="812" end="814" id="s.4.w.31">of</word>
+      <word start="815" end="819" id="s.4.w.32">time</word>
+      <word start="820" end="822" id="s.4.w.33">in</word>
+      <word start="823" end="828" id="s.4.w.34">their</word>
+      <word start="829" end="833" id="s.4.w.35">hand</word>
+      <word start="834" end="836" id="s.4.w.36">to</word>
+      <word start="837" end="842" id="s.4.w.37">enjoy</word>
+      <word start="843" end="847" id="s.4.w.38">this</word>
+      <word start="848" end="853" id="s.4.w.39">stage</word>
+      <word start="854" end="856" id="s.4.w.40">of</word>
+      <word start="857" end="862" id="s.4.w.41">their</word>
+      <word start="863" end="868" id="s.4.w.42">life.</word>
+      <word start="869" end="871" id="s.4.w.43">As</word>
+      <word start="872" end="873" id="s.4.w.44">a</word>
+      <word start="874" end="880" id="s.4.w.45">matter</word>
+      <word start="881" end="883" id="s.4.w.46">of</word>
+      <word start="884" end="889" id="s.4.w.47">fact,</word>
+      <word start="890" end="891" id="s.4.w.48">I</word>
+      <word start="892" end="896" id="s.4.w.49">made</word>
+      <word start="897" end="898" id="s.4.w.50">a</word>
+      <word start="899" end="904" id="s.4.w.51">large</word>
+      <word start="905" end="911" id="s.4.w.52">number</word>
+      <word start="912" end="914" id="s.4.w.53">of</word>
+      <word start="915" end="922" id="s.4.w.54">friends</word>
+      <word start="923" end="925" id="s.4.w.55">in</word>
+      <word start="926" end="930" id="s.4.w.56">this</word>
+      <word start="931" end="935" id="s.4.w.57">age,</word>
+      <word start="936" end="939" id="s.4.w.58">and</word>
+      <word start="940" end="941" id="s.4.w.59">I</word>
+      <word start="942" end="948" id="s.4.w.60">almost</word>
+      <word start="949" end="957" id="s.4.w.61">traveled</word>
+      <word start="958" end="960" id="s.4.w.62">to</word>
+      <word start="961" end="964" id="s.4.w.63">all</word>
+      <word start="965" end="971" id="s.4.w.64">cities</word>
+      <word start="972" end="974" id="s.4.w.65">of</word>
+      <word start="975" end="977" id="s.4.w.66">my</word>
+      <word start="978" end="984" id="s.4.w.67">county</word>
+      <word start="985" end="989" id="s.4.w.68">when</word>
+      <word start="990" end="991" id="s.4.w.69">I</word>
+      <word start="992" end="995" id="s.4.w.70">was</word>
+      <word start="996" end="998" id="s.4.w.71">in</word>
+      <word start="999" end="1012" id="s.4.w.72">kindergarten.</word>
+      <word start="1013" end="1017" id="s.4.w.73">Also</word>
+      <word start="1018" end="1019" id="s.4.w.74">I</word>
+      <word start="1020" end="1023" id="s.4.w.75">got</word>
+      <word start="1024" end="1032" id="s.4.w.76">familiar</word>
+      <word start="1033" end="1037" id="s.4.w.77">with</word>
+      <word start="1038" end="1047" id="s.4.w.78">different</word>
+      <word start="1048" end="1052" id="s.4.w.79">kind</word>
+      <word start="1053" end="1055" id="s.4.w.80">of</word>
+      <word start="1056" end="1063" id="s.4.w.81">animals</word>
+      <word start="1064" end="1067" id="s.4.w.82">and</word>
+      <word start="1068" end="1074" id="s.4.w.83">plants</word>
+      <word start="1075" end="1077" id="s.4.w.84">in</word>
+      <word start="1078" end="1082" id="s.4.w.85">this</word>
+      <word start="1083" end="1087" id="s.4.w.86">age.</word>
+    </sentence>
+    <sentence id="s.5" start="1088" end="1360">
+      <word start="1088" end="1091" id="s.5.w.0">All</word>
+      <word start="1092" end="1094" id="s.5.w.1">in</word>
+      <word start="1095" end="1099" id="s.5.w.2">all,</word>
+      <word start="1100" end="1101" id="s.5.w.3">I</word>
+      <word start="1102" end="1107" id="s.5.w.4">would</word>
+      <word start="1108" end="1116" id="s.5.w.5">maintain</word>
+      <word start="1117" end="1121" id="s.5.w.6">that</word>
+      <word start="1122" end="1125" id="s.5.w.7">the</word>
+      <word start="1126" end="1130" id="s.5.w.8">best</word>
+      <word start="1131" end="1136" id="s.5.w.9">phase</word>
+      <word start="1137" end="1139" id="s.5.w.10">of</word>
+      <word start="1140" end="1146" id="s.5.w.11">people</word>
+      <word start="1147" end="1151" id="s.5.w.12">life</word>
+      <word start="1152" end="1154" id="s.5.w.13">is</word>
+      <word start="1155" end="1160" id="s.5.w.14">their</word>
+      <word start="1161" end="1171" id="s.5.w.15">childhood.</word>
+      <word start="1172" end="1176" id="s.5.w.16">They</word>
+      <word start="1177" end="1180" id="s.5.w.17">not</word>
+      <word start="1181" end="1185" id="s.5.w.18">only</word>
+      <word start="1186" end="1190" id="s.5.w.19">free</word>
+      <word start="1191" end="1193" id="s.5.w.20">to</word>
+      <word start="1194" end="1196" id="s.5.w.21">do</word>
+      <word start="1197" end="1205" id="s.5.w.22">whatever</word>
+      <word start="1206" end="1210" id="s.5.w.23">they</word>
+      <word start="1211" end="1215" id="s.5.w.24">want</word>
+      <word start="1216" end="1223" id="s.5.w.25">without</word>
+      <word start="1224" end="1227" id="s.5.w.26">any</word>
+      <word start="1228" end="1235" id="s.5.w.27">confine</word>
+      <word start="1236" end="1238" id="s.5.w.28">or</word>
+      <word start="1239" end="1250" id="s.5.w.29">punishment,</word>
+      <word start="1251" end="1254" id="s.5.w.30">but</word>
+      <word start="1255" end="1259" id="s.5.w.31">also</word>
+      <word start="1260" end="1264" id="s.5.w.32">they</word>
+      <word start="1265" end="1268" id="s.5.w.33">are</word>
+      <word start="1269" end="1273" id="s.5.w.34">free</word>
+      <word start="1274" end="1277" id="s.5.w.35">and</word>
+      <word start="1278" end="1282" id="s.5.w.36">have</word>
+      <word start="1283" end="1284" id="s.5.w.37">a</word>
+      <word start="1285" end="1288" id="s.5.w.38">lot</word>
+      <word start="1289" end="1291" id="s.5.w.39">of</word>
+      <word start="1292" end="1296" id="s.5.w.40">time</word>
+      <word start="1297" end="1299" id="s.5.w.41">in</word>
+      <word start="1300" end="1305" id="s.5.w.42">their</word>
+      <word start="1306" end="1311" id="s.5.w.43">hands</word>
+      <word start="1312" end="1314" id="s.5.w.44">to</word>
+      <word start="1315" end="1318" id="s.5.w.45">try</word>
+      <word start="1319" end="1322" id="s.5.w.46">and</word>
+      <word start="1323" end="1333" id="s.5.w.47">experience</word>
+      <word start="1334" end="1337" id="s.5.w.48">new</word>
+      <word start="1338" end="1344" id="s.5.w.49">things</word>
+      <word start="1345" end="1348" id="s.5.w.50">and</word>
+      <word start="1349" end="1354" id="s.5.w.51">enjoy</word>
+      <word start="1355" end="1360" id="s.5.w.52">them.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann1" words="s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59" repr="childhood is definitely the happiest time of people life in two main areas" spans="295|369" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59" repr="childhood is definitely the happiest time of people life in two main areas" spans="295|369" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59" repr="childhood is definitely the happiest time of people life in two main areas" spans="295|369" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59" repr="childhood is definitely the happiest time of people life in two main areas" spans="295|369" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59" repr="childhood is definitely the happiest time of people life in two main areas" spans="295|369" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59" repr="childhood is definitely the happiest time of people life in two main areas" spans="295|369" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59" repr="childhood is definitely the happiest time of people life in two main areas" spans="295|369" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59" repr="childhood is definitely the happiest time of people life in two main areas" spans="295|369" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59" repr="childhood is definitely the happiest time of people life in two main areas" spans="295|369" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59" repr="childhood is definitely the happiest time of people life in two main areas" spans="295|369" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59" repr="childhood is definitely the happiest time of people life in two main areas" spans="295|369" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59" repr="childhood is definitely the happiest time of people life in two main areas" spans="295|369" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.47 s.2.w.48 s.2.w.49 s.2.w.50 s.2.w.51 s.2.w.52 s.2.w.53 s.2.w.54 s.2.w.55 s.2.w.56 s.2.w.57 s.2.w.58 s.2.w.59" repr="childhood is definitely the happiest time of people life in two main areas" spans="295|369" MajorClaim=""/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann4" words="s.3.w.4 s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21" repr="children are free whatever they want to do, they are not restricted and their limitation are really rare" spans="391|495" Premise="" link.supports="ann5"/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann5" words="s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42" repr="they are in the age of growth and they are allowed whatever they want to do to experience new stuffs" spans="505|605" Premise=""/>
+    <annotation id="ann6" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="there is no argument and punishment for them" spans="617|661" Claim="" Stance="For" link.supports="ann4"/>
+    <annotation id="ann6" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="there is no argument and punishment for them" spans="617|661" Claim="" Stance="For" link.supports="ann4"/>
+    <annotation id="ann6" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="there is no argument and punishment for them" spans="617|661" Claim="" Stance="For" link.supports="ann4"/>
+    <annotation id="ann6" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="there is no argument and punishment for them" spans="617|661" Claim="" Stance="For" link.supports="ann4"/>
+    <annotation id="ann6" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="there is no argument and punishment for them" spans="617|661" Claim="" Stance="For" link.supports="ann4"/>
+    <annotation id="ann6" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="there is no argument and punishment for them" spans="617|661" Claim="" Stance="For" link.supports="ann4"/>
+    <annotation id="ann6" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="there is no argument and punishment for them" spans="617|661" Claim="" Stance="For" link.supports="ann4"/>
+    <annotation id="ann6" words="s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51" repr="there is no argument and punishment for them" spans="617|661" Claim="" Stance="For" link.supports="ann4"/>
+    <annotation id="ann11" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="in this age they are not expected to be responsible" spans="676|727" Claim="" Stance="For"/>
+    <annotation id="ann11" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="in this age they are not expected to be responsible" spans="676|727" Claim="" Stance="For"/>
+    <annotation id="ann11" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="in this age they are not expected to be responsible" spans="676|727" Claim="" Stance="For"/>
+    <annotation id="ann11" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="in this age they are not expected to be responsible" spans="676|727" Claim="" Stance="For"/>
+    <annotation id="ann11" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="in this age they are not expected to be responsible" spans="676|727" Claim="" Stance="For"/>
+    <annotation id="ann11" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="in this age they are not expected to be responsible" spans="676|727" Claim="" Stance="For"/>
+    <annotation id="ann11" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="in this age they are not expected to be responsible" spans="676|727" Claim="" Stance="For"/>
+    <annotation id="ann11" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="in this age they are not expected to be responsible" spans="676|727" Claim="" Stance="For"/>
+    <annotation id="ann11" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="in this age they are not expected to be responsible" spans="676|727" Claim="" Stance="For"/>
+    <annotation id="ann11" words="s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11" repr="in this age they are not expected to be responsible" spans="676|727" Claim="" Stance="For"/>
+    <annotation id="ann7" words="s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25" repr="they do not have to educate and they do not have to work" spans="735|791" Premise=""/>
+    <annotation id="ann7" words="s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25" repr="they do not have to educate and they do not have to work" spans="735|791" Premise=""/>
+    <annotation id="ann7" words="s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25" repr="they do not have to educate and they do not have to work" spans="735|791" Premise=""/>
+    <annotation id="ann7" words="s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25" repr="they do not have to educate and they do not have to work" spans="735|791" Premise=""/>
+    <annotation id="ann7" words="s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25" repr="they do not have to educate and they do not have to work" spans="735|791" Premise=""/>
+    <annotation id="ann7" words="s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25" repr="they do not have to educate and they do not have to work" spans="735|791" Premise=""/>
+    <annotation id="ann7" words="s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25" repr="they do not have to educate and they do not have to work" spans="735|791" Premise=""/>
+    <annotation id="ann7" words="s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25" repr="they do not have to educate and they do not have to work" spans="735|791" Premise=""/>
+    <annotation id="ann7" words="s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25" repr="they do not have to educate and they do not have to work" spans="735|791" Premise=""/>
+    <annotation id="ann7" words="s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25" repr="they do not have to educate and they do not have to work" spans="735|791" Premise=""/>
+    <annotation id="ann7" words="s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25" repr="they do not have to educate and they do not have to work" spans="735|791" Premise=""/>
+    <annotation id="ann7" words="s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25" repr="they do not have to educate and they do not have to work" spans="735|791" Premise=""/>
+    <annotation id="ann7" words="s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25" repr="they do not have to educate and they do not have to work" spans="735|791" Premise=""/>
+    <annotation id="ann8" words="s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="they have a lot of time in their hand to enjoy this stage of their life" spans="796|867" Claim="" Stance="For" link.supports="ann7 ann9 ann10"/>
+    <annotation id="ann8" words="s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="they have a lot of time in their hand to enjoy this stage of their life" spans="796|867" Claim="" Stance="For" link.supports="ann7 ann9 ann10"/>
+    <annotation id="ann8" words="s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="they have a lot of time in their hand to enjoy this stage of their life" spans="796|867" Claim="" Stance="For" link.supports="ann7 ann9 ann10"/>
+    <annotation id="ann8" words="s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="they have a lot of time in their hand to enjoy this stage of their life" spans="796|867" Claim="" Stance="For" link.supports="ann7 ann9 ann10"/>
+    <annotation id="ann8" words="s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="they have a lot of time in their hand to enjoy this stage of their life" spans="796|867" Claim="" Stance="For" link.supports="ann7 ann9 ann10"/>
+    <annotation id="ann8" words="s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="they have a lot of time in their hand to enjoy this stage of their life" spans="796|867" Claim="" Stance="For" link.supports="ann7 ann9 ann10"/>
+    <annotation id="ann8" words="s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="they have a lot of time in their hand to enjoy this stage of their life" spans="796|867" Claim="" Stance="For" link.supports="ann7 ann9 ann10"/>
+    <annotation id="ann8" words="s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="they have a lot of time in their hand to enjoy this stage of their life" spans="796|867" Claim="" Stance="For" link.supports="ann7 ann9 ann10"/>
+    <annotation id="ann8" words="s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="they have a lot of time in their hand to enjoy this stage of their life" spans="796|867" Claim="" Stance="For" link.supports="ann7 ann9 ann10"/>
+    <annotation id="ann8" words="s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="they have a lot of time in their hand to enjoy this stage of their life" spans="796|867" Claim="" Stance="For" link.supports="ann7 ann9 ann10"/>
+    <annotation id="ann8" words="s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="they have a lot of time in their hand to enjoy this stage of their life" spans="796|867" Claim="" Stance="For" link.supports="ann7 ann9 ann10"/>
+    <annotation id="ann8" words="s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="they have a lot of time in their hand to enjoy this stage of their life" spans="796|867" Claim="" Stance="For" link.supports="ann7 ann9 ann10"/>
+    <annotation id="ann8" words="s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="they have a lot of time in their hand to enjoy this stage of their life" spans="796|867" Claim="" Stance="For" link.supports="ann7 ann9 ann10"/>
+    <annotation id="ann8" words="s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="they have a lot of time in their hand to enjoy this stage of their life" spans="796|867" Claim="" Stance="For" link.supports="ann7 ann9 ann10"/>
+    <annotation id="ann8" words="s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="they have a lot of time in their hand to enjoy this stage of their life" spans="796|867" Claim="" Stance="For" link.supports="ann7 ann9 ann10"/>
+    <annotation id="ann8" words="s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42" repr="they have a lot of time in their hand to enjoy this stage of their life" spans="796|867" Claim="" Stance="For" link.supports="ann7 ann9 ann10"/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann9" words="s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72" repr="I made a large number of friends in this age, and I almost traveled to all cities of my county when I was in kindergarten" spans="890|1011" Premise=""/>
+    <annotation id="ann10" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="I got familiar with different kind of animals and plants in this age" spans="1018|1086" Premise=""/>
+    <annotation id="ann10" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="I got familiar with different kind of animals and plants in this age" spans="1018|1086" Premise=""/>
+    <annotation id="ann10" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="I got familiar with different kind of animals and plants in this age" spans="1018|1086" Premise=""/>
+    <annotation id="ann10" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="I got familiar with different kind of animals and plants in this age" spans="1018|1086" Premise=""/>
+    <annotation id="ann10" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="I got familiar with different kind of animals and plants in this age" spans="1018|1086" Premise=""/>
+    <annotation id="ann10" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="I got familiar with different kind of animals and plants in this age" spans="1018|1086" Premise=""/>
+    <annotation id="ann10" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="I got familiar with different kind of animals and plants in this age" spans="1018|1086" Premise=""/>
+    <annotation id="ann10" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="I got familiar with different kind of animals and plants in this age" spans="1018|1086" Premise=""/>
+    <annotation id="ann10" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="I got familiar with different kind of animals and plants in this age" spans="1018|1086" Premise=""/>
+    <annotation id="ann10" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="I got familiar with different kind of animals and plants in this age" spans="1018|1086" Premise=""/>
+    <annotation id="ann10" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="I got familiar with different kind of animals and plants in this age" spans="1018|1086" Premise=""/>
+    <annotation id="ann10" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="I got familiar with different kind of animals and plants in this age" spans="1018|1086" Premise=""/>
+    <annotation id="ann10" words="s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86" repr="I got familiar with different kind of animals and plants in this age" spans="1018|1086" Premise=""/>
+    <annotation id="ann2" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="the best phase of people life is their childhood" spans="1122|1170" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="the best phase of people life is their childhood" spans="1122|1170" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="the best phase of people life is their childhood" spans="1122|1170" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="the best phase of people life is their childhood" spans="1122|1170" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="the best phase of people life is their childhood" spans="1122|1170" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="the best phase of people life is their childhood" spans="1122|1170" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="the best phase of people life is their childhood" spans="1122|1170" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="the best phase of people life is their childhood" spans="1122|1170" MajorClaim=""/>
+    <annotation id="ann2" words="s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15" repr="the best phase of people life is their childhood" spans="1122|1170" MajorClaim=""/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36 s.5.w.37 s.5.w.38 s.5.w.39 s.5.w.40 s.5.w.41 s.5.w.42 s.5.w.43 s.5.w.44 s.5.w.45 s.5.w.46 s.5.w.47 s.5.w.48 s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52" repr="They not only free to do whatever they want without any confine or punishment, but also they are free and have a lot of time in their hands to try and experience new things and enjoy them" spans="1172|1359" Claim="" Stance="For"/>
+  </annotations>
+</document>

@@ -1,0 +1,780 @@
+<document source="essay143">
+  <sentences>
+    <sentence id="s.0" start="0" end="49">
+      <word start="0" end="10" id="s.0.w.0">Successful</word>
+      <word start="11" end="17" id="s.0.w.1">people</word>
+      <word start="18" end="20" id="s.0.w.2">do</word>
+      <word start="21" end="30" id="s.0.w.3">something</word>
+      <word start="31" end="34" id="s.0.w.4">new</word>
+      <word start="35" end="37" id="s.0.w.5">or</word>
+      <word start="38" end="42" id="s.0.w.6">take</word>
+      <word start="43" end="48" id="s.0.w.7">risks</word>
+    </sentence>
+    <sentence id="s.1" start="49" end="50"/>
+    <sentence id="s.2" start="50" end="546">
+      <word start="50" end="55" id="s.2.w.0">There</word>
+      <word start="56" end="58" id="s.2.w.1">is</word>
+      <word start="59" end="60" id="s.2.w.2">a</word>
+      <word start="61" end="66" id="s.2.w.3">hotly</word>
+      <word start="67" end="74" id="s.2.w.4">debated</word>
+      <word start="75" end="80" id="s.2.w.5">issue</word>
+      <word start="81" end="85" id="s.2.w.6">over</word>
+      <word start="86" end="93" id="s.2.w.7">whether</word>
+      <word start="94" end="104" id="s.2.w.8">successful</word>
+      <word start="105" end="111" id="s.2.w.9">people</word>
+      <word start="112" end="119" id="s.2.w.10">usually</word>
+      <word start="120" end="124" id="s.2.w.11">take</word>
+      <word start="125" end="129" id="s.2.w.12">risk</word>
+      <word start="130" end="132" id="s.2.w.13">or</word>
+      <word start="133" end="136" id="s.2.w.14">try</word>
+      <word start="137" end="140" id="s.2.w.15">new</word>
+      <word start="141" end="148" id="s.2.w.16">things,</word>
+      <word start="149" end="152" id="s.2.w.17">and</word>
+      <word start="153" end="156" id="s.2.w.18">the</word>
+      <word start="157" end="162" id="s.2.w.19">topic</word>
+      <word start="163" end="166" id="s.2.w.20">can</word>
+      <word start="167" end="169" id="s.2.w.21">be</word>
+      <word start="170" end="180" id="s.2.w.22">approached</word>
+      <word start="181" end="185" id="s.2.w.23">from</word>
+      <word start="186" end="193" id="s.2.w.24">several</word>
+      <word start="194" end="203" id="s.2.w.25">different</word>
+      <word start="204" end="210" id="s.2.w.26">angles</word>
+      <word start="211" end="214" id="s.2.w.27">due</word>
+      <word start="215" end="217" id="s.2.w.28">to</word>
+      <word start="218" end="221" id="s.2.w.29">its</word>
+      <word start="222" end="233" id="s.2.w.30">complexity.</word>
+      <word start="234" end="238" id="s.2.w.31">Some</word>
+      <word start="239" end="245" id="s.2.w.32">people</word>
+      <word start="246" end="250" id="s.2.w.33">tend</word>
+      <word start="251" end="253" id="s.2.w.34">to</word>
+      <word start="254" end="261" id="s.2.w.35">believe</word>
+      <word start="262" end="266" id="s.2.w.36">that</word>
+      <word start="267" end="269" id="s.2.w.37">to</word>
+      <word start="270" end="272" id="s.2.w.38">be</word>
+      <word start="273" end="284" id="s.2.w.39">successful,</word>
+      <word start="285" end="289" id="s.2.w.40">they</word>
+      <word start="290" end="296" id="s.2.w.41">should</word>
+      <word start="297" end="299" id="s.2.w.42">do</word>
+      <word start="300" end="309" id="s.2.w.43">something</word>
+      <word start="310" end="314" id="s.2.w.44">they</word>
+      <word start="315" end="318" id="s.2.w.45">are</word>
+      <word start="319" end="329" id="s.2.w.46">unfamiliar</word>
+      <word start="330" end="335" id="s.2.w.47">with,</word>
+      <word start="336" end="341" id="s.2.w.48">while</word>
+      <word start="342" end="348" id="s.2.w.49">others</word>
+      <word start="349" end="353" id="s.2.w.50">seem</word>
+      <word start="354" end="356" id="s.2.w.51">to</word>
+      <word start="357" end="362" id="s.2.w.52">stand</word>
+      <word start="363" end="365" id="s.2.w.53">on</word>
+      <word start="366" end="369" id="s.2.w.54">the</word>
+      <word start="370" end="378" id="s.2.w.55">opposite</word>
+      <word start="379" end="385" id="s.2.w.56">place.</word>
+      <word start="386" end="391" id="s.2.w.57">After</word>
+      <word start="392" end="398" id="s.2.w.58">deeply</word>
+      <word start="399" end="408" id="s.2.w.59">pondering</word>
+      <word start="409" end="413" id="s.2.w.60">over</word>
+      <word start="414" end="418" id="s.2.w.61">this</word>
+      <word start="419" end="425" id="s.2.w.62">issue,</word>
+      <word start="426" end="427" id="s.2.w.63">I</word>
+      <word start="428" end="435" id="s.2.w.64">develop</word>
+      <word start="436" end="438" id="s.2.w.65">my</word>
+      <word start="439" end="442" id="s.2.w.66">own</word>
+      <word start="443" end="454" id="s.2.w.67">perspective</word>
+      <word start="455" end="457" id="s.2.w.68">as</word>
+      <word start="458" end="463" id="s.2.w.69">well.</word>
+      <word start="464" end="465" id="s.2.w.70">I</word>
+      <word start="466" end="471" id="s.2.w.71">favor</word>
+      <word start="472" end="475" id="s.2.w.72">the</word>
+      <word start="476" end="483" id="s.2.w.73">latter;</word>
+      <word start="484" end="488" id="s.2.w.74">that</word>
+      <word start="489" end="492" id="s.2.w.75">is,</word>
+      <word start="493" end="503" id="s.2.w.76">successful</word>
+      <word start="504" end="510" id="s.2.w.77">people</word>
+      <word start="511" end="516" id="s.2.w.78">still</word>
+      <word start="517" end="519" id="s.2.w.79">do</word>
+      <word start="520" end="526" id="s.2.w.80">things</word>
+      <word start="527" end="531" id="s.2.w.81">they</word>
+      <word start="532" end="539" id="s.2.w.82">already</word>
+      <word start="540" end="545" id="s.2.w.83">know.</word>
+    </sentence>
+    <sentence id="s.3" start="546" end="1228">
+      <word start="546" end="549" id="s.3.w.0">The</word>
+      <word start="550" end="555" id="s.3.w.1">first</word>
+      <word start="556" end="559" id="s.3.w.2">and</word>
+      <word start="560" end="568" id="s.3.w.3">foremost</word>
+      <word start="569" end="575" id="s.3.w.4">reason</word>
+      <word start="576" end="580" id="s.3.w.5">lies</word>
+      <word start="581" end="583" id="s.3.w.6">in</word>
+      <word start="584" end="586" id="s.3.w.7">an</word>
+      <word start="587" end="597" id="s.3.w.8">inevitable</word>
+      <word start="598" end="602" id="s.3.w.9">fact</word>
+      <word start="603" end="607" id="s.3.w.10">that</word>
+      <word start="608" end="610" id="s.3.w.11">to</word>
+      <word start="611" end="613" id="s.3.w.12">be</word>
+      <word start="614" end="625" id="s.3.w.13">successful,</word>
+      <word start="626" end="628" id="s.3.w.14">we</word>
+      <word start="629" end="632" id="s.3.w.15">all</word>
+      <word start="633" end="636" id="s.3.w.16">try</word>
+      <word start="637" end="639" id="s.3.w.17">to</word>
+      <word start="640" end="646" id="s.3.w.18">reduce</word>
+      <word start="647" end="650" id="s.3.w.19">the</word>
+      <word start="651" end="655" id="s.3.w.20">risk</word>
+      <word start="656" end="658" id="s.3.w.21">we</word>
+      <word start="659" end="664" id="s.3.w.22">might</word>
+      <word start="665" end="675" id="s.3.w.23">encounter.</word>
+      <word start="676" end="679" id="s.3.w.24">The</word>
+      <word start="680" end="685" id="s.3.w.25">lower</word>
+      <word start="686" end="689" id="s.3.w.26">the</word>
+      <word start="690" end="697" id="s.3.w.27">factors</word>
+      <word start="698" end="704" id="s.3.w.28">making</word>
+      <word start="705" end="707" id="s.3.w.29">us</word>
+      <word start="708" end="712" id="s.3.w.30">fail</word>
+      <word start="713" end="715" id="s.3.w.31">we</word>
+      <word start="716" end="721" id="s.3.w.32">have,</word>
+      <word start="722" end="725" id="s.3.w.33">the</word>
+      <word start="726" end="732" id="s.3.w.34">higher</word>
+      <word start="733" end="744" id="s.3.w.35">probability</word>
+      <word start="745" end="747" id="s.3.w.36">to</word>
+      <word start="748" end="755" id="s.3.w.37">success</word>
+      <word start="756" end="758" id="s.3.w.38">we</word>
+      <word start="759" end="763" id="s.3.w.39">own.</word>
+      <word start="764" end="772" id="s.3.w.40">Consider</word>
+      <word start="773" end="774" id="s.3.w.41">a</word>
+      <word start="775" end="787" id="s.3.w.42">circumstance</word>
+      <word start="788" end="790" id="s.3.w.43">in</word>
+      <word start="791" end="796" id="s.3.w.44">which</word>
+      <word start="797" end="800" id="s.3.w.45">one</word>
+      <word start="801" end="807" id="s.3.w.46">person</word>
+      <word start="808" end="810" id="s.3.w.47">is</word>
+      <word start="811" end="815" id="s.3.w.48">rich</word>
+      <word start="816" end="823" id="s.3.w.49">because</word>
+      <word start="824" end="826" id="s.3.w.50">he</word>
+      <word start="827" end="832" id="s.3.w.51">knows</word>
+      <word start="833" end="834" id="s.3.w.52">a</word>
+      <word start="835" end="838" id="s.3.w.53">lot</word>
+      <word start="839" end="841" id="s.3.w.54">of</word>
+      <word start="842" end="851" id="s.3.w.55">knowledge</word>
+      <word start="852" end="854" id="s.3.w.56">of</word>
+      <word start="855" end="866" id="s.3.w.57">investment.</word>
+      <word start="867" end="869" id="s.3.w.58">He</word>
+      <word start="870" end="873" id="s.3.w.59">can</word>
+      <word start="874" end="879" id="s.3.w.60">focus</word>
+      <word start="880" end="882" id="s.3.w.61">on</word>
+      <word start="883" end="890" id="s.3.w.62">certain</word>
+      <word start="891" end="900" id="s.3.w.63">companies</word>
+      <word start="901" end="906" id="s.3.w.64">which</word>
+      <word start="907" end="909" id="s.3.w.65">he</word>
+      <word start="910" end="916" id="s.3.w.66">thinks</word>
+      <word start="917" end="919" id="s.3.w.67">is</word>
+      <word start="920" end="925" id="s.3.w.68">worth</word>
+      <word start="926" end="928" id="s.3.w.69">it</word>
+      <word start="929" end="931" id="s.3.w.70">to</word>
+      <word start="932" end="939" id="s.3.w.71">invest,</word>
+      <word start="940" end="943" id="s.3.w.72">and</word>
+      <word start="944" end="948" id="s.3.w.73">then</word>
+      <word start="949" end="953" id="s.3.w.74">just</word>
+      <word start="954" end="959" id="s.3.w.75">waits</word>
+      <word start="960" end="963" id="s.3.w.76">for</word>
+      <word start="964" end="967" id="s.3.w.77">the</word>
+      <word start="968" end="971" id="s.3.w.78">not</word>
+      <word start="972" end="974" id="s.3.w.79">so</word>
+      <word start="975" end="979" id="s.3.w.80">high</word>
+      <word start="980" end="983" id="s.3.w.81">but</word>
+      <word start="984" end="992" id="s.3.w.82">constant</word>
+      <word start="993" end="1000" id="s.3.w.83">income.</word>
+      <word start="1001" end="1003" id="s.3.w.84">He</word>
+      <word start="1004" end="1008" id="s.3.w.85">does</word>
+      <word start="1009" end="1012" id="s.3.w.86">not</word>
+      <word start="1013" end="1017" id="s.3.w.87">have</word>
+      <word start="1018" end="1020" id="s.3.w.88">to</word>
+      <word start="1021" end="1027" id="s.3.w.89">invest</word>
+      <word start="1028" end="1032" id="s.3.w.90">some</word>
+      <word start="1033" end="1042" id="s.3.w.91">dangerous</word>
+      <word start="1043" end="1052" id="s.3.w.92">companies</word>
+      <word start="1053" end="1055" id="s.3.w.93">to</word>
+      <word start="1056" end="1059" id="s.3.w.94">get</word>
+      <word start="1060" end="1066" id="s.3.w.95">higher</word>
+      <word start="1067" end="1073" id="s.3.w.96">profit</word>
+      <word start="1074" end="1079" id="s.3.w.97">which</word>
+      <word start="1080" end="1085" id="s.3.w.98">might</word>
+      <word start="1086" end="1090" id="s.3.w.99">lead</word>
+      <word start="1091" end="1094" id="s.3.w.100">him</word>
+      <word start="1095" end="1097" id="s.3.w.101">to</word>
+      <word start="1098" end="1106" id="s.3.w.102">bankrupt</word>
+      <word start="1107" end="1109" id="s.3.w.103">in</word>
+      <word start="1110" end="1111" id="s.3.w.104">a</word>
+      <word start="1112" end="1117" id="s.3.w.105">short</word>
+      <word start="1118" end="1123" id="s.3.w.106">time.</word>
+      <word start="1124" end="1134" id="s.3.w.107">Therefore,</word>
+      <word start="1135" end="1137" id="s.3.w.108">we</word>
+      <word start="1138" end="1141" id="s.3.w.109">can</word>
+      <word start="1142" end="1150" id="s.3.w.110">commence</word>
+      <word start="1151" end="1153" id="s.3.w.111">to</word>
+      <word start="1154" end="1159" id="s.3.w.112">agree</word>
+      <word start="1160" end="1164" id="s.3.w.113">that</word>
+      <word start="1165" end="1175" id="s.3.w.114">successful</word>
+      <word start="1176" end="1182" id="s.3.w.115">people</word>
+      <word start="1183" end="1185" id="s.3.w.116">do</word>
+      <word start="1186" end="1189" id="s.3.w.117">not</word>
+      <word start="1190" end="1194" id="s.3.w.118">have</word>
+      <word start="1195" end="1197" id="s.3.w.119">to</word>
+      <word start="1198" end="1201" id="s.3.w.120">try</word>
+      <word start="1202" end="1205" id="s.3.w.121">new</word>
+      <word start="1206" end="1212" id="s.3.w.122">things</word>
+      <word start="1213" end="1215" id="s.3.w.123">or</word>
+      <word start="1216" end="1220" id="s.3.w.124">take</word>
+      <word start="1221" end="1227" id="s.3.w.125">risks.</word>
+    </sentence>
+    <sentence id="s.4" start="1228" end="1893">
+      <word start="1228" end="1237" id="s.4.w.0">Moreover,</word>
+      <word start="1238" end="1245" id="s.4.w.1">another</word>
+      <word start="1246" end="1253" id="s.4.w.2">equally</word>
+      <word start="1254" end="1261" id="s.4.w.3">crucial</word>
+      <word start="1262" end="1268" id="s.4.w.4">aspect</word>
+      <word start="1269" end="1271" id="s.4.w.5">is</word>
+      <word start="1272" end="1276" id="s.4.w.6">that</word>
+      <word start="1277" end="1279" id="s.4.w.7">it</word>
+      <word start="1280" end="1287" id="s.4.w.8">depends</word>
+      <word start="1288" end="1290" id="s.4.w.9">on</word>
+      <word start="1291" end="1294" id="s.4.w.10">the</word>
+      <word start="1295" end="1305" id="s.4.w.11">capability</word>
+      <word start="1306" end="1308" id="s.4.w.12">of</word>
+      <word start="1309" end="1312" id="s.4.w.13">one</word>
+      <word start="1313" end="1315" id="s.4.w.14">to</word>
+      <word start="1316" end="1322" id="s.4.w.15">decide</word>
+      <word start="1323" end="1330" id="s.4.w.16">whether</word>
+      <word start="1331" end="1333" id="s.4.w.17">he</word>
+      <word start="1334" end="1337" id="s.4.w.18">can</word>
+      <word start="1338" end="1345" id="s.4.w.19">succeed</word>
+      <word start="1346" end="1348" id="s.4.w.20">or</word>
+      <word start="1349" end="1353" id="s.4.w.21">not.</word>
+      <word start="1354" end="1356" id="s.4.w.22">At</word>
+      <word start="1357" end="1363" id="s.4.w.23">least,</word>
+      <word start="1364" end="1365" id="s.4.w.24">a</word>
+      <word start="1366" end="1376" id="s.4.w.25">successful</word>
+      <word start="1377" end="1383" id="s.4.w.26">person</word>
+      <word start="1384" end="1390" id="s.4.w.27">should</word>
+      <word start="1391" end="1393" id="s.4.w.28">be</word>
+      <word start="1394" end="1398" id="s.4.w.29">able</word>
+      <word start="1399" end="1401" id="s.4.w.30">to</word>
+      <word start="1402" end="1411" id="s.4.w.31">dismantle</word>
+      <word start="1412" end="1415" id="s.4.w.32">the</word>
+      <word start="1416" end="1423" id="s.4.w.33">hurdles</word>
+      <word start="1424" end="1435" id="s.4.w.34">prohibiting</word>
+      <word start="1436" end="1439" id="s.4.w.35">him</word>
+      <word start="1440" end="1442" id="s.4.w.36">to</word>
+      <word start="1443" end="1451" id="s.4.w.37">success.</word>
+      <word start="1452" end="1455" id="s.4.w.38">For</word>
+      <word start="1456" end="1465" id="s.4.w.39">instance,</word>
+      <word start="1466" end="1469" id="s.4.w.40">the</word>
+      <word start="1470" end="1476" id="s.4.w.41">sports</word>
+      <word start="1477" end="1482" id="s.4.w.42">stars</word>
+      <word start="1483" end="1485" id="s.4.w.43">do</word>
+      <word start="1486" end="1489" id="s.4.w.44">not</word>
+      <word start="1490" end="1494" id="s.4.w.45">have</word>
+      <word start="1495" end="1497" id="s.4.w.46">to</word>
+      <word start="1498" end="1502" id="s.4.w.47">take</word>
+      <word start="1503" end="1507" id="s.4.w.48">some</word>
+      <word start="1508" end="1513" id="s.4.w.49">drugs</word>
+      <word start="1514" end="1516" id="s.4.w.50">to</word>
+      <word start="1517" end="1520" id="s.4.w.51">win</word>
+      <word start="1521" end="1522" id="s.4.w.52">a</word>
+      <word start="1523" end="1527" id="s.4.w.53">game</word>
+      <word start="1528" end="1530" id="s.4.w.54">or</word>
+      <word start="1531" end="1535" id="s.4.w.55">show</word>
+      <word start="1536" end="1541" id="s.4.w.56">their</word>
+      <word start="1542" end="1555" id="s.4.w.57">extraordinary</word>
+      <word start="1556" end="1563" id="s.4.w.58">skills.</word>
+      <word start="1564" end="1567" id="s.4.w.59">The</word>
+      <word start="1568" end="1572" id="s.4.w.60">same</word>
+      <word start="1573" end="1579" id="s.4.w.61">reason</word>
+      <word start="1580" end="1583" id="s.4.w.62">why</word>
+      <word start="1584" end="1588" id="s.4.w.63">they</word>
+      <word start="1589" end="1596" id="s.4.w.64">succeed</word>
+      <word start="1597" end="1599" id="s.4.w.65">is</word>
+      <word start="1600" end="1604" id="s.4.w.66">that</word>
+      <word start="1605" end="1609" id="s.4.w.67">they</word>
+      <word start="1610" end="1613" id="s.4.w.68">all</word>
+      <word start="1614" end="1618" id="s.4.w.69">have</word>
+      <word start="1619" end="1622" id="s.4.w.70">the</word>
+      <word start="1623" end="1635" id="s.4.w.71">predominated</word>
+      <word start="1636" end="1645" id="s.4.w.72">abilities</word>
+      <word start="1646" end="1648" id="s.4.w.73">in</word>
+      <word start="1649" end="1655" id="s.4.w.74">sports</word>
+      <word start="1656" end="1662" id="s.4.w.75">realm.</word>
+      <word start="1663" end="1665" id="s.4.w.76">In</word>
+      <word start="1666" end="1675" id="s.4.w.77">contrast,</word>
+      <word start="1676" end="1681" id="s.4.w.78">those</word>
+      <word start="1682" end="1690" id="s.4.w.79">athletes</word>
+      <word start="1691" end="1694" id="s.4.w.80">try</word>
+      <word start="1695" end="1697" id="s.4.w.81">to</word>
+      <word start="1698" end="1702" id="s.4.w.82">have</word>
+      <word start="1703" end="1714" id="s.4.w.83">distinctive</word>
+      <word start="1715" end="1726" id="s.4.w.84">performance</word>
+      <word start="1727" end="1729" id="s.4.w.85">by</word>
+      <word start="1730" end="1736" id="s.4.w.86">taking</word>
+      <word start="1737" end="1742" id="s.4.w.87">risks</word>
+      <word start="1743" end="1745" id="s.4.w.88">of</word>
+      <word start="1746" end="1752" id="s.4.w.89">taking</word>
+      <word start="1753" end="1758" id="s.4.w.90">drugs</word>
+      <word start="1759" end="1762" id="s.4.w.91">are</word>
+      <word start="1763" end="1769" id="s.4.w.92">failed</word>
+      <word start="1770" end="1772" id="s.4.w.93">to</word>
+      <word start="1773" end="1781" id="s.4.w.94">succeed.</word>
+      <word start="1782" end="1788" id="s.4.w.95">Hence,</word>
+      <word start="1789" end="1793" id="s.4.w.96">from</word>
+      <word start="1794" end="1798" id="s.4.w.97">this</word>
+      <word start="1799" end="1804" id="s.4.w.98">case,</word>
+      <word start="1805" end="1807" id="s.4.w.99">we</word>
+      <word start="1808" end="1811" id="s.4.w.100">are</word>
+      <word start="1812" end="1819" id="s.4.w.101">capable</word>
+      <word start="1820" end="1822" id="s.4.w.102">of</word>
+      <word start="1823" end="1830" id="s.4.w.103">stating</word>
+      <word start="1831" end="1835" id="s.4.w.104">that</word>
+      <word start="1836" end="1838" id="s.4.w.105">it</word>
+      <word start="1839" end="1841" id="s.4.w.106">is</word>
+      <word start="1842" end="1845" id="s.4.w.107">not</word>
+      <word start="1846" end="1855" id="s.4.w.108">necessary</word>
+      <word start="1856" end="1859" id="s.4.w.109">for</word>
+      <word start="1860" end="1870" id="s.4.w.110">successful</word>
+      <word start="1871" end="1877" id="s.4.w.111">people</word>
+      <word start="1878" end="1880" id="s.4.w.112">to</word>
+      <word start="1881" end="1885" id="s.4.w.113">take</word>
+      <word start="1886" end="1892" id="s.4.w.114">risks.</word>
+    </sentence>
+    <sentence id="s.5" start="1893" end="2335">
+      <word start="1893" end="1904" id="s.5.w.0">Admittedly,</word>
+      <word start="1905" end="1907" id="s.5.w.1">on</word>
+      <word start="1908" end="1911" id="s.5.w.2">the</word>
+      <word start="1912" end="1917" id="s.5.w.3">other</word>
+      <word start="1918" end="1924" id="s.5.w.4">hands,</word>
+      <word start="1925" end="1930" id="s.5.w.5">there</word>
+      <word start="1931" end="1936" id="s.5.w.6">might</word>
+      <word start="1937" end="1939" id="s.5.w.7">be</word>
+      <word start="1940" end="1944" id="s.5.w.8">some</word>
+      <word start="1945" end="1955" id="s.5.w.9">dissidents</word>
+      <word start="1956" end="1967" id="s.5.w.10">proclaiming</word>
+      <word start="1968" end="1972" id="s.5.w.11">that</word>
+      <word start="1973" end="1978" id="s.5.w.12">doing</word>
+      <word start="1979" end="1988" id="s.5.w.13">something</word>
+      <word start="1989" end="1992" id="s.5.w.14">new</word>
+      <word start="1993" end="1995" id="s.5.w.15">is</word>
+      <word start="1996" end="2005" id="s.5.w.16">necessary</word>
+      <word start="2006" end="2009" id="s.5.w.17">for</word>
+      <word start="2010" end="2016" id="s.5.w.18">people</word>
+      <word start="2017" end="2019" id="s.5.w.19">to</word>
+      <word start="2020" end="2027" id="s.5.w.20">success</word>
+      <word start="2028" end="2035" id="s.5.w.21">because</word>
+      <word start="2036" end="2040" id="s.5.w.22">they</word>
+      <word start="2041" end="2044" id="s.5.w.23">can</word>
+      <word start="2045" end="2051" id="s.5.w.24">become</word>
+      <word start="2052" end="2061" id="s.5.w.25">different</word>
+      <word start="2062" end="2066" id="s.5.w.26">from</word>
+      <word start="2067" end="2074" id="s.5.w.27">others,</word>
+      <word start="2075" end="2080" id="s.5.w.28">which</word>
+      <word start="2081" end="2083" id="s.5.w.29">is</word>
+      <word start="2084" end="2088" id="s.5.w.30">also</word>
+      <word start="2089" end="2090" id="s.5.w.31">a</word>
+      <word start="2091" end="2097" id="s.5.w.32">widely</word>
+      <word start="2098" end="2106" id="s.5.w.33">accepted</word>
+      <word start="2107" end="2111" id="s.5.w.34">idea</word>
+      <word start="2112" end="2115" id="s.5.w.35">for</word>
+      <word start="2116" end="2124" id="s.5.w.36">success.</word>
+      <word start="2125" end="2133" id="s.5.w.37">However,</word>
+      <word start="2134" end="2143" id="s.5.w.38">according</word>
+      <word start="2144" end="2146" id="s.5.w.39">to</word>
+      <word start="2147" end="2149" id="s.5.w.40">my</word>
+      <word start="2150" end="2157" id="s.5.w.41">limited</word>
+      <word start="2158" end="2172" id="s.5.w.42">understanding,</word>
+      <word start="2173" end="2174" id="s.5.w.43">I</word>
+      <word start="2175" end="2179" id="s.5.w.44">just</word>
+      <word start="2180" end="2185" id="s.5.w.45">doubt</word>
+      <word start="2186" end="2189" id="s.5.w.46">the</word>
+      <word start="2190" end="2201" id="s.5.w.47">credibility</word>
+      <word start="2202" end="2204" id="s.5.w.48">of</word>
+      <word start="2205" end="2209" id="s.5.w.49">that</word>
+      <word start="2210" end="2216" id="s.5.w.50">saying</word>
+      <word start="2217" end="2222" id="s.5.w.51">owing</word>
+      <word start="2223" end="2225" id="s.5.w.52">to</word>
+      <word start="2226" end="2229" id="s.5.w.53">its</word>
+      <word start="2230" end="2241" id="s.5.w.54">imprudence.</word>
+      <word start="2242" end="2245" id="s.5.w.55">Try</word>
+      <word start="2246" end="2255" id="s.5.w.56">something</word>
+      <word start="2256" end="2259" id="s.5.w.57">new</word>
+      <word start="2260" end="2263" id="s.5.w.58">can</word>
+      <word start="2264" end="2270" id="s.5.w.59">indeed</word>
+      <word start="2271" end="2275" id="s.5.w.60">make</word>
+      <word start="2276" end="2282" id="s.5.w.61">people</word>
+      <word start="2283" end="2289" id="s.5.w.62">become</word>
+      <word start="2290" end="2298" id="s.5.w.63">special,</word>
+      <word start="2299" end="2304" id="s.5.w.64">while</word>
+      <word start="2305" end="2307" id="s.5.w.65">it</word>
+      <word start="2308" end="2312" id="s.5.w.66">does</word>
+      <word start="2313" end="2316" id="s.5.w.67">not</word>
+      <word start="2317" end="2321" id="s.5.w.68">mean</word>
+      <word start="2322" end="2333" id="s.5.w.69">successful.</word>
+    </sentence>
+    <sentence id="s.6" start="2335" end="2847">
+      <word start="2335" end="2340" id="s.6.w.0">Based</word>
+      <word start="2341" end="2343" id="s.6.w.1">on</word>
+      <word start="2344" end="2347" id="s.6.w.2">the</word>
+      <word start="2348" end="2355" id="s.6.w.3">reasons</word>
+      <word start="2356" end="2368" id="s.6.w.4">demonstrated</word>
+      <word start="2369" end="2375" id="s.6.w.5">above,</word>
+      <word start="2376" end="2377" id="s.6.w.6">I</word>
+      <word start="2378" end="2385" id="s.6.w.7">believe</word>
+      <word start="2386" end="2390" id="s.6.w.8">that</word>
+      <word start="2391" end="2396" id="s.6.w.9">doing</word>
+      <word start="2397" end="2401" id="s.6.w.10">what</word>
+      <word start="2402" end="2404" id="s.6.w.11">we</word>
+      <word start="2405" end="2412" id="s.6.w.12">already</word>
+      <word start="2413" end="2418" id="s.6.w.13">known</word>
+      <word start="2419" end="2422" id="s.6.w.14">can</word>
+      <word start="2423" end="2428" id="s.6.w.15">still</word>
+      <word start="2429" end="2434" id="s.6.w.16">leads</word>
+      <word start="2435" end="2437" id="s.6.w.17">us</word>
+      <word start="2438" end="2440" id="s.6.w.18">to</word>
+      <word start="2441" end="2448" id="s.6.w.19">succeed</word>
+      <word start="2449" end="2456" id="s.6.w.20">because</word>
+      <word start="2457" end="2460" id="s.6.w.21">the</word>
+      <word start="2461" end="2471" id="s.6.w.22">advantages</word>
+      <word start="2472" end="2474" id="s.6.w.23">of</word>
+      <word start="2475" end="2479" id="s.6.w.24">this</word>
+      <word start="2480" end="2483" id="s.6.w.25">are</word>
+      <word start="2484" end="2494" id="s.6.w.26">relatively</word>
+      <word start="2495" end="2502" id="s.6.w.27">greater</word>
+      <word start="2503" end="2507" id="s.6.w.28">than</word>
+      <word start="2508" end="2512" id="s.6.w.29">that</word>
+      <word start="2513" end="2515" id="s.6.w.30">of</word>
+      <word start="2516" end="2519" id="s.6.w.31">the</word>
+      <word start="2520" end="2529" id="s.6.w.32">opposite.</word>
+      <word start="2530" end="2532" id="s.6.w.33">In</word>
+      <word start="2533" end="2538" id="s.6.w.34">other</word>
+      <word start="2539" end="2545" id="s.6.w.35">words,</word>
+      <word start="2546" end="2554" id="s.6.w.36">reducing</word>
+      <word start="2555" end="2560" id="s.6.w.37">risks</word>
+      <word start="2561" end="2564" id="s.6.w.38">and</word>
+      <word start="2565" end="2574" id="s.6.w.39">enhancing</word>
+      <word start="2575" end="2587" id="s.6.w.40">individual's</word>
+      <word start="2588" end="2598" id="s.6.w.41">capability</word>
+      <word start="2599" end="2601" id="s.6.w.42">is</word>
+      <word start="2602" end="2605" id="s.6.w.43">the</word>
+      <word start="2606" end="2610" id="s.6.w.44">most</word>
+      <word start="2611" end="2620" id="s.6.w.45">important</word>
+      <word start="2621" end="2625" id="s.6.w.46">path</word>
+      <word start="2626" end="2628" id="s.6.w.47">to</word>
+      <word start="2629" end="2637" id="s.6.w.48">success.</word>
+      <word start="2638" end="2640" id="s.6.w.49">It</word>
+      <word start="2641" end="2643" id="s.6.w.50">is</word>
+      <word start="2644" end="2647" id="s.6.w.51">not</word>
+      <word start="2648" end="2650" id="s.6.w.52">to</word>
+      <word start="2651" end="2655" id="s.6.w.53">say,</word>
+      <word start="2656" end="2658" id="s.6.w.54">of</word>
+      <word start="2659" end="2666" id="s.6.w.55">course,</word>
+      <word start="2667" end="2671" id="s.6.w.56">that</word>
+      <word start="2672" end="2677" id="s.6.w.57">other</word>
+      <word start="2678" end="2684" id="s.6.w.58">points</word>
+      <word start="2685" end="2687" id="s.6.w.59">of</word>
+      <word start="2688" end="2692" id="s.6.w.60">view</word>
+      <word start="2693" end="2696" id="s.6.w.61">are</word>
+      <word start="2697" end="2707" id="s.6.w.62">completely</word>
+      <word start="2708" end="2715" id="s.6.w.63">without</word>
+      <word start="2716" end="2722" id="s.6.w.64">merit.</word>
+      <word start="2723" end="2729" id="s.6.w.65">Still,</word>
+      <word start="2730" end="2731" id="s.6.w.66">I</word>
+      <word start="2732" end="2734" id="s.6.w.67">am</word>
+      <word start="2735" end="2741" id="s.6.w.68">firmly</word>
+      <word start="2742" end="2751" id="s.6.w.69">convinced</word>
+      <word start="2752" end="2756" id="s.6.w.70">that</word>
+      <word start="2757" end="2760" id="s.6.w.71">the</word>
+      <word start="2761" end="2768" id="s.6.w.72">reasons</word>
+      <word start="2769" end="2770" id="s.6.w.73">I</word>
+      <word start="2771" end="2775" id="s.6.w.74">have</word>
+      <word start="2776" end="2784" id="s.6.w.75">proposed</word>
+      <word start="2785" end="2787" id="s.6.w.76">in</word>
+      <word start="2788" end="2793" id="s.6.w.77">favor</word>
+      <word start="2794" end="2796" id="s.6.w.78">of</word>
+      <word start="2797" end="2799" id="s.6.w.79">my</word>
+      <word start="2800" end="2803" id="s.6.w.80">own</word>
+      <word start="2804" end="2813" id="s.6.w.81">sentiment</word>
+      <word start="2814" end="2817" id="s.6.w.82">are</word>
+      <word start="2818" end="2822" id="s.6.w.83">much</word>
+      <word start="2823" end="2827" id="s.6.w.84">more</word>
+      <word start="2828" end="2835" id="s.6.w.85">tenable</word>
+      <word start="2836" end="2839" id="s.6.w.86">and</word>
+      <word start="2840" end="2847" id="s.6.w.87">cogent.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann1" words="s.2.w.76 s.2.w.77 s.2.w.78 s.2.w.79 s.2.w.80 s.2.w.81 s.2.w.82 s.2.w.83" repr="successful people still do things they already know" spans="493|544" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.76 s.2.w.77 s.2.w.78 s.2.w.79 s.2.w.80 s.2.w.81 s.2.w.82 s.2.w.83" repr="successful people still do things they already know" spans="493|544" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.76 s.2.w.77 s.2.w.78 s.2.w.79 s.2.w.80 s.2.w.81 s.2.w.82 s.2.w.83" repr="successful people still do things they already know" spans="493|544" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.76 s.2.w.77 s.2.w.78 s.2.w.79 s.2.w.80 s.2.w.81 s.2.w.82 s.2.w.83" repr="successful people still do things they already know" spans="493|544" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.76 s.2.w.77 s.2.w.78 s.2.w.79 s.2.w.80 s.2.w.81 s.2.w.82 s.2.w.83" repr="successful people still do things they already know" spans="493|544" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.76 s.2.w.77 s.2.w.78 s.2.w.79 s.2.w.80 s.2.w.81 s.2.w.82 s.2.w.83" repr="successful people still do things they already know" spans="493|544" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.76 s.2.w.77 s.2.w.78 s.2.w.79 s.2.w.80 s.2.w.81 s.2.w.82 s.2.w.83" repr="successful people still do things they already know" spans="493|544" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.76 s.2.w.77 s.2.w.78 s.2.w.79 s.2.w.80 s.2.w.81 s.2.w.82 s.2.w.83" repr="successful people still do things they already know" spans="493|544" MajorClaim=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="to be successful, we all try to reduce the risk we might encounter" spans="608|674" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="to be successful, we all try to reduce the risk we might encounter" spans="608|674" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="to be successful, we all try to reduce the risk we might encounter" spans="608|674" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="to be successful, we all try to reduce the risk we might encounter" spans="608|674" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="to be successful, we all try to reduce the risk we might encounter" spans="608|674" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="to be successful, we all try to reduce the risk we might encounter" spans="608|674" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="to be successful, we all try to reduce the risk we might encounter" spans="608|674" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="to be successful, we all try to reduce the risk we might encounter" spans="608|674" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="to be successful, we all try to reduce the risk we might encounter" spans="608|674" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="to be successful, we all try to reduce the risk we might encounter" spans="608|674" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="to be successful, we all try to reduce the risk we might encounter" spans="608|674" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="to be successful, we all try to reduce the risk we might encounter" spans="608|674" Premise=""/>
+    <annotation id="ann4" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23" repr="to be successful, we all try to reduce the risk we might encounter" spans="608|674" Premise=""/>
+    <annotation id="ann5" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="The lower the factors making us fail we have, the higher probability to success we own" spans="676|762" Premise=""/>
+    <annotation id="ann5" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="The lower the factors making us fail we have, the higher probability to success we own" spans="676|762" Premise=""/>
+    <annotation id="ann5" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="The lower the factors making us fail we have, the higher probability to success we own" spans="676|762" Premise=""/>
+    <annotation id="ann5" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="The lower the factors making us fail we have, the higher probability to success we own" spans="676|762" Premise=""/>
+    <annotation id="ann5" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="The lower the factors making us fail we have, the higher probability to success we own" spans="676|762" Premise=""/>
+    <annotation id="ann5" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="The lower the factors making us fail we have, the higher probability to success we own" spans="676|762" Premise=""/>
+    <annotation id="ann5" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="The lower the factors making us fail we have, the higher probability to success we own" spans="676|762" Premise=""/>
+    <annotation id="ann5" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="The lower the factors making us fail we have, the higher probability to success we own" spans="676|762" Premise=""/>
+    <annotation id="ann5" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="The lower the factors making us fail we have, the higher probability to success we own" spans="676|762" Premise=""/>
+    <annotation id="ann5" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="The lower the factors making us fail we have, the higher probability to success we own" spans="676|762" Premise=""/>
+    <annotation id="ann5" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="The lower the factors making us fail we have, the higher probability to success we own" spans="676|762" Premise=""/>
+    <annotation id="ann5" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="The lower the factors making us fail we have, the higher probability to success we own" spans="676|762" Premise=""/>
+    <annotation id="ann5" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="The lower the factors making us fail we have, the higher probability to success we own" spans="676|762" Premise=""/>
+    <annotation id="ann5" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="The lower the factors making us fail we have, the higher probability to success we own" spans="676|762" Premise=""/>
+    <annotation id="ann5" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="The lower the factors making us fail we have, the higher probability to success we own" spans="676|762" Premise=""/>
+    <annotation id="ann5" words="s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39" repr="The lower the factors making us fail we have, the higher probability to success we own" spans="676|762" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann6" words="s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57" repr="Consider a circumstance in which one person is rich because he knows a lot of knowledge of investment" spans="764|865" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann7" words="s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="He can focus on certain companies which he thinks is worth it to invest, and then just waits for the not so high but constant income" spans="867|999" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann8" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="He does not have to invest some dangerous companies to get higher profit which might lead him to bankrupt in a short time" spans="1001|1122" Premise=""/>
+    <annotation id="ann9" words="s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122 s.3.w.123 s.3.w.124 s.3.w.125" repr="successful people do not have to try new things or take risks" spans="1165|1226" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5 ann4"/>
+    <annotation id="ann9" words="s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122 s.3.w.123 s.3.w.124 s.3.w.125" repr="successful people do not have to try new things or take risks" spans="1165|1226" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5 ann4"/>
+    <annotation id="ann9" words="s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122 s.3.w.123 s.3.w.124 s.3.w.125" repr="successful people do not have to try new things or take risks" spans="1165|1226" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5 ann4"/>
+    <annotation id="ann9" words="s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122 s.3.w.123 s.3.w.124 s.3.w.125" repr="successful people do not have to try new things or take risks" spans="1165|1226" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5 ann4"/>
+    <annotation id="ann9" words="s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122 s.3.w.123 s.3.w.124 s.3.w.125" repr="successful people do not have to try new things or take risks" spans="1165|1226" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5 ann4"/>
+    <annotation id="ann9" words="s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122 s.3.w.123 s.3.w.124 s.3.w.125" repr="successful people do not have to try new things or take risks" spans="1165|1226" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5 ann4"/>
+    <annotation id="ann9" words="s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122 s.3.w.123 s.3.w.124 s.3.w.125" repr="successful people do not have to try new things or take risks" spans="1165|1226" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5 ann4"/>
+    <annotation id="ann9" words="s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122 s.3.w.123 s.3.w.124 s.3.w.125" repr="successful people do not have to try new things or take risks" spans="1165|1226" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5 ann4"/>
+    <annotation id="ann9" words="s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122 s.3.w.123 s.3.w.124 s.3.w.125" repr="successful people do not have to try new things or take risks" spans="1165|1226" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5 ann4"/>
+    <annotation id="ann9" words="s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122 s.3.w.123 s.3.w.124 s.3.w.125" repr="successful people do not have to try new things or take risks" spans="1165|1226" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5 ann4"/>
+    <annotation id="ann9" words="s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122 s.3.w.123 s.3.w.124 s.3.w.125" repr="successful people do not have to try new things or take risks" spans="1165|1226" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5 ann4"/>
+    <annotation id="ann9" words="s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122 s.3.w.123 s.3.w.124 s.3.w.125" repr="successful people do not have to try new things or take risks" spans="1165|1226" Claim="" Stance="For" link.supports="ann8 ann7 ann6 ann5 ann4"/>
+    <annotation id="ann11" words="s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21" repr="it depends on the capability of one to decide whether he can succeed or not" spans="1277|1352" Premise=""/>
+    <annotation id="ann11" words="s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21" repr="it depends on the capability of one to decide whether he can succeed or not" spans="1277|1352" Premise=""/>
+    <annotation id="ann11" words="s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21" repr="it depends on the capability of one to decide whether he can succeed or not" spans="1277|1352" Premise=""/>
+    <annotation id="ann11" words="s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21" repr="it depends on the capability of one to decide whether he can succeed or not" spans="1277|1352" Premise=""/>
+    <annotation id="ann11" words="s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21" repr="it depends on the capability of one to decide whether he can succeed or not" spans="1277|1352" Premise=""/>
+    <annotation id="ann11" words="s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21" repr="it depends on the capability of one to decide whether he can succeed or not" spans="1277|1352" Premise=""/>
+    <annotation id="ann11" words="s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21" repr="it depends on the capability of one to decide whether he can succeed or not" spans="1277|1352" Premise=""/>
+    <annotation id="ann11" words="s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21" repr="it depends on the capability of one to decide whether he can succeed or not" spans="1277|1352" Premise=""/>
+    <annotation id="ann11" words="s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21" repr="it depends on the capability of one to decide whether he can succeed or not" spans="1277|1352" Premise=""/>
+    <annotation id="ann11" words="s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21" repr="it depends on the capability of one to decide whether he can succeed or not" spans="1277|1352" Premise=""/>
+    <annotation id="ann11" words="s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21" repr="it depends on the capability of one to decide whether he can succeed or not" spans="1277|1352" Premise=""/>
+    <annotation id="ann11" words="s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21" repr="it depends on the capability of one to decide whether he can succeed or not" spans="1277|1352" Premise=""/>
+    <annotation id="ann11" words="s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21" repr="it depends on the capability of one to decide whether he can succeed or not" spans="1277|1352" Premise=""/>
+    <annotation id="ann11" words="s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21" repr="it depends on the capability of one to decide whether he can succeed or not" spans="1277|1352" Premise=""/>
+    <annotation id="ann11" words="s.4.w.7 s.4.w.8 s.4.w.9 s.4.w.10 s.4.w.11 s.4.w.12 s.4.w.13 s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21" repr="it depends on the capability of one to decide whether he can succeed or not" spans="1277|1352" Premise=""/>
+    <annotation id="ann12" words="s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="a successful person should be able to dismantle the hurdles prohibiting him to success" spans="1364|1450" Premise=""/>
+    <annotation id="ann12" words="s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="a successful person should be able to dismantle the hurdles prohibiting him to success" spans="1364|1450" Premise=""/>
+    <annotation id="ann12" words="s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="a successful person should be able to dismantle the hurdles prohibiting him to success" spans="1364|1450" Premise=""/>
+    <annotation id="ann12" words="s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="a successful person should be able to dismantle the hurdles prohibiting him to success" spans="1364|1450" Premise=""/>
+    <annotation id="ann12" words="s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="a successful person should be able to dismantle the hurdles prohibiting him to success" spans="1364|1450" Premise=""/>
+    <annotation id="ann12" words="s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="a successful person should be able to dismantle the hurdles prohibiting him to success" spans="1364|1450" Premise=""/>
+    <annotation id="ann12" words="s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="a successful person should be able to dismantle the hurdles prohibiting him to success" spans="1364|1450" Premise=""/>
+    <annotation id="ann12" words="s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="a successful person should be able to dismantle the hurdles prohibiting him to success" spans="1364|1450" Premise=""/>
+    <annotation id="ann12" words="s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="a successful person should be able to dismantle the hurdles prohibiting him to success" spans="1364|1450" Premise=""/>
+    <annotation id="ann12" words="s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="a successful person should be able to dismantle the hurdles prohibiting him to success" spans="1364|1450" Premise=""/>
+    <annotation id="ann12" words="s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="a successful person should be able to dismantle the hurdles prohibiting him to success" spans="1364|1450" Premise=""/>
+    <annotation id="ann12" words="s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="a successful person should be able to dismantle the hurdles prohibiting him to success" spans="1364|1450" Premise=""/>
+    <annotation id="ann12" words="s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="a successful person should be able to dismantle the hurdles prohibiting him to success" spans="1364|1450" Premise=""/>
+    <annotation id="ann12" words="s.4.w.24 s.4.w.25 s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37" repr="a successful person should be able to dismantle the hurdles prohibiting him to success" spans="1364|1450" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann13" words="s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58" repr="the sports stars do not have to take some drugs to win a game or show their extraordinary skills" spans="1466|1562" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann14" words="s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75" repr="The same reason why they succeed is that they all have the predominated abilities in sports realm" spans="1564|1661" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann15" words="s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94" repr="those athletes try to have distinctive performance by taking risks of taking drugs are failed to succeed" spans="1676|1780" Premise=""/>
+    <annotation id="ann10" words="s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114" repr="it is not necessary for successful people to take risks" spans="1836|1891" Claim="" Stance="For" link.supports="ann15 ann14 ann13 ann12 ann11"/>
+    <annotation id="ann10" words="s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114" repr="it is not necessary for successful people to take risks" spans="1836|1891" Claim="" Stance="For" link.supports="ann15 ann14 ann13 ann12 ann11"/>
+    <annotation id="ann10" words="s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114" repr="it is not necessary for successful people to take risks" spans="1836|1891" Claim="" Stance="For" link.supports="ann15 ann14 ann13 ann12 ann11"/>
+    <annotation id="ann10" words="s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114" repr="it is not necessary for successful people to take risks" spans="1836|1891" Claim="" Stance="For" link.supports="ann15 ann14 ann13 ann12 ann11"/>
+    <annotation id="ann10" words="s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114" repr="it is not necessary for successful people to take risks" spans="1836|1891" Claim="" Stance="For" link.supports="ann15 ann14 ann13 ann12 ann11"/>
+    <annotation id="ann10" words="s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114" repr="it is not necessary for successful people to take risks" spans="1836|1891" Claim="" Stance="For" link.supports="ann15 ann14 ann13 ann12 ann11"/>
+    <annotation id="ann10" words="s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114" repr="it is not necessary for successful people to take risks" spans="1836|1891" Claim="" Stance="For" link.supports="ann15 ann14 ann13 ann12 ann11"/>
+    <annotation id="ann10" words="s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114" repr="it is not necessary for successful people to take risks" spans="1836|1891" Claim="" Stance="For" link.supports="ann15 ann14 ann13 ann12 ann11"/>
+    <annotation id="ann10" words="s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114" repr="it is not necessary for successful people to take risks" spans="1836|1891" Claim="" Stance="For" link.supports="ann15 ann14 ann13 ann12 ann11"/>
+    <annotation id="ann10" words="s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114" repr="it is not necessary for successful people to take risks" spans="1836|1891" Claim="" Stance="For" link.supports="ann15 ann14 ann13 ann12 ann11"/>
+    <annotation id="ann16" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20" repr="doing something new is necessary for people to success" spans="1973|2027" Claim="" Stance="Against" link.supports="ann17 ann18"/>
+    <annotation id="ann16" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20" repr="doing something new is necessary for people to success" spans="1973|2027" Claim="" Stance="Against" link.supports="ann17 ann18"/>
+    <annotation id="ann16" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20" repr="doing something new is necessary for people to success" spans="1973|2027" Claim="" Stance="Against" link.supports="ann17 ann18"/>
+    <annotation id="ann16" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20" repr="doing something new is necessary for people to success" spans="1973|2027" Claim="" Stance="Against" link.supports="ann17 ann18"/>
+    <annotation id="ann16" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20" repr="doing something new is necessary for people to success" spans="1973|2027" Claim="" Stance="Against" link.supports="ann17 ann18"/>
+    <annotation id="ann16" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20" repr="doing something new is necessary for people to success" spans="1973|2027" Claim="" Stance="Against" link.supports="ann17 ann18"/>
+    <annotation id="ann16" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20" repr="doing something new is necessary for people to success" spans="1973|2027" Claim="" Stance="Against" link.supports="ann17 ann18"/>
+    <annotation id="ann16" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20" repr="doing something new is necessary for people to success" spans="1973|2027" Claim="" Stance="Against" link.supports="ann17 ann18"/>
+    <annotation id="ann16" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20" repr="doing something new is necessary for people to success" spans="1973|2027" Claim="" Stance="Against" link.supports="ann17 ann18"/>
+    <annotation id="ann17" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="they can become different from others, which is also a widely accepted idea for success" spans="2036|2123" Premise=""/>
+    <annotation id="ann17" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="they can become different from others, which is also a widely accepted idea for success" spans="2036|2123" Premise=""/>
+    <annotation id="ann17" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="they can become different from others, which is also a widely accepted idea for success" spans="2036|2123" Premise=""/>
+    <annotation id="ann17" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="they can become different from others, which is also a widely accepted idea for success" spans="2036|2123" Premise=""/>
+    <annotation id="ann17" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="they can become different from others, which is also a widely accepted idea for success" spans="2036|2123" Premise=""/>
+    <annotation id="ann17" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="they can become different from others, which is also a widely accepted idea for success" spans="2036|2123" Premise=""/>
+    <annotation id="ann17" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="they can become different from others, which is also a widely accepted idea for success" spans="2036|2123" Premise=""/>
+    <annotation id="ann17" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="they can become different from others, which is also a widely accepted idea for success" spans="2036|2123" Premise=""/>
+    <annotation id="ann17" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="they can become different from others, which is also a widely accepted idea for success" spans="2036|2123" Premise=""/>
+    <annotation id="ann17" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="they can become different from others, which is also a widely accepted idea for success" spans="2036|2123" Premise=""/>
+    <annotation id="ann17" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="they can become different from others, which is also a widely accepted idea for success" spans="2036|2123" Premise=""/>
+    <annotation id="ann17" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="they can become different from others, which is also a widely accepted idea for success" spans="2036|2123" Premise=""/>
+    <annotation id="ann17" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="they can become different from others, which is also a widely accepted idea for success" spans="2036|2123" Premise=""/>
+    <annotation id="ann17" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="they can become different from others, which is also a widely accepted idea for success" spans="2036|2123" Premise=""/>
+    <annotation id="ann17" words="s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35 s.5.w.36" repr="they can become different from others, which is also a widely accepted idea for success" spans="2036|2123" Premise=""/>
+    <annotation id="ann18" words="s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63" repr="Try something new can indeed make people become special" spans="2242|2297" Premise="" link.attacks="ann19"/>
+    <annotation id="ann18" words="s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63" repr="Try something new can indeed make people become special" spans="2242|2297" Premise="" link.attacks="ann19"/>
+    <annotation id="ann18" words="s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63" repr="Try something new can indeed make people become special" spans="2242|2297" Premise="" link.attacks="ann19"/>
+    <annotation id="ann18" words="s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63" repr="Try something new can indeed make people become special" spans="2242|2297" Premise="" link.attacks="ann19"/>
+    <annotation id="ann18" words="s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63" repr="Try something new can indeed make people become special" spans="2242|2297" Premise="" link.attacks="ann19"/>
+    <annotation id="ann18" words="s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63" repr="Try something new can indeed make people become special" spans="2242|2297" Premise="" link.attacks="ann19"/>
+    <annotation id="ann18" words="s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63" repr="Try something new can indeed make people become special" spans="2242|2297" Premise="" link.attacks="ann19"/>
+    <annotation id="ann18" words="s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63" repr="Try something new can indeed make people become special" spans="2242|2297" Premise="" link.attacks="ann19"/>
+    <annotation id="ann18" words="s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63" repr="Try something new can indeed make people become special" spans="2242|2297" Premise="" link.attacks="ann19"/>
+    <annotation id="ann19" words="s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69" repr="while it does not mean successful" spans="2299|2332" Premise=""/>
+    <annotation id="ann19" words="s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69" repr="while it does not mean successful" spans="2299|2332" Premise=""/>
+    <annotation id="ann19" words="s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69" repr="while it does not mean successful" spans="2299|2332" Premise=""/>
+    <annotation id="ann19" words="s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69" repr="while it does not mean successful" spans="2299|2332" Premise=""/>
+    <annotation id="ann19" words="s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69" repr="while it does not mean successful" spans="2299|2332" Premise=""/>
+    <annotation id="ann19" words="s.5.w.64 s.5.w.65 s.5.w.66 s.5.w.67 s.5.w.68 s.5.w.69" repr="while it does not mean successful" spans="2299|2332" Premise=""/>
+    <annotation id="ann2" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19" repr="doing what we already known can still leads us to succeed" spans="2391|2448" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19" repr="doing what we already known can still leads us to succeed" spans="2391|2448" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19" repr="doing what we already known can still leads us to succeed" spans="2391|2448" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19" repr="doing what we already known can still leads us to succeed" spans="2391|2448" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19" repr="doing what we already known can still leads us to succeed" spans="2391|2448" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19" repr="doing what we already known can still leads us to succeed" spans="2391|2448" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19" repr="doing what we already known can still leads us to succeed" spans="2391|2448" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19" repr="doing what we already known can still leads us to succeed" spans="2391|2448" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19" repr="doing what we already known can still leads us to succeed" spans="2391|2448" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19" repr="doing what we already known can still leads us to succeed" spans="2391|2448" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13 s.6.w.14 s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19" repr="doing what we already known can still leads us to succeed" spans="2391|2448" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32" repr="the advantages of this are relatively greater than that of the opposite" spans="2457|2528" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32" repr="the advantages of this are relatively greater than that of the opposite" spans="2457|2528" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32" repr="the advantages of this are relatively greater than that of the opposite" spans="2457|2528" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32" repr="the advantages of this are relatively greater than that of the opposite" spans="2457|2528" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32" repr="the advantages of this are relatively greater than that of the opposite" spans="2457|2528" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32" repr="the advantages of this are relatively greater than that of the opposite" spans="2457|2528" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32" repr="the advantages of this are relatively greater than that of the opposite" spans="2457|2528" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32" repr="the advantages of this are relatively greater than that of the opposite" spans="2457|2528" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32" repr="the advantages of this are relatively greater than that of the opposite" spans="2457|2528" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32" repr="the advantages of this are relatively greater than that of the opposite" spans="2457|2528" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32" repr="the advantages of this are relatively greater than that of the opposite" spans="2457|2528" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26 s.6.w.27 s.6.w.28 s.6.w.29 s.6.w.30 s.6.w.31 s.6.w.32" repr="the advantages of this are relatively greater than that of the opposite" spans="2457|2528" Claim="" Stance="For"/>
+  </annotations>
+</document>

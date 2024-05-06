@@ -1,0 +1,629 @@
+<document source="essay126">
+  <sentences>
+    <sentence id="s.0" start="0" end="68">
+      <word start="0" end="3" id="s.0.w.0">One</word>
+      <word start="4" end="6" id="s.0.w.1">or</word>
+      <word start="7" end="10" id="s.0.w.2">two</word>
+      <word start="11" end="16" id="s.0.w.3">close</word>
+      <word start="17" end="24" id="s.0.w.4">friends</word>
+      <word start="25" end="28" id="s.0.w.5">vs.</word>
+      <word start="29" end="30" id="s.0.w.6">a</word>
+      <word start="31" end="36" id="s.0.w.7">large</word>
+      <word start="37" end="43" id="s.0.w.8">number</word>
+      <word start="44" end="46" id="s.0.w.9">of</word>
+      <word start="47" end="53" id="s.0.w.10">casual</word>
+      <word start="54" end="67" id="s.0.w.11">acquaintances</word>
+    </sentence>
+    <sentence id="s.1" start="68" end="69"/>
+    <sentence id="s.2" start="69" end="305">
+      <word start="69" end="74" id="s.2.w.0">There</word>
+      <word start="75" end="77" id="s.2.w.1">is</word>
+      <word start="78" end="80" id="s.2.w.2">no</word>
+      <word start="81" end="85" id="s.2.w.3">need</word>
+      <word start="86" end="89" id="s.2.w.4">for</word>
+      <word start="90" end="92" id="s.2.w.5">me</word>
+      <word start="93" end="95" id="s.2.w.6">to</word>
+      <word start="96" end="99" id="s.2.w.7">put</word>
+      <word start="100" end="103" id="s.2.w.8">any</word>
+      <word start="104" end="112" id="s.2.w.9">emphasis</word>
+      <word start="113" end="115" id="s.2.w.10">on</word>
+      <word start="116" end="119" id="s.2.w.11">the</word>
+      <word start="120" end="129" id="s.2.w.12">advantage</word>
+      <word start="130" end="132" id="s.2.w.13">of</word>
+      <word start="133" end="139" id="s.2.w.14">having</word>
+      <word start="140" end="141" id="s.2.w.15">a</word>
+      <word start="142" end="147" id="s.2.w.16">large</word>
+      <word start="148" end="154" id="s.2.w.17">number</word>
+      <word start="155" end="157" id="s.2.w.18">of</word>
+      <word start="158" end="164" id="s.2.w.19">casual</word>
+      <word start="165" end="178" id="s.2.w.20">acquaintance.</word>
+      <word start="179" end="187" id="s.2.w.21">However,</word>
+      <word start="188" end="189" id="s.2.w.22">I</word>
+      <word start="190" end="195" id="s.2.w.23">still</word>
+      <word start="196" end="201" id="s.2.w.24">agree</word>
+      <word start="202" end="206" id="s.2.w.25">that</word>
+      <word start="207" end="211" id="s.2.w.26">it's</word>
+      <word start="212" end="218" id="s.2.w.27">better</word>
+      <word start="219" end="221" id="s.2.w.28">to</word>
+      <word start="222" end="226" id="s.2.w.29">have</word>
+      <word start="227" end="230" id="s.2.w.30">one</word>
+      <word start="231" end="233" id="s.2.w.31">or</word>
+      <word start="234" end="237" id="s.2.w.32">two</word>
+      <word start="238" end="243" id="s.2.w.33">close</word>
+      <word start="244" end="251" id="s.2.w.34">friends</word>
+      <word start="252" end="256" id="s.2.w.35">than</word>
+      <word start="257" end="259" id="s.2.w.36">to</word>
+      <word start="260" end="264" id="s.2.w.37">have</word>
+      <word start="265" end="266" id="s.2.w.38">a</word>
+      <word start="267" end="272" id="s.2.w.39">large</word>
+      <word start="273" end="279" id="s.2.w.40">number</word>
+      <word start="280" end="282" id="s.2.w.41">of</word>
+      <word start="283" end="289" id="s.2.w.42">casual</word>
+      <word start="290" end="304" id="s.2.w.43">acquaintances.</word>
+    </sentence>
+    <sentence id="s.3" start="305" end="895">
+      <word start="305" end="307" id="s.3.w.0">We</word>
+      <word start="308" end="311" id="s.3.w.1">can</word>
+      <word start="312" end="315" id="s.3.w.2">not</word>
+      <word start="316" end="320" id="s.3.w.3">deny</word>
+      <word start="321" end="325" id="s.3.w.4">that</word>
+      <word start="326" end="331" id="s.3.w.5">being</word>
+      <word start="332" end="333" id="s.3.w.6">a</word>
+      <word start="334" end="340" id="s.3.w.7">friend</word>
+      <word start="341" end="345" id="s.3.w.8">with</word>
+      <word start="346" end="353" id="s.3.w.9">someone</word>
+      <word start="354" end="356" id="s.3.w.10">is</word>
+      <word start="357" end="366" id="s.3.w.11">different</word>
+      <word start="367" end="371" id="s.3.w.12">from</word>
+      <word start="372" end="376" id="s.3.w.13">only</word>
+      <word start="377" end="382" id="s.3.w.14">being</word>
+      <word start="383" end="395" id="s.3.w.15">acquaintant.</word>
+      <word start="396" end="402" id="s.3.w.16">First,</word>
+      <word start="403" end="407" id="s.3.w.17">it's</word>
+      <word start="408" end="411" id="s.3.w.18">not</word>
+      <word start="412" end="416" id="s.3.w.19">easy</word>
+      <word start="417" end="419" id="s.3.w.20">to</word>
+      <word start="420" end="424" id="s.3.w.21">make</word>
+      <word start="425" end="431" id="s.3.w.22">friend</word>
+      <word start="432" end="436" id="s.3.w.23">with</word>
+      <word start="437" end="444" id="s.3.w.24">anyone.</word>
+      <word start="445" end="446" id="s.3.w.25">I</word>
+      <word start="447" end="454" id="s.3.w.26">believe</word>
+      <word start="455" end="462" id="s.3.w.27">friends</word>
+      <word start="463" end="466" id="s.3.w.28">are</word>
+      <word start="467" end="473" id="s.3.w.29">people</word>
+      <word start="474" end="477" id="s.3.w.30">who</word>
+      <word start="478" end="482" id="s.3.w.31">have</word>
+      <word start="483" end="488" id="s.3.w.32">great</word>
+      <word start="489" end="502" id="s.3.w.33">compatibility</word>
+      <word start="503" end="507" id="s.3.w.34">with</word>
+      <word start="508" end="512" id="s.3.w.35">each</word>
+      <word start="513" end="519" id="s.3.w.36">other.</word>
+      <word start="520" end="525" id="s.3.w.37">After</word>
+      <word start="526" end="529" id="s.3.w.38">two</word>
+      <word start="530" end="535" id="s.3.w.39">years</word>
+      <word start="536" end="538" id="s.3.w.40">in</word>
+      <word start="539" end="546" id="s.3.w.41">college</word>
+      <word start="547" end="548" id="s.3.w.42">I</word>
+      <word start="549" end="553" id="s.3.w.43">have</word>
+      <word start="554" end="559" id="s.3.w.44">found</word>
+      <word start="560" end="569" id="s.3.w.45">sometimes</word>
+      <word start="570" end="575" id="s.3.w.46">there</word>
+      <word start="576" end="578" id="s.3.w.47">is</word>
+      <word start="579" end="583" id="s.3.w.48">more</word>
+      <word start="584" end="595" id="s.3.w.49">differences</word>
+      <word start="596" end="603" id="s.3.w.50">between</word>
+      <word start="604" end="610" id="s.3.w.51">people</word>
+      <word start="611" end="615" id="s.3.w.52">than</word>
+      <word start="616" end="629" id="s.3.w.53">similarities,</word>
+      <word start="630" end="633" id="s.3.w.54">for</word>
+      <word start="634" end="636" id="s.3.w.55">we</word>
+      <word start="637" end="640" id="s.3.w.56">are</word>
+      <word start="641" end="648" id="s.3.w.57">growing</word>
+      <word start="649" end="651" id="s.3.w.58">in</word>
+      <word start="652" end="655" id="s.3.w.59">the</word>
+      <word start="656" end="665" id="s.3.w.60">different</word>
+      <word start="666" end="674" id="s.3.w.61">families</word>
+      <word start="675" end="678" id="s.3.w.62">and</word>
+      <word start="679" end="682" id="s.3.w.63">was</word>
+      <word start="683" end="691" id="s.3.w.64">educated</word>
+      <word start="692" end="694" id="s.3.w.65">in</word>
+      <word start="695" end="702" id="s.3.w.66">various</word>
+      <word start="703" end="708" id="s.3.w.67">ways.</word>
+      <word start="709" end="718" id="s.3.w.68">Sometimes</word>
+      <word start="719" end="732" id="s.3.w.69">acquaintances</word>
+      <word start="733" end="736" id="s.3.w.70">are</word>
+      <word start="737" end="741" id="s.3.w.71">just</word>
+      <word start="742" end="756" id="s.3.w.72">acquaintances.</word>
+      <word start="757" end="759" id="s.3.w.73">We</word>
+      <word start="760" end="765" id="s.3.w.74">spend</word>
+      <word start="766" end="770" id="s.3.w.75">time</word>
+      <word start="771" end="779" id="s.3.w.76">together</word>
+      <word start="780" end="783" id="s.3.w.77">but</word>
+      <word start="784" end="786" id="s.3.w.78">we</word>
+      <word start="787" end="792" id="s.3.w.79">could</word>
+      <word start="793" end="798" id="s.3.w.80">never</word>
+      <word start="799" end="801" id="s.3.w.81">be</word>
+      <word start="802" end="809" id="s.3.w.82">friend.</word>
+      <word start="810" end="813" id="s.3.w.83">So,</word>
+      <word start="814" end="818" id="s.3.w.84">it's</word>
+      <word start="819" end="823" id="s.3.w.85">much</word>
+      <word start="824" end="830" id="s.3.w.86">easier</word>
+      <word start="831" end="833" id="s.3.w.87">to</word>
+      <word start="834" end="838" id="s.3.w.88">have</word>
+      <word start="839" end="843" id="s.3.w.89">some</word>
+      <word start="844" end="850" id="s.3.w.90">casual</word>
+      <word start="851" end="864" id="s.3.w.91">acquaintances</word>
+      <word start="865" end="869" id="s.3.w.92">than</word>
+      <word start="870" end="874" id="s.3.w.93">have</word>
+      <word start="875" end="879" id="s.3.w.94">some</word>
+      <word start="880" end="885" id="s.3.w.95">close</word>
+      <word start="886" end="894" id="s.3.w.96">friends.</word>
+    </sentence>
+    <sentence id="s.4" start="895" end="1694">
+      <word start="895" end="902" id="s.4.w.0">Second,</word>
+      <word start="903" end="908" id="s.4.w.1">close</word>
+      <word start="909" end="916" id="s.4.w.2">friends</word>
+      <word start="917" end="920" id="s.4.w.3">can</word>
+      <word start="921" end="927" id="s.4.w.4">easily</word>
+      <word start="928" end="938" id="s.4.w.5">understand</word>
+      <word start="939" end="943" id="s.4.w.6">each</word>
+      <word start="944" end="950" id="s.4.w.7">others</word>
+      <word start="951" end="960" id="s.4.w.8">feelings.</word>
+      <word start="961" end="968" id="s.4.w.9">Because</word>
+      <word start="969" end="971" id="s.4.w.10">of</word>
+      <word start="972" end="975" id="s.4.w.11">the</word>
+      <word start="976" end="986" id="s.4.w.12">similarity</word>
+      <word start="987" end="988" id="s.4.w.13">I</word>
+      <word start="989" end="995" id="s.4.w.14">talked</word>
+      <word start="996" end="1003" id="s.4.w.15">before,</word>
+      <word start="1004" end="1017" id="s.4.w.16">acquaintances</word>
+      <word start="1018" end="1026" id="s.4.w.17">probably</word>
+      <word start="1027" end="1030" id="s.4.w.18">not</word>
+      <word start="1031" end="1035" id="s.4.w.19">able</word>
+      <word start="1036" end="1038" id="s.4.w.20">to</word>
+      <word start="1039" end="1049" id="s.4.w.21">understand</word>
+      <word start="1050" end="1053" id="s.4.w.22">you</word>
+      <word start="1054" end="1060" id="s.4.w.23">better</word>
+      <word start="1061" end="1065" id="s.4.w.24">than</word>
+      <word start="1066" end="1070" id="s.4.w.25">your</word>
+      <word start="1071" end="1079" id="s.4.w.26">friends.</word>
+      <word start="1080" end="1089" id="s.4.w.27">Moreover,</word>
+      <word start="1090" end="1094" id="s.4.w.28">they</word>
+      <word start="1095" end="1103" id="s.4.w.29">wouldn't</word>
+      <word start="1104" end="1108" id="s.4.w.30">even</word>
+      <word start="1109" end="1114" id="s.4.w.31">spare</word>
+      <word start="1115" end="1119" id="s.4.w.32">time</word>
+      <word start="1120" end="1122" id="s.4.w.33">to</word>
+      <word start="1123" end="1131" id="s.4.w.34">consider</word>
+      <word start="1132" end="1136" id="s.4.w.35">your</word>
+      <word start="1137" end="1146" id="s.4.w.36">feelings.</word>
+      <word start="1147" end="1155" id="s.4.w.37">Everyone</word>
+      <word start="1156" end="1160" id="s.4.w.38">play</word>
+      <word start="1161" end="1164" id="s.4.w.39">the</word>
+      <word start="1165" end="1169" id="s.4.w.40">role</word>
+      <word start="1170" end="1172" id="s.4.w.41">of</word>
+      <word start="1173" end="1185" id="s.4.w.42">acquaintance</word>
+      <word start="1186" end="1189" id="s.4.w.43">and</word>
+      <word start="1190" end="1196" id="s.4.w.44">friend</word>
+      <word start="1197" end="1199" id="s.4.w.45">at</word>
+      <word start="1200" end="1203" id="s.4.w.46">the</word>
+      <word start="1204" end="1208" id="s.4.w.47">same</word>
+      <word start="1209" end="1214" id="s.4.w.48">time.</word>
+      <word start="1215" end="1220" id="s.4.w.49">Being</word>
+      <word start="1221" end="1229" id="s.4.w.50">friendly</word>
+      <word start="1230" end="1232" id="s.4.w.51">is</word>
+      <word start="1233" end="1234" id="s.4.w.52">a</word>
+      <word start="1235" end="1239" id="s.4.w.53">good</word>
+      <word start="1240" end="1243" id="s.4.w.54">way</word>
+      <word start="1244" end="1246" id="s.4.w.55">to</word>
+      <word start="1247" end="1252" id="s.4.w.56">treat</word>
+      <word start="1253" end="1254" id="s.4.w.57">a</word>
+      <word start="1255" end="1267" id="s.4.w.58">acquaintance</word>
+      <word start="1268" end="1271" id="s.4.w.59">but</word>
+      <word start="1272" end="1275" id="s.4.w.60">way</word>
+      <word start="1276" end="1279" id="s.4.w.61">not</word>
+      <word start="1280" end="1286" id="s.4.w.62">enough</word>
+      <word start="1287" end="1290" id="s.4.w.63">for</word>
+      <word start="1291" end="1292" id="s.4.w.64">a</word>
+      <word start="1293" end="1300" id="s.4.w.65">friend.</word>
+      <word start="1301" end="1305" id="s.4.w.66">When</word>
+      <word start="1306" end="1308" id="s.4.w.67">my</word>
+      <word start="1309" end="1315" id="s.4.w.68">friend</word>
+      <word start="1316" end="1318" id="s.4.w.69">is</word>
+      <word start="1319" end="1324" id="s.4.w.70">sick,</word>
+      <word start="1325" end="1326" id="s.4.w.71">I</word>
+      <word start="1327" end="1332" id="s.4.w.72">would</word>
+      <word start="1333" end="1336" id="s.4.w.73">not</word>
+      <word start="1337" end="1341" id="s.4.w.74">only</word>
+      <word start="1342" end="1345" id="s.4.w.75">ask</word>
+      <word start="1346" end="1348" id="s.4.w.76">if</word>
+      <word start="1349" end="1351" id="s.4.w.77">he</word>
+      <word start="1352" end="1354" id="s.4.w.78">is</word>
+      <word start="1355" end="1359" id="s.4.w.79">okay</word>
+      <word start="1360" end="1364" id="s.4.w.80">like</word>
+      <word start="1365" end="1367" id="s.4.w.81">an</word>
+      <word start="1368" end="1380" id="s.4.w.82">acquaintance</word>
+      <word start="1381" end="1384" id="s.4.w.83">but</word>
+      <word start="1385" end="1387" id="s.4.w.84">do</word>
+      <word start="1388" end="1390" id="s.4.w.85">my</word>
+      <word start="1391" end="1395" id="s.4.w.86">best</word>
+      <word start="1396" end="1398" id="s.4.w.87">to</word>
+      <word start="1399" end="1403" id="s.4.w.88">make</word>
+      <word start="1404" end="1407" id="s.4.w.89">him</word>
+      <word start="1408" end="1411" id="s.4.w.90">get</word>
+      <word start="1412" end="1416" id="s.4.w.91">well</word>
+      <word start="1417" end="1419" id="s.4.w.92">as</word>
+      <word start="1420" end="1424" id="s.4.w.93">soon</word>
+      <word start="1425" end="1427" id="s.4.w.94">as</word>
+      <word start="1428" end="1437" id="s.4.w.95">possible.</word>
+      <word start="1438" end="1440" id="s.4.w.96">If</word>
+      <word start="1441" end="1443" id="s.4.w.97">my</word>
+      <word start="1444" end="1450" id="s.4.w.98">friend</word>
+      <word start="1451" end="1453" id="s.4.w.99">is</word>
+      <word start="1454" end="1459" id="s.4.w.100">going</word>
+      <word start="1460" end="1462" id="s.4.w.101">to</word>
+      <word start="1463" end="1466" id="s.4.w.102">the</word>
+      <word start="1467" end="1472" id="s.4.w.103">wrong</word>
+      <word start="1473" end="1482" id="s.4.w.104">direction</word>
+      <word start="1483" end="1485" id="s.4.w.105">in</word>
+      <word start="1486" end="1489" id="s.4.w.106">his</word>
+      <word start="1490" end="1494" id="s.4.w.107">life</word>
+      <word start="1495" end="1501" id="s.4.w.108">trail,</word>
+      <word start="1502" end="1503" id="s.4.w.109">I</word>
+      <word start="1504" end="1508" id="s.4.w.110">will</word>
+      <word start="1509" end="1512" id="s.4.w.111">try</word>
+      <word start="1513" end="1515" id="s.4.w.112">my</word>
+      <word start="1516" end="1520" id="s.4.w.113">best</word>
+      <word start="1521" end="1523" id="s.4.w.114">to</word>
+      <word start="1524" end="1528" id="s.4.w.115">pull</word>
+      <word start="1529" end="1532" id="s.4.w.116">him</word>
+      <word start="1533" end="1538" id="s.4.w.117">back,</word>
+      <word start="1539" end="1542" id="s.4.w.118">but</word>
+      <word start="1543" end="1546" id="s.4.w.119">not</word>
+      <word start="1547" end="1552" id="s.4.w.120">stand</word>
+      <word start="1553" end="1556" id="s.4.w.121">and</word>
+      <word start="1557" end="1562" id="s.4.w.122">stare</word>
+      <word start="1563" end="1567" id="s.4.w.123">like</word>
+      <word start="1568" end="1572" id="s.4.w.124">it's</word>
+      <word start="1573" end="1576" id="s.4.w.125">not</word>
+      <word start="1577" end="1579" id="s.4.w.126">of</word>
+      <word start="1580" end="1582" id="s.4.w.127">my</word>
+      <word start="1583" end="1592" id="s.4.w.128">business.</word>
+      <word start="1593" end="1596" id="s.4.w.129">And</word>
+      <word start="1597" end="1598" id="s.4.w.130">I</word>
+      <word start="1599" end="1606" id="s.4.w.131">believe</word>
+      <word start="1607" end="1609" id="s.4.w.132">my</word>
+      <word start="1610" end="1616" id="s.4.w.133">friend</word>
+      <word start="1617" end="1621" id="s.4.w.134">will</word>
+      <word start="1622" end="1624" id="s.4.w.135">do</word>
+      <word start="1625" end="1628" id="s.4.w.136">the</word>
+      <word start="1629" end="1633" id="s.4.w.137">same</word>
+      <word start="1634" end="1636" id="s.4.w.138">to</word>
+      <word start="1637" end="1640" id="s.4.w.139">me.</word>
+      <word start="1641" end="1643" id="s.4.w.140">In</word>
+      <word start="1644" end="1655" id="s.4.w.141">conclusion,</word>
+      <word start="1656" end="1657" id="s.4.w.142">a</word>
+      <word start="1658" end="1664" id="s.4.w.143">friend</word>
+      <word start="1665" end="1667" id="s.4.w.144">is</word>
+      <word start="1668" end="1669" id="s.4.w.145">a</word>
+      <word start="1670" end="1676" id="s.4.w.146">person</word>
+      <word start="1677" end="1680" id="s.4.w.147">you</word>
+      <word start="1681" end="1685" id="s.4.w.148">care</word>
+      <word start="1686" end="1692" id="s.4.w.149">about.</word>
+    </sentence>
+    <sentence id="s.5" start="1694" end="1977">
+      <word start="1694" end="1696" id="s.5.w.0">To</word>
+      <word start="1697" end="1700" id="s.5.w.1">me,</word>
+      <word start="1701" end="1708" id="s.5.w.2">friends</word>
+      <word start="1709" end="1712" id="s.5.w.3">are</word>
+      <word start="1713" end="1716" id="s.5.w.4">the</word>
+      <word start="1717" end="1721" id="s.5.w.5">most</word>
+      <word start="1722" end="1731" id="s.5.w.6">important</word>
+      <word start="1732" end="1738" id="s.5.w.7">people</word>
+      <word start="1739" end="1741" id="s.5.w.8">in</word>
+      <word start="1742" end="1744" id="s.5.w.9">my</word>
+      <word start="1745" end="1749" id="s.5.w.10">life</word>
+      <word start="1750" end="1756" id="s.5.w.11">second</word>
+      <word start="1757" end="1759" id="s.5.w.12">to</word>
+      <word start="1760" end="1762" id="s.5.w.13">my</word>
+      <word start="1763" end="1770" id="s.5.w.14">family.</word>
+      <word start="1771" end="1772" id="s.5.w.15">I</word>
+      <word start="1773" end="1775" id="s.5.w.16">am</word>
+      <word start="1776" end="1779" id="s.5.w.17">the</word>
+      <word start="1780" end="1784" id="s.5.w.18">kind</word>
+      <word start="1785" end="1787" id="s.5.w.19">of</word>
+      <word start="1788" end="1794" id="s.5.w.20">person</word>
+      <word start="1795" end="1798" id="s.5.w.21">who</word>
+      <word start="1799" end="1802" id="s.5.w.22">has</word>
+      <word start="1803" end="1807" id="s.5.w.23">only</word>
+      <word start="1808" end="1811" id="s.5.w.24">one</word>
+      <word start="1812" end="1814" id="s.5.w.25">or</word>
+      <word start="1815" end="1818" id="s.5.w.26">two</word>
+      <word start="1819" end="1824" id="s.5.w.27">close</word>
+      <word start="1825" end="1833" id="s.5.w.28">friends,</word>
+      <word start="1834" end="1837" id="s.5.w.29">and</word>
+      <word start="1838" end="1839" id="s.5.w.30">I</word>
+      <word start="1840" end="1842" id="s.5.w.31">am</word>
+      <word start="1843" end="1848" id="s.5.w.32">fully</word>
+      <word start="1849" end="1856" id="s.5.w.33">content</word>
+      <word start="1857" end="1861" id="s.5.w.34">that</word>
+      <word start="1862" end="1863" id="s.5.w.35">I</word>
+      <word start="1864" end="1868" id="s.5.w.36">have</word>
+      <word start="1869" end="1873" id="s.5.w.37">such</word>
+      <word start="1874" end="1878" id="s.5.w.38">nice</word>
+      <word start="1879" end="1887" id="s.5.w.39">friends.</word>
+      <word start="1888" end="1890" id="s.5.w.40">If</word>
+      <word start="1891" end="1898" id="s.5.w.41">someone</word>
+      <word start="1899" end="1907" id="s.5.w.42">exchange</word>
+      <word start="1908" end="1910" id="s.5.w.43">my</word>
+      <word start="1911" end="1918" id="s.5.w.44">friends</word>
+      <word start="1919" end="1923" id="s.5.w.45">with</word>
+      <word start="1924" end="1933" id="s.5.w.46">thousands</word>
+      <word start="1934" end="1936" id="s.5.w.47">of</word>
+      <word start="1937" end="1951" id="s.5.w.48">acquaintances,</word>
+      <word start="1952" end="1953" id="s.5.w.49">I</word>
+      <word start="1954" end="1958" id="s.5.w.50">will</word>
+      <word start="1959" end="1969" id="s.5.w.51">definitely</word>
+      <word start="1970" end="1973" id="s.5.w.52">say</word>
+      <word start="1974" end="1977" id="s.5.w.53">NO.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann2" words="s.2.w.26 s.2.w.27 s.2.w.28 s.2.w.29 s.2.w.30 s.2.w.31 s.2.w.32 s.2.w.33 s.2.w.34 s.2.w.35 s.2.w.36 s.2.w.37 s.2.w.38 s.2.w.39 s.2.w.40 s.2.w.41 s.2.w.42 s.2.w.43" repr="it's better to have one or two close friends than to have a large number of casual acquaintances" spans="207|303" MajorClaim=""/>
+    <annotation id="ann3" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="being a friend with someone is different from only being acquaintant" spans="326|394" Premise="" link.supports="ann4 ann5 ann6"/>
+    <annotation id="ann3" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="being a friend with someone is different from only being acquaintant" spans="326|394" Premise="" link.supports="ann4 ann5 ann6"/>
+    <annotation id="ann3" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="being a friend with someone is different from only being acquaintant" spans="326|394" Premise="" link.supports="ann4 ann5 ann6"/>
+    <annotation id="ann3" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="being a friend with someone is different from only being acquaintant" spans="326|394" Premise="" link.supports="ann4 ann5 ann6"/>
+    <annotation id="ann3" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="being a friend with someone is different from only being acquaintant" spans="326|394" Premise="" link.supports="ann4 ann5 ann6"/>
+    <annotation id="ann3" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="being a friend with someone is different from only being acquaintant" spans="326|394" Premise="" link.supports="ann4 ann5 ann6"/>
+    <annotation id="ann3" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="being a friend with someone is different from only being acquaintant" spans="326|394" Premise="" link.supports="ann4 ann5 ann6"/>
+    <annotation id="ann3" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="being a friend with someone is different from only being acquaintant" spans="326|394" Premise="" link.supports="ann4 ann5 ann6"/>
+    <annotation id="ann3" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="being a friend with someone is different from only being acquaintant" spans="326|394" Premise="" link.supports="ann4 ann5 ann6"/>
+    <annotation id="ann3" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="being a friend with someone is different from only being acquaintant" spans="326|394" Premise="" link.supports="ann4 ann5 ann6"/>
+    <annotation id="ann3" words="s.3.w.5 s.3.w.6 s.3.w.7 s.3.w.8 s.3.w.9 s.3.w.10 s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15" repr="being a friend with someone is different from only being acquaintant" spans="326|394" Premise="" link.supports="ann4 ann5 ann6"/>
+    <annotation id="ann4" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24" repr="it's not easy to make friend with anyone" spans="403|443" Premise=""/>
+    <annotation id="ann4" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24" repr="it's not easy to make friend with anyone" spans="403|443" Premise=""/>
+    <annotation id="ann4" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24" repr="it's not easy to make friend with anyone" spans="403|443" Premise=""/>
+    <annotation id="ann4" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24" repr="it's not easy to make friend with anyone" spans="403|443" Premise=""/>
+    <annotation id="ann4" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24" repr="it's not easy to make friend with anyone" spans="403|443" Premise=""/>
+    <annotation id="ann4" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24" repr="it's not easy to make friend with anyone" spans="403|443" Premise=""/>
+    <annotation id="ann4" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24" repr="it's not easy to make friend with anyone" spans="403|443" Premise=""/>
+    <annotation id="ann4" words="s.3.w.17 s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24" repr="it's not easy to make friend with anyone" spans="403|443" Premise=""/>
+    <annotation id="ann5" words="s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36" repr="friends are people who have great compatibility with each other" spans="455|518" Premise=""/>
+    <annotation id="ann5" words="s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36" repr="friends are people who have great compatibility with each other" spans="455|518" Premise=""/>
+    <annotation id="ann5" words="s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36" repr="friends are people who have great compatibility with each other" spans="455|518" Premise=""/>
+    <annotation id="ann5" words="s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36" repr="friends are people who have great compatibility with each other" spans="455|518" Premise=""/>
+    <annotation id="ann5" words="s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36" repr="friends are people who have great compatibility with each other" spans="455|518" Premise=""/>
+    <annotation id="ann5" words="s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36" repr="friends are people who have great compatibility with each other" spans="455|518" Premise=""/>
+    <annotation id="ann5" words="s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36" repr="friends are people who have great compatibility with each other" spans="455|518" Premise=""/>
+    <annotation id="ann5" words="s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36" repr="friends are people who have great compatibility with each other" spans="455|518" Premise=""/>
+    <annotation id="ann5" words="s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36" repr="friends are people who have great compatibility with each other" spans="455|518" Premise=""/>
+    <annotation id="ann5" words="s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36" repr="friends are people who have great compatibility with each other" spans="455|518" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann6" words="s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40 s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48 s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67" repr="After two years in college I have found sometimes there is more differences between people than similarities, for we are growing in the different families and was educated in various ways" spans="520|707" Premise=""/>
+    <annotation id="ann7" words="s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="Sometimes acquaintances are just acquaintances" spans="709|755" Premise=""/>
+    <annotation id="ann7" words="s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="Sometimes acquaintances are just acquaintances" spans="709|755" Premise=""/>
+    <annotation id="ann7" words="s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="Sometimes acquaintances are just acquaintances" spans="709|755" Premise=""/>
+    <annotation id="ann7" words="s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="Sometimes acquaintances are just acquaintances" spans="709|755" Premise=""/>
+    <annotation id="ann7" words="s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71 s.3.w.72" repr="Sometimes acquaintances are just acquaintances" spans="709|755" Premise=""/>
+    <annotation id="ann8" words="s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="We spend time together but we could never be friend" spans="757|808" Premise=""/>
+    <annotation id="ann8" words="s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="We spend time together but we could never be friend" spans="757|808" Premise=""/>
+    <annotation id="ann8" words="s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="We spend time together but we could never be friend" spans="757|808" Premise=""/>
+    <annotation id="ann8" words="s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="We spend time together but we could never be friend" spans="757|808" Premise=""/>
+    <annotation id="ann8" words="s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="We spend time together but we could never be friend" spans="757|808" Premise=""/>
+    <annotation id="ann8" words="s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="We spend time together but we could never be friend" spans="757|808" Premise=""/>
+    <annotation id="ann8" words="s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="We spend time together but we could never be friend" spans="757|808" Premise=""/>
+    <annotation id="ann8" words="s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="We spend time together but we could never be friend" spans="757|808" Premise=""/>
+    <annotation id="ann8" words="s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="We spend time together but we could never be friend" spans="757|808" Premise=""/>
+    <annotation id="ann8" words="s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82" repr="We spend time together but we could never be friend" spans="757|808" Premise=""/>
+    <annotation id="ann1" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="it's much easier to have some casual acquaintances than have some close friends" spans="814|893" Claim="" Stance="For" link.supports="ann7 ann8 ann3"/>
+    <annotation id="ann1" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="it's much easier to have some casual acquaintances than have some close friends" spans="814|893" Claim="" Stance="For" link.supports="ann7 ann8 ann3"/>
+    <annotation id="ann1" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="it's much easier to have some casual acquaintances than have some close friends" spans="814|893" Claim="" Stance="For" link.supports="ann7 ann8 ann3"/>
+    <annotation id="ann1" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="it's much easier to have some casual acquaintances than have some close friends" spans="814|893" Claim="" Stance="For" link.supports="ann7 ann8 ann3"/>
+    <annotation id="ann1" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="it's much easier to have some casual acquaintances than have some close friends" spans="814|893" Claim="" Stance="For" link.supports="ann7 ann8 ann3"/>
+    <annotation id="ann1" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="it's much easier to have some casual acquaintances than have some close friends" spans="814|893" Claim="" Stance="For" link.supports="ann7 ann8 ann3"/>
+    <annotation id="ann1" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="it's much easier to have some casual acquaintances than have some close friends" spans="814|893" Claim="" Stance="For" link.supports="ann7 ann8 ann3"/>
+    <annotation id="ann1" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="it's much easier to have some casual acquaintances than have some close friends" spans="814|893" Claim="" Stance="For" link.supports="ann7 ann8 ann3"/>
+    <annotation id="ann1" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="it's much easier to have some casual acquaintances than have some close friends" spans="814|893" Claim="" Stance="For" link.supports="ann7 ann8 ann3"/>
+    <annotation id="ann1" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="it's much easier to have some casual acquaintances than have some close friends" spans="814|893" Claim="" Stance="For" link.supports="ann7 ann8 ann3"/>
+    <annotation id="ann1" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="it's much easier to have some casual acquaintances than have some close friends" spans="814|893" Claim="" Stance="For" link.supports="ann7 ann8 ann3"/>
+    <annotation id="ann1" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="it's much easier to have some casual acquaintances than have some close friends" spans="814|893" Claim="" Stance="For" link.supports="ann7 ann8 ann3"/>
+    <annotation id="ann1" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96" repr="it's much easier to have some casual acquaintances than have some close friends" spans="814|893" Claim="" Stance="For" link.supports="ann7 ann8 ann3"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8" repr="close friends can easily understand each others feelings" spans="903|959" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8" repr="close friends can easily understand each others feelings" spans="903|959" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8" repr="close friends can easily understand each others feelings" spans="903|959" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8" repr="close friends can easily understand each others feelings" spans="903|959" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8" repr="close friends can easily understand each others feelings" spans="903|959" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8" repr="close friends can easily understand each others feelings" spans="903|959" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8" repr="close friends can easily understand each others feelings" spans="903|959" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann9" words="s.4.w.1 s.4.w.2 s.4.w.3 s.4.w.4 s.4.w.5 s.4.w.6 s.4.w.7 s.4.w.8" repr="close friends can easily understand each others feelings" spans="903|959" Claim="" Stance="For" link.supports="ann10 ann11 ann12 ann13"/>
+    <annotation id="ann10" words="s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26" repr="acquaintances probably not able to understand you better than your friends" spans="1004|1078" Premise=""/>
+    <annotation id="ann10" words="s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26" repr="acquaintances probably not able to understand you better than your friends" spans="1004|1078" Premise=""/>
+    <annotation id="ann10" words="s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26" repr="acquaintances probably not able to understand you better than your friends" spans="1004|1078" Premise=""/>
+    <annotation id="ann10" words="s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26" repr="acquaintances probably not able to understand you better than your friends" spans="1004|1078" Premise=""/>
+    <annotation id="ann10" words="s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26" repr="acquaintances probably not able to understand you better than your friends" spans="1004|1078" Premise=""/>
+    <annotation id="ann10" words="s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26" repr="acquaintances probably not able to understand you better than your friends" spans="1004|1078" Premise=""/>
+    <annotation id="ann10" words="s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26" repr="acquaintances probably not able to understand you better than your friends" spans="1004|1078" Premise=""/>
+    <annotation id="ann10" words="s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26" repr="acquaintances probably not able to understand you better than your friends" spans="1004|1078" Premise=""/>
+    <annotation id="ann10" words="s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26" repr="acquaintances probably not able to understand you better than your friends" spans="1004|1078" Premise=""/>
+    <annotation id="ann10" words="s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26" repr="acquaintances probably not able to understand you better than your friends" spans="1004|1078" Premise=""/>
+    <annotation id="ann10" words="s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23 s.4.w.24 s.4.w.25 s.4.w.26" repr="acquaintances probably not able to understand you better than your friends" spans="1004|1078" Premise=""/>
+    <annotation id="ann11" words="s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="they wouldn't even spare time to consider your feelings" spans="1090|1145" Premise=""/>
+    <annotation id="ann11" words="s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="they wouldn't even spare time to consider your feelings" spans="1090|1145" Premise=""/>
+    <annotation id="ann11" words="s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="they wouldn't even spare time to consider your feelings" spans="1090|1145" Premise=""/>
+    <annotation id="ann11" words="s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="they wouldn't even spare time to consider your feelings" spans="1090|1145" Premise=""/>
+    <annotation id="ann11" words="s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="they wouldn't even spare time to consider your feelings" spans="1090|1145" Premise=""/>
+    <annotation id="ann11" words="s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="they wouldn't even spare time to consider your feelings" spans="1090|1145" Premise=""/>
+    <annotation id="ann11" words="s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="they wouldn't even spare time to consider your feelings" spans="1090|1145" Premise=""/>
+    <annotation id="ann11" words="s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="they wouldn't even spare time to consider your feelings" spans="1090|1145" Premise=""/>
+    <annotation id="ann11" words="s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36" repr="they wouldn't even spare time to consider your feelings" spans="1090|1145" Premise=""/>
+    <annotation id="ann12" words="s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48" repr="Everyone play the role of acquaintance and friend at the same time" spans="1147|1213" Premise=""/>
+    <annotation id="ann12" words="s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48" repr="Everyone play the role of acquaintance and friend at the same time" spans="1147|1213" Premise=""/>
+    <annotation id="ann12" words="s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48" repr="Everyone play the role of acquaintance and friend at the same time" spans="1147|1213" Premise=""/>
+    <annotation id="ann12" words="s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48" repr="Everyone play the role of acquaintance and friend at the same time" spans="1147|1213" Premise=""/>
+    <annotation id="ann12" words="s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48" repr="Everyone play the role of acquaintance and friend at the same time" spans="1147|1213" Premise=""/>
+    <annotation id="ann12" words="s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48" repr="Everyone play the role of acquaintance and friend at the same time" spans="1147|1213" Premise=""/>
+    <annotation id="ann12" words="s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48" repr="Everyone play the role of acquaintance and friend at the same time" spans="1147|1213" Premise=""/>
+    <annotation id="ann12" words="s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48" repr="Everyone play the role of acquaintance and friend at the same time" spans="1147|1213" Premise=""/>
+    <annotation id="ann12" words="s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48" repr="Everyone play the role of acquaintance and friend at the same time" spans="1147|1213" Premise=""/>
+    <annotation id="ann12" words="s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48" repr="Everyone play the role of acquaintance and friend at the same time" spans="1147|1213" Premise=""/>
+    <annotation id="ann12" words="s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48" repr="Everyone play the role of acquaintance and friend at the same time" spans="1147|1213" Premise=""/>
+    <annotation id="ann12" words="s.4.w.37 s.4.w.38 s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48" repr="Everyone play the role of acquaintance and friend at the same time" spans="1147|1213" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann13" words="s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62 s.4.w.63 s.4.w.64 s.4.w.65" repr="Being friendly is a good way to treat a acquaintance but way not enough for a friend" spans="1215|1299" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann14" words="s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71 s.4.w.72 s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80 s.4.w.81 s.4.w.82 s.4.w.83 s.4.w.84 s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95" repr="When my friend is sick, I would not only ask if he is okay like an acquaintance but do my best to make him get well as soon as possible" spans="1301|1436" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann15" words="s.4.w.96 s.4.w.97 s.4.w.98 s.4.w.99 s.4.w.100 s.4.w.101 s.4.w.102 s.4.w.103 s.4.w.104 s.4.w.105 s.4.w.106 s.4.w.107 s.4.w.108 s.4.w.109 s.4.w.110 s.4.w.111 s.4.w.112 s.4.w.113 s.4.w.114 s.4.w.115 s.4.w.116 s.4.w.117 s.4.w.118 s.4.w.119 s.4.w.120 s.4.w.121 s.4.w.122 s.4.w.123 s.4.w.124 s.4.w.125 s.4.w.126 s.4.w.127 s.4.w.128" repr="If my friend is going to the wrong direction in his life trail, I will try my best to pull him back, but not stand and stare like it's not of my business" spans="1438|1591" Premise=""/>
+    <annotation id="ann16" words="s.4.w.132 s.4.w.133 s.4.w.134 s.4.w.135 s.4.w.136 s.4.w.137 s.4.w.138 s.4.w.139" repr="my friend will do the same to me" spans="1607|1639" Premise=""/>
+    <annotation id="ann16" words="s.4.w.132 s.4.w.133 s.4.w.134 s.4.w.135 s.4.w.136 s.4.w.137 s.4.w.138 s.4.w.139" repr="my friend will do the same to me" spans="1607|1639" Premise=""/>
+    <annotation id="ann16" words="s.4.w.132 s.4.w.133 s.4.w.134 s.4.w.135 s.4.w.136 s.4.w.137 s.4.w.138 s.4.w.139" repr="my friend will do the same to me" spans="1607|1639" Premise=""/>
+    <annotation id="ann16" words="s.4.w.132 s.4.w.133 s.4.w.134 s.4.w.135 s.4.w.136 s.4.w.137 s.4.w.138 s.4.w.139" repr="my friend will do the same to me" spans="1607|1639" Premise=""/>
+    <annotation id="ann16" words="s.4.w.132 s.4.w.133 s.4.w.134 s.4.w.135 s.4.w.136 s.4.w.137 s.4.w.138 s.4.w.139" repr="my friend will do the same to me" spans="1607|1639" Premise=""/>
+    <annotation id="ann16" words="s.4.w.132 s.4.w.133 s.4.w.134 s.4.w.135 s.4.w.136 s.4.w.137 s.4.w.138 s.4.w.139" repr="my friend will do the same to me" spans="1607|1639" Premise=""/>
+    <annotation id="ann16" words="s.4.w.132 s.4.w.133 s.4.w.134 s.4.w.135 s.4.w.136 s.4.w.137 s.4.w.138 s.4.w.139" repr="my friend will do the same to me" spans="1607|1639" Premise=""/>
+    <annotation id="ann16" words="s.4.w.132 s.4.w.133 s.4.w.134 s.4.w.135 s.4.w.136 s.4.w.137 s.4.w.138 s.4.w.139" repr="my friend will do the same to me" spans="1607|1639" Premise=""/>
+    <annotation id="ann17" words="s.4.w.142 s.4.w.143 s.4.w.144 s.4.w.145 s.4.w.146 s.4.w.147 s.4.w.148 s.4.w.149" repr="a friend is a person you care about" spans="1656|1691" Claim="" Stance="For" link.supports="ann14 ann15 ann16"/>
+    <annotation id="ann17" words="s.4.w.142 s.4.w.143 s.4.w.144 s.4.w.145 s.4.w.146 s.4.w.147 s.4.w.148 s.4.w.149" repr="a friend is a person you care about" spans="1656|1691" Claim="" Stance="For" link.supports="ann14 ann15 ann16"/>
+    <annotation id="ann17" words="s.4.w.142 s.4.w.143 s.4.w.144 s.4.w.145 s.4.w.146 s.4.w.147 s.4.w.148 s.4.w.149" repr="a friend is a person you care about" spans="1656|1691" Claim="" Stance="For" link.supports="ann14 ann15 ann16"/>
+    <annotation id="ann17" words="s.4.w.142 s.4.w.143 s.4.w.144 s.4.w.145 s.4.w.146 s.4.w.147 s.4.w.148 s.4.w.149" repr="a friend is a person you care about" spans="1656|1691" Claim="" Stance="For" link.supports="ann14 ann15 ann16"/>
+    <annotation id="ann17" words="s.4.w.142 s.4.w.143 s.4.w.144 s.4.w.145 s.4.w.146 s.4.w.147 s.4.w.148 s.4.w.149" repr="a friend is a person you care about" spans="1656|1691" Claim="" Stance="For" link.supports="ann14 ann15 ann16"/>
+    <annotation id="ann17" words="s.4.w.142 s.4.w.143 s.4.w.144 s.4.w.145 s.4.w.146 s.4.w.147 s.4.w.148 s.4.w.149" repr="a friend is a person you care about" spans="1656|1691" Claim="" Stance="For" link.supports="ann14 ann15 ann16"/>
+    <annotation id="ann17" words="s.4.w.142 s.4.w.143 s.4.w.144 s.4.w.145 s.4.w.146 s.4.w.147 s.4.w.148 s.4.w.149" repr="a friend is a person you care about" spans="1656|1691" Claim="" Stance="For" link.supports="ann14 ann15 ann16"/>
+    <annotation id="ann17" words="s.4.w.142 s.4.w.143 s.4.w.144 s.4.w.145 s.4.w.146 s.4.w.147 s.4.w.148 s.4.w.149" repr="a friend is a person you care about" spans="1656|1691" Claim="" Stance="For" link.supports="ann14 ann15 ann16"/>
+    <annotation id="ann18" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="friends are the most important people in my life second to my family" spans="1701|1769" MajorClaim=""/>
+    <annotation id="ann18" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="friends are the most important people in my life second to my family" spans="1701|1769" MajorClaim=""/>
+    <annotation id="ann18" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="friends are the most important people in my life second to my family" spans="1701|1769" MajorClaim=""/>
+    <annotation id="ann18" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="friends are the most important people in my life second to my family" spans="1701|1769" MajorClaim=""/>
+    <annotation id="ann18" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="friends are the most important people in my life second to my family" spans="1701|1769" MajorClaim=""/>
+    <annotation id="ann18" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="friends are the most important people in my life second to my family" spans="1701|1769" MajorClaim=""/>
+    <annotation id="ann18" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="friends are the most important people in my life second to my family" spans="1701|1769" MajorClaim=""/>
+    <annotation id="ann18" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="friends are the most important people in my life second to my family" spans="1701|1769" MajorClaim=""/>
+    <annotation id="ann18" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="friends are the most important people in my life second to my family" spans="1701|1769" MajorClaim=""/>
+    <annotation id="ann18" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="friends are the most important people in my life second to my family" spans="1701|1769" MajorClaim=""/>
+    <annotation id="ann18" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="friends are the most important people in my life second to my family" spans="1701|1769" MajorClaim=""/>
+    <annotation id="ann18" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="friends are the most important people in my life second to my family" spans="1701|1769" MajorClaim=""/>
+    <annotation id="ann18" words="s.5.w.2 s.5.w.3 s.5.w.4 s.5.w.5 s.5.w.6 s.5.w.7 s.5.w.8 s.5.w.9 s.5.w.10 s.5.w.11 s.5.w.12 s.5.w.13 s.5.w.14" repr="friends are the most important people in my life second to my family" spans="1701|1769" MajorClaim=""/>
+  </annotations>
+</document>

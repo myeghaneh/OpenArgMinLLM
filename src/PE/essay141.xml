@@ -1,0 +1,775 @@
+<document source="essay141">
+  <sentences>
+    <sentence id="s.0" start="0" end="16">
+      <word start="0" end="4" id="s.0.w.0">More</word>
+      <word start="5" end="15" id="s.0.w.1">convincing</word>
+    </sentence>
+    <sentence id="s.1" start="16" end="17"/>
+    <sentence id="s.2" start="17" end="521">
+      <word start="17" end="22" id="s.2.w.0">There</word>
+      <word start="23" end="25" id="s.2.w.1">is</word>
+      <word start="26" end="27" id="s.2.w.2">a</word>
+      <word start="28" end="33" id="s.2.w.3">hotly</word>
+      <word start="34" end="41" id="s.2.w.4">debated</word>
+      <word start="42" end="47" id="s.2.w.5">issue</word>
+      <word start="48" end="52" id="s.2.w.6">over</word>
+      <word start="53" end="60" id="s.2.w.7">whether</word>
+      <word start="61" end="73" id="s.2.w.8">face-to-face</word>
+      <word start="74" end="87" id="s.2.w.9">communication</word>
+      <word start="88" end="90" id="s.2.w.10">is</word>
+      <word start="91" end="97" id="s.2.w.11">better</word>
+      <word start="98" end="102" id="s.2.w.12">than</word>
+      <word start="103" end="108" id="s.2.w.13">other</word>
+      <word start="109" end="114" id="s.2.w.14">kinds</word>
+      <word start="115" end="117" id="s.2.w.15">of</word>
+      <word start="118" end="132" id="s.2.w.16">communication,</word>
+      <word start="133" end="136" id="s.2.w.17">and</word>
+      <word start="137" end="141" id="s.2.w.18">this</word>
+      <word start="142" end="147" id="s.2.w.19">topic</word>
+      <word start="148" end="151" id="s.2.w.20">can</word>
+      <word start="152" end="156" id="s.2.w.21">also</word>
+      <word start="157" end="159" id="s.2.w.22">be</word>
+      <word start="160" end="170" id="s.2.w.23">approached</word>
+      <word start="171" end="175" id="s.2.w.24">from</word>
+      <word start="176" end="183" id="s.2.w.25">several</word>
+      <word start="184" end="193" id="s.2.w.26">different</word>
+      <word start="194" end="200" id="s.2.w.27">angles</word>
+      <word start="201" end="204" id="s.2.w.28">due</word>
+      <word start="205" end="207" id="s.2.w.29">to</word>
+      <word start="208" end="211" id="s.2.w.30">its</word>
+      <word start="212" end="223" id="s.2.w.31">complexity.</word>
+      <word start="224" end="228" id="s.2.w.32">Some</word>
+      <word start="229" end="235" id="s.2.w.33">people</word>
+      <word start="236" end="240" id="s.2.w.34">tend</word>
+      <word start="241" end="243" id="s.2.w.35">to</word>
+      <word start="244" end="251" id="s.2.w.36">believe</word>
+      <word start="252" end="256" id="s.2.w.37">that</word>
+      <word start="257" end="270" id="s.2.w.38">communication</word>
+      <word start="271" end="273" id="s.2.w.39">in</word>
+      <word start="274" end="280" id="s.2.w.40">person</word>
+      <word start="281" end="283" id="s.2.w.41">is</word>
+      <word start="284" end="287" id="s.2.w.42">the</word>
+      <word start="288" end="292" id="s.2.w.43">best</word>
+      <word start="293" end="296" id="s.2.w.44">way</word>
+      <word start="297" end="299" id="s.2.w.45">of</word>
+      <word start="300" end="311" id="s.2.w.46">expression,</word>
+      <word start="312" end="317" id="s.2.w.47">while</word>
+      <word start="318" end="324" id="s.2.w.48">others</word>
+      <word start="325" end="329" id="s.2.w.49">seem</word>
+      <word start="330" end="332" id="s.2.w.50">to</word>
+      <word start="333" end="338" id="s.2.w.51">stand</word>
+      <word start="339" end="341" id="s.2.w.52">on</word>
+      <word start="342" end="345" id="s.2.w.53">the</word>
+      <word start="346" end="354" id="s.2.w.54">opposite</word>
+      <word start="355" end="364" id="s.2.w.55">position.</word>
+      <word start="365" end="370" id="s.2.w.56">After</word>
+      <word start="371" end="377" id="s.2.w.57">deeply</word>
+      <word start="378" end="387" id="s.2.w.58">pondering</word>
+      <word start="388" end="392" id="s.2.w.59">over</word>
+      <word start="393" end="397" id="s.2.w.60">this</word>
+      <word start="398" end="404" id="s.2.w.61">issue,</word>
+      <word start="405" end="406" id="s.2.w.62">I</word>
+      <word start="407" end="411" id="s.2.w.63">also</word>
+      <word start="412" end="419" id="s.2.w.64">develop</word>
+      <word start="420" end="422" id="s.2.w.65">my</word>
+      <word start="423" end="426" id="s.2.w.66">own</word>
+      <word start="427" end="439" id="s.2.w.67">perspective.</word>
+      <word start="440" end="441" id="s.2.w.68">I</word>
+      <word start="442" end="447" id="s.2.w.69">favor</word>
+      <word start="448" end="451" id="s.2.w.70">the</word>
+      <word start="452" end="459" id="s.2.w.71">former;</word>
+      <word start="460" end="464" id="s.2.w.72">that</word>
+      <word start="465" end="468" id="s.2.w.73">is,</word>
+      <word start="469" end="470" id="s.2.w.74">I</word>
+      <word start="471" end="476" id="s.2.w.75">agree</word>
+      <word start="477" end="481" id="s.2.w.76">that</word>
+      <word start="482" end="494" id="s.2.w.77">face-to-face</word>
+      <word start="495" end="508" id="s.2.w.78">communication</word>
+      <word start="509" end="511" id="s.2.w.79">is</word>
+      <word start="512" end="519" id="s.2.w.80">better.</word>
+    </sentence>
+    <sentence id="s.3" start="521" end="1263">
+      <word start="521" end="524" id="s.3.w.0">The</word>
+      <word start="525" end="530" id="s.3.w.1">first</word>
+      <word start="531" end="534" id="s.3.w.2">and</word>
+      <word start="535" end="543" id="s.3.w.3">foremost</word>
+      <word start="544" end="550" id="s.3.w.4">reason</word>
+      <word start="551" end="555" id="s.3.w.5">lies</word>
+      <word start="556" end="558" id="s.3.w.6">in</word>
+      <word start="559" end="562" id="s.3.w.7">the</word>
+      <word start="563" end="573" id="s.3.w.8">inevitable</word>
+      <word start="574" end="578" id="s.3.w.9">fact</word>
+      <word start="579" end="583" id="s.3.w.10">that</word>
+      <word start="584" end="597" id="s.3.w.11">communicating</word>
+      <word start="598" end="600" id="s.3.w.12">in</word>
+      <word start="601" end="607" id="s.3.w.13">person</word>
+      <word start="608" end="611" id="s.3.w.14">can</word>
+      <word start="612" end="614" id="s.3.w.15">be</word>
+      <word start="615" end="619" id="s.3.w.16">more</word>
+      <word start="620" end="631" id="s.3.w.17">convincing.</word>
+      <word start="632" end="642" id="s.3.w.18">Sometimes,</word>
+      <word start="643" end="650" id="s.3.w.19">face-to</word>
+      <word start="651" end="655" id="s.3.w.20">face</word>
+      <word start="656" end="669" id="s.3.w.21">communication</word>
+      <word start="670" end="673" id="s.3.w.22">can</word>
+      <word start="674" end="678" id="s.3.w.23">lead</word>
+      <word start="679" end="681" id="s.3.w.24">us</word>
+      <word start="682" end="684" id="s.3.w.25">to</word>
+      <word start="685" end="693" id="s.3.w.26">convince</word>
+      <word start="694" end="696" id="s.3.w.27">or</word>
+      <word start="697" end="705" id="s.3.w.28">complain</word>
+      <word start="706" end="713" id="s.3.w.29">someone</word>
+      <word start="714" end="727" id="s.3.w.30">successfully,</word>
+      <word start="728" end="731" id="s.3.w.31">and</word>
+      <word start="732" end="733" id="s.3.w.32">a</word>
+      <word start="734" end="741" id="s.3.w.33">fitting</word>
+      <word start="742" end="749" id="s.3.w.34">example</word>
+      <word start="750" end="753" id="s.3.w.35">can</word>
+      <word start="754" end="756" id="s.3.w.36">be</word>
+      <word start="757" end="762" id="s.3.w.37">found</word>
+      <word start="763" end="767" id="s.3.w.38">from</word>
+      <word start="768" end="770" id="s.3.w.39">my</word>
+      <word start="771" end="777" id="s.3.w.40">uncle.</word>
+      <word start="778" end="780" id="s.3.w.41">He</word>
+      <word start="781" end="785" id="s.3.w.42">once</word>
+      <word start="786" end="796" id="s.3.w.43">complained</word>
+      <word start="797" end="798" id="s.3.w.44">a</word>
+      <word start="799" end="806" id="s.3.w.45">service</word>
+      <word start="807" end="809" id="s.3.w.46">of</word>
+      <word start="810" end="811" id="s.3.w.47">a</word>
+      <word start="812" end="823" id="s.3.w.48">restaurant.</word>
+      <word start="824" end="831" id="s.3.w.49">Without</word>
+      <word start="832" end="845" id="s.3.w.50">exaggeration,</word>
+      <word start="846" end="848" id="s.3.w.51">he</word>
+      <word start="849" end="857" id="s.3.w.52">directly</word>
+      <word start="858" end="862" id="s.3.w.53">went</word>
+      <word start="863" end="865" id="s.3.w.54">to</word>
+      <word start="866" end="869" id="s.3.w.55">the</word>
+      <word start="870" end="874" id="s.3.w.56">boss</word>
+      <word start="875" end="878" id="s.3.w.57">and</word>
+      <word start="879" end="883" id="s.3.w.58">told</word>
+      <word start="884" end="887" id="s.3.w.59">the</word>
+      <word start="888" end="892" id="s.3.w.60">boss</word>
+      <word start="893" end="897" id="s.3.w.61">that</word>
+      <word start="898" end="907" id="s.3.w.62">something</word>
+      <word start="908" end="913" id="s.3.w.63">wrong</word>
+      <word start="914" end="922" id="s.3.w.64">occurred</word>
+      <word start="923" end="925" id="s.3.w.65">on</word>
+      <word start="926" end="929" id="s.3.w.66">the</word>
+      <word start="930" end="937" id="s.3.w.67">meal--a</word>
+      <word start="938" end="941" id="s.3.w.68">fly</word>
+      <word start="942" end="951" id="s.3.w.69">concealed</word>
+      <word start="952" end="954" id="s.3.w.70">in</word>
+      <word start="955" end="958" id="s.3.w.71">it.</word>
+      <word start="959" end="969" id="s.3.w.72">Afterward,</word>
+      <word start="970" end="972" id="s.3.w.73">my</word>
+      <word start="973" end="978" id="s.3.w.74">uncle</word>
+      <word start="979" end="987" id="s.3.w.75">acquired</word>
+      <word start="988" end="989" id="s.3.w.76">a</word>
+      <word start="990" end="993" id="s.3.w.77">new</word>
+      <word start="994" end="1001" id="s.3.w.78">service</word>
+      <word start="1002" end="1008" id="s.3.w.79">thanks</word>
+      <word start="1009" end="1011" id="s.3.w.80">to</word>
+      <word start="1012" end="1019" id="s.3.w.81">face-to</word>
+      <word start="1020" end="1024" id="s.3.w.82">face</word>
+      <word start="1025" end="1039" id="s.3.w.83">communication.</word>
+      <word start="1040" end="1042" id="s.3.w.84">If</word>
+      <word start="1043" end="1045" id="s.3.w.85">he</word>
+      <word start="1046" end="1050" id="s.3.w.86">just</word>
+      <word start="1051" end="1056" id="s.3.w.87">wrote</word>
+      <word start="1057" end="1066" id="s.3.w.88">something</word>
+      <word start="1067" end="1069" id="s.3.w.89">to</word>
+      <word start="1070" end="1078" id="s.3.w.90">complain</word>
+      <word start="1079" end="1081" id="s.3.w.91">on</word>
+      <word start="1082" end="1085" id="s.3.w.92">the</word>
+      <word start="1086" end="1093" id="s.3.w.93">website</word>
+      <word start="1094" end="1096" id="s.3.w.94">or</word>
+      <word start="1097" end="1099" id="s.3.w.95">by</word>
+      <word start="1100" end="1110" id="s.3.w.96">telephone,</word>
+      <word start="1111" end="1112" id="s.3.w.97">I</word>
+      <word start="1113" end="1115" id="s.3.w.98">do</word>
+      <word start="1116" end="1119" id="s.3.w.99">not</word>
+      <word start="1120" end="1125" id="s.3.w.100">think</word>
+      <word start="1126" end="1130" id="s.3.w.101">this</word>
+      <word start="1131" end="1138" id="s.3.w.102">problem</word>
+      <word start="1139" end="1144" id="s.3.w.103">would</word>
+      <word start="1145" end="1147" id="s.3.w.104">be</word>
+      <word start="1148" end="1155" id="s.3.w.105">thought</word>
+      <word start="1156" end="1166" id="s.3.w.106">important.</word>
+      <word start="1167" end="1177" id="s.3.w.107">Therefore,</word>
+      <word start="1178" end="1180" id="s.3.w.108">we</word>
+      <word start="1181" end="1184" id="s.3.w.109">can</word>
+      <word start="1185" end="1193" id="s.3.w.110">commence</word>
+      <word start="1194" end="1196" id="s.3.w.111">to</word>
+      <word start="1197" end="1202" id="s.3.w.112">agree</word>
+      <word start="1203" end="1207" id="s.3.w.113">that</word>
+      <word start="1208" end="1221" id="s.3.w.114">communicating</word>
+      <word start="1222" end="1226" id="s.3.w.115">with</word>
+      <word start="1227" end="1234" id="s.3.w.116">someone</word>
+      <word start="1235" end="1237" id="s.3.w.117">in</word>
+      <word start="1238" end="1244" id="s.3.w.118">person</word>
+      <word start="1245" end="1247" id="s.3.w.119">is</word>
+      <word start="1248" end="1251" id="s.3.w.120">the</word>
+      <word start="1252" end="1256" id="s.3.w.121">best</word>
+      <word start="1257" end="1261" id="s.3.w.122">way.</word>
+    </sentence>
+    <sentence id="s.4" start="1263" end="1820">
+      <word start="1263" end="1268" id="s.4.w.0">Apart</word>
+      <word start="1269" end="1273" id="s.4.w.1">from</word>
+      <word start="1274" end="1277" id="s.4.w.2">the</word>
+      <word start="1278" end="1281" id="s.4.w.3">one</word>
+      <word start="1282" end="1283" id="s.4.w.4">I</word>
+      <word start="1284" end="1288" id="s.4.w.5">have</word>
+      <word start="1289" end="1298" id="s.4.w.6">mentioned</word>
+      <word start="1299" end="1305" id="s.4.w.7">above,</word>
+      <word start="1306" end="1313" id="s.4.w.8">another</word>
+      <word start="1314" end="1321" id="s.4.w.9">equally</word>
+      <word start="1322" end="1330" id="s.4.w.10">crucible</word>
+      <word start="1331" end="1337" id="s.4.w.11">aspect</word>
+      <word start="1338" end="1340" id="s.4.w.12">is</word>
+      <word start="1341" end="1345" id="s.4.w.13">that</word>
+      <word start="1346" end="1348" id="s.4.w.14">it</word>
+      <word start="1349" end="1351" id="s.4.w.15">is</word>
+      <word start="1352" end="1356" id="s.4.w.16">easy</word>
+      <word start="1357" end="1359" id="s.4.w.17">to</word>
+      <word start="1360" end="1362" id="s.4.w.18">be</word>
+      <word start="1363" end="1371" id="s.4.w.19">deceived</word>
+      <word start="1372" end="1379" id="s.4.w.20">without</word>
+      <word start="1380" end="1387" id="s.4.w.21">face-to</word>
+      <word start="1388" end="1392" id="s.4.w.22">face</word>
+      <word start="1393" end="1407" id="s.4.w.23">communication.</word>
+      <word start="1408" end="1411" id="s.4.w.24">For</word>
+      <word start="1412" end="1421" id="s.4.w.25">instance,</word>
+      <word start="1422" end="1423" id="s.4.w.26">I</word>
+      <word start="1424" end="1427" id="s.4.w.27">had</word>
+      <word start="1428" end="1436" id="s.4.w.28">received</word>
+      <word start="1437" end="1441" id="s.4.w.29">some</word>
+      <word start="1442" end="1449" id="s.4.w.30">harmful</word>
+      <word start="1450" end="1455" id="s.4.w.31">words</word>
+      <word start="1456" end="1458" id="s.4.w.32">on</word>
+      <word start="1459" end="1467" id="s.4.w.33">facebook</word>
+      <word start="1468" end="1472" id="s.4.w.34">from</word>
+      <word start="1473" end="1475" id="s.4.w.35">my</word>
+      <word start="1476" end="1480" id="s.4.w.36">best</word>
+      <word start="1481" end="1488" id="s.4.w.37">friend,</word>
+      <word start="1489" end="1494" id="s.4.w.38">Eric.</word>
+      <word start="1495" end="1497" id="s.4.w.39">He</word>
+      <word start="1498" end="1502" id="s.4.w.40">said</word>
+      <word start="1503" end="1507" id="s.4.w.41">that</word>
+      <word start="1508" end="1509" id="s.4.w.42">I</word>
+      <word start="1510" end="1513" id="s.4.w.43">was</word>
+      <word start="1514" end="1521" id="s.4.w.44">totally</word>
+      <word start="1522" end="1528" id="s.4.w.45">failed</word>
+      <word start="1529" end="1531" id="s.4.w.46">in</word>
+      <word start="1532" end="1540" id="s.4.w.47">building</word>
+      <word start="1541" end="1542" id="s.4.w.48">a</word>
+      <word start="1543" end="1547" id="s.4.w.49">good</word>
+      <word start="1548" end="1558" id="s.4.w.50">friendship</word>
+      <word start="1559" end="1562" id="s.4.w.51">and</word>
+      <word start="1563" end="1565" id="s.4.w.52">he</word>
+      <word start="1566" end="1569" id="s.4.w.53">did</word>
+      <word start="1570" end="1573" id="s.4.w.54">not</word>
+      <word start="1574" end="1578" id="s.4.w.55">want</word>
+      <word start="1579" end="1581" id="s.4.w.56">to</word>
+      <word start="1582" end="1584" id="s.4.w.57">be</word>
+      <word start="1585" end="1588" id="s.4.w.58">one</word>
+      <word start="1589" end="1591" id="s.4.w.59">of</word>
+      <word start="1592" end="1594" id="s.4.w.60">my</word>
+      <word start="1595" end="1602" id="s.4.w.61">friends</word>
+      <word start="1603" end="1611" id="s.4.w.62">anymore.</word>
+      <word start="1612" end="1613" id="s.4.w.63">I</word>
+      <word start="1614" end="1618" id="s.4.w.64">just</word>
+      <word start="1619" end="1626" id="s.4.w.65">shocked</word>
+      <word start="1627" end="1630" id="s.4.w.66">and</word>
+      <word start="1631" end="1634" id="s.4.w.67">did</word>
+      <word start="1635" end="1638" id="s.4.w.68">not</word>
+      <word start="1639" end="1643" id="s.4.w.69">know</word>
+      <word start="1644" end="1648" id="s.4.w.70">what</word>
+      <word start="1649" end="1658" id="s.4.w.71">happened.</word>
+      <word start="1659" end="1667" id="s.4.w.72">Finally,</word>
+      <word start="1668" end="1669" id="s.4.w.73">I</word>
+      <word start="1670" end="1678" id="s.4.w.74">realized</word>
+      <word start="1679" end="1683" id="s.4.w.75">that</word>
+      <word start="1684" end="1687" id="s.4.w.76">his</word>
+      <word start="1688" end="1696" id="s.4.w.77">facebook</word>
+      <word start="1697" end="1704" id="s.4.w.78">account</word>
+      <word start="1705" end="1708" id="s.4.w.79">was</word>
+      <word start="1709" end="1716" id="s.4.w.80">stolen.</word>
+      <word start="1717" end="1723" id="s.4.w.81">Hence,</word>
+      <word start="1724" end="1728" id="s.4.w.82">from</word>
+      <word start="1729" end="1733" id="s.4.w.83">this</word>
+      <word start="1734" end="1739" id="s.4.w.84">case,</word>
+      <word start="1740" end="1742" id="s.4.w.85">we</word>
+      <word start="1743" end="1746" id="s.4.w.86">are</word>
+      <word start="1747" end="1754" id="s.4.w.87">capable</word>
+      <word start="1755" end="1757" id="s.4.w.88">of</word>
+      <word start="1758" end="1765" id="s.4.w.89">stating</word>
+      <word start="1766" end="1770" id="s.4.w.90">that</word>
+      <word start="1771" end="1773" id="s.4.w.91">it</word>
+      <word start="1774" end="1776" id="s.4.w.92">is</word>
+      <word start="1777" end="1786" id="s.4.w.93">important</word>
+      <word start="1787" end="1789" id="s.4.w.94">to</word>
+      <word start="1790" end="1794" id="s.4.w.95">talk</word>
+      <word start="1795" end="1797" id="s.4.w.96">to</word>
+      <word start="1798" end="1804" id="s.4.w.97">people</word>
+      <word start="1805" end="1818" id="s.4.w.98">face-to-face.</word>
+    </sentence>
+    <sentence id="s.5" start="1820" end="2349">
+      <word start="1820" end="1831" id="s.5.w.0">Admittedly,</word>
+      <word start="1832" end="1834" id="s.5.w.1">on</word>
+      <word start="1835" end="1838" id="s.5.w.2">the</word>
+      <word start="1839" end="1844" id="s.5.w.3">other</word>
+      <word start="1845" end="1850" id="s.5.w.4">hand,</word>
+      <word start="1851" end="1856" id="s.5.w.5">there</word>
+      <word start="1857" end="1862" id="s.5.w.6">might</word>
+      <word start="1863" end="1865" id="s.5.w.7">be</word>
+      <word start="1866" end="1870" id="s.5.w.8">some</word>
+      <word start="1871" end="1881" id="s.5.w.9">dissidents</word>
+      <word start="1882" end="1893" id="s.5.w.10">proclaiming</word>
+      <word start="1894" end="1898" id="s.5.w.11">that</word>
+      <word start="1899" end="1912" id="s.5.w.12">communication</word>
+      <word start="1913" end="1915" id="s.5.w.13">by</word>
+      <word start="1916" end="1924" id="s.5.w.14">letters,</word>
+      <word start="1925" end="1931" id="s.5.w.15">email,</word>
+      <word start="1932" end="1934" id="s.5.w.16">or</word>
+      <word start="1935" end="1944" id="s.5.w.17">telephone</word>
+      <word start="1945" end="1948" id="s.5.w.18">can</word>
+      <word start="1949" end="1955" id="s.5.w.19">enable</word>
+      <word start="1956" end="1960" id="s.5.w.20">them</word>
+      <word start="1961" end="1963" id="s.5.w.21">to</word>
+      <word start="1964" end="1968" id="s.5.w.22">talk</word>
+      <word start="1969" end="1976" id="s.5.w.23">without</word>
+      <word start="1977" end="1985" id="s.5.w.24">scruple,</word>
+      <word start="1986" end="1991" id="s.5.w.25">which</word>
+      <word start="1992" end="1994" id="s.5.w.26">is</word>
+      <word start="1995" end="1999" id="s.5.w.27">also</word>
+      <word start="2000" end="2003" id="s.5.w.28">one</word>
+      <word start="2004" end="2006" id="s.5.w.29">of</word>
+      <word start="2007" end="2010" id="s.5.w.30">the</word>
+      <word start="2011" end="2015" id="s.5.w.31">most</word>
+      <word start="2016" end="2025" id="s.5.w.32">important</word>
+      <word start="2026" end="2031" id="s.5.w.33">parts</word>
+      <word start="2032" end="2034" id="s.5.w.34">in</word>
+      <word start="2035" end="2049" id="s.5.w.35">communication.</word>
+      <word start="2050" end="2058" id="s.5.w.36">However,</word>
+      <word start="2059" end="2063" id="s.5.w.37">from</word>
+      <word start="2064" end="2066" id="s.5.w.38">my</word>
+      <word start="2067" end="2074" id="s.5.w.39">limited</word>
+      <word start="2075" end="2089" id="s.5.w.40">understanding,</word>
+      <word start="2090" end="2091" id="s.5.w.41">I</word>
+      <word start="2092" end="2096" id="s.5.w.42">just</word>
+      <word start="2097" end="2102" id="s.5.w.43">doubt</word>
+      <word start="2103" end="2106" id="s.5.w.44">the</word>
+      <word start="2107" end="2118" id="s.5.w.45">credibility</word>
+      <word start="2119" end="2121" id="s.5.w.46">of</word>
+      <word start="2122" end="2126" id="s.5.w.47">that</word>
+      <word start="2127" end="2134" id="s.5.w.48">saying.</word>
+      <word start="2135" end="2137" id="s.5.w.49">It</word>
+      <word start="2138" end="2140" id="s.5.w.50">is</word>
+      <word start="2141" end="2152" id="s.5.w.51">conceivable</word>
+      <word start="2153" end="2157" id="s.5.w.52">that</word>
+      <word start="2158" end="2164" id="s.5.w.53">before</word>
+      <word start="2165" end="2167" id="s.5.w.54">we</word>
+      <word start="2168" end="2173" id="s.5.w.55">talk,</word>
+      <word start="2174" end="2176" id="s.5.w.56">it</word>
+      <word start="2177" end="2179" id="s.5.w.57">is</word>
+      <word start="2180" end="2189" id="s.5.w.58">necessary</word>
+      <word start="2190" end="2193" id="s.5.w.59">for</word>
+      <word start="2194" end="2196" id="s.5.w.60">us</word>
+      <word start="2197" end="2199" id="s.5.w.61">to</word>
+      <word start="2200" end="2202" id="s.5.w.62">be</word>
+      <word start="2203" end="2212" id="s.5.w.63">imprudent</word>
+      <word start="2213" end="2218" id="s.5.w.64">about</word>
+      <word start="2219" end="2222" id="s.5.w.65">our</word>
+      <word start="2223" end="2229" id="s.5.w.66">words.</word>
+      <word start="2230" end="2237" id="s.5.w.67">Talking</word>
+      <word start="2238" end="2245" id="s.5.w.68">without</word>
+      <word start="2246" end="2253" id="s.5.w.69">scruple</word>
+      <word start="2254" end="2256" id="s.5.w.70">is</word>
+      <word start="2257" end="2260" id="s.5.w.71">not</word>
+      <word start="2261" end="2264" id="s.5.w.72">the</word>
+      <word start="2265" end="2278" id="s.5.w.73">indispensable</word>
+      <word start="2279" end="2283" id="s.5.w.74">part</word>
+      <word start="2284" end="2286" id="s.5.w.75">in</word>
+      <word start="2287" end="2301" id="s.5.w.76">communication;</word>
+      <word start="2302" end="2304" id="s.5.w.77">in</word>
+      <word start="2305" end="2314" id="s.5.w.78">contrast,</word>
+      <word start="2315" end="2317" id="s.5.w.79">it</word>
+      <word start="2318" end="2320" id="s.5.w.80">is</word>
+      <word start="2321" end="2328" id="s.5.w.81">usually</word>
+      <word start="2329" end="2340" id="s.5.w.82">detrimental</word>
+      <word start="2341" end="2343" id="s.5.w.83">to</word>
+      <word start="2344" end="2347" id="s.5.w.84">us.</word>
+    </sentence>
+    <sentence id="s.6" start="2349" end="2802">
+      <word start="2349" end="2354" id="s.6.w.0">Based</word>
+      <word start="2355" end="2357" id="s.6.w.1">on</word>
+      <word start="2358" end="2361" id="s.6.w.2">the</word>
+      <word start="2362" end="2369" id="s.6.w.3">reasons</word>
+      <word start="2370" end="2382" id="s.6.w.4">demonstrated</word>
+      <word start="2383" end="2389" id="s.6.w.5">above,</word>
+      <word start="2390" end="2391" id="s.6.w.6">I</word>
+      <word start="2392" end="2398" id="s.6.w.7">prefer</word>
+      <word start="2399" end="2401" id="s.6.w.8">to</word>
+      <word start="2402" end="2409" id="s.6.w.9">express</word>
+      <word start="2410" end="2412" id="s.6.w.10">my</word>
+      <word start="2413" end="2420" id="s.6.w.11">opinion</word>
+      <word start="2421" end="2423" id="s.6.w.12">in</word>
+      <word start="2424" end="2430" id="s.6.w.13">person</word>
+      <word start="2431" end="2438" id="s.6.w.14">because</word>
+      <word start="2439" end="2442" id="s.6.w.15">the</word>
+      <word start="2443" end="2453" id="s.6.w.16">advantages</word>
+      <word start="2454" end="2456" id="s.6.w.17">of</word>
+      <word start="2457" end="2461" id="s.6.w.18">this</word>
+      <word start="2462" end="2465" id="s.6.w.19">are</word>
+      <word start="2466" end="2479" id="s.6.w.20">qualitatively</word>
+      <word start="2480" end="2487" id="s.6.w.21">greater</word>
+      <word start="2488" end="2492" id="s.6.w.22">than</word>
+      <word start="2493" end="2497" id="s.6.w.23">that</word>
+      <word start="2498" end="2500" id="s.6.w.24">of</word>
+      <word start="2501" end="2504" id="s.6.w.25">the</word>
+      <word start="2505" end="2514" id="s.6.w.26">opposite.</word>
+      <word start="2515" end="2517" id="s.6.w.27">In</word>
+      <word start="2518" end="2523" id="s.6.w.28">other</word>
+      <word start="2524" end="2530" id="s.6.w.29">words,</word>
+      <word start="2531" end="2532" id="s.6.w.30">I</word>
+      <word start="2533" end="2538" id="s.6.w.31">think</word>
+      <word start="2539" end="2542" id="s.6.w.32">the</word>
+      <word start="2543" end="2547" id="s.6.w.33">best</word>
+      <word start="2548" end="2551" id="s.6.w.34">way</word>
+      <word start="2552" end="2554" id="s.6.w.35">of</word>
+      <word start="2555" end="2568" id="s.6.w.36">communication</word>
+      <word start="2569" end="2571" id="s.6.w.37">is</word>
+      <word start="2572" end="2574" id="s.6.w.38">by</word>
+      <word start="2575" end="2580" id="s.6.w.39">means</word>
+      <word start="2581" end="2583" id="s.6.w.40">of</word>
+      <word start="2584" end="2597" id="s.6.w.41">face-to-face.</word>
+      <word start="2598" end="2600" id="s.6.w.42">It</word>
+      <word start="2601" end="2603" id="s.6.w.43">is</word>
+      <word start="2604" end="2607" id="s.6.w.44">not</word>
+      <word start="2608" end="2610" id="s.6.w.45">to</word>
+      <word start="2611" end="2615" id="s.6.w.46">say,</word>
+      <word start="2616" end="2618" id="s.6.w.47">of</word>
+      <word start="2619" end="2626" id="s.6.w.48">course,</word>
+      <word start="2627" end="2631" id="s.6.w.49">that</word>
+      <word start="2632" end="2637" id="s.6.w.50">other</word>
+      <word start="2638" end="2644" id="s.6.w.51">points</word>
+      <word start="2645" end="2647" id="s.6.w.52">of</word>
+      <word start="2648" end="2652" id="s.6.w.53">view</word>
+      <word start="2653" end="2656" id="s.6.w.54">are</word>
+      <word start="2657" end="2667" id="s.6.w.55">completely</word>
+      <word start="2668" end="2675" id="s.6.w.56">without</word>
+      <word start="2676" end="2682" id="s.6.w.57">merit.</word>
+      <word start="2683" end="2689" id="s.6.w.58">Still,</word>
+      <word start="2690" end="2691" id="s.6.w.59">I</word>
+      <word start="2692" end="2694" id="s.6.w.60">am</word>
+      <word start="2695" end="2701" id="s.6.w.61">firmly</word>
+      <word start="2702" end="2711" id="s.6.w.62">convinced</word>
+      <word start="2712" end="2716" id="s.6.w.63">that</word>
+      <word start="2717" end="2720" id="s.6.w.64">the</word>
+      <word start="2721" end="2728" id="s.6.w.65">reasons</word>
+      <word start="2729" end="2730" id="s.6.w.66">I</word>
+      <word start="2731" end="2739" id="s.6.w.67">proposed</word>
+      <word start="2740" end="2742" id="s.6.w.68">in</word>
+      <word start="2743" end="2748" id="s.6.w.69">favor</word>
+      <word start="2749" end="2751" id="s.6.w.70">of</word>
+      <word start="2752" end="2754" id="s.6.w.71">my</word>
+      <word start="2755" end="2758" id="s.6.w.72">own</word>
+      <word start="2759" end="2768" id="s.6.w.73">sentiment</word>
+      <word start="2769" end="2772" id="s.6.w.74">are</word>
+      <word start="2773" end="2777" id="s.6.w.75">much</word>
+      <word start="2778" end="2782" id="s.6.w.76">more</word>
+      <word start="2783" end="2790" id="s.6.w.77">tenable</word>
+      <word start="2791" end="2794" id="s.6.w.78">and</word>
+      <word start="2795" end="2802" id="s.6.w.79">cogent.</word>
+    </sentence>
+  </sentences>
+  <annotations>
+    <annotation id="ann1" words="s.2.w.74 s.2.w.75 s.2.w.76 s.2.w.77 s.2.w.78 s.2.w.79 s.2.w.80" repr="I agree that face-to-face communication is better" spans="469|518" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.74 s.2.w.75 s.2.w.76 s.2.w.77 s.2.w.78 s.2.w.79 s.2.w.80" repr="I agree that face-to-face communication is better" spans="469|518" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.74 s.2.w.75 s.2.w.76 s.2.w.77 s.2.w.78 s.2.w.79 s.2.w.80" repr="I agree that face-to-face communication is better" spans="469|518" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.74 s.2.w.75 s.2.w.76 s.2.w.77 s.2.w.78 s.2.w.79 s.2.w.80" repr="I agree that face-to-face communication is better" spans="469|518" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.74 s.2.w.75 s.2.w.76 s.2.w.77 s.2.w.78 s.2.w.79 s.2.w.80" repr="I agree that face-to-face communication is better" spans="469|518" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.74 s.2.w.75 s.2.w.76 s.2.w.77 s.2.w.78 s.2.w.79 s.2.w.80" repr="I agree that face-to-face communication is better" spans="469|518" MajorClaim=""/>
+    <annotation id="ann1" words="s.2.w.74 s.2.w.75 s.2.w.76 s.2.w.77 s.2.w.78 s.2.w.79 s.2.w.80" repr="I agree that face-to-face communication is better" spans="469|518" MajorClaim=""/>
+    <annotation id="ann5" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17" repr="communicating in person can be more convincing" spans="584|630" Premise=""/>
+    <annotation id="ann5" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17" repr="communicating in person can be more convincing" spans="584|630" Premise=""/>
+    <annotation id="ann5" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17" repr="communicating in person can be more convincing" spans="584|630" Premise=""/>
+    <annotation id="ann5" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17" repr="communicating in person can be more convincing" spans="584|630" Premise=""/>
+    <annotation id="ann5" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17" repr="communicating in person can be more convincing" spans="584|630" Premise=""/>
+    <annotation id="ann5" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17" repr="communicating in person can be more convincing" spans="584|630" Premise=""/>
+    <annotation id="ann5" words="s.3.w.11 s.3.w.12 s.3.w.13 s.3.w.14 s.3.w.15 s.3.w.16 s.3.w.17" repr="communicating in person can be more convincing" spans="584|630" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann6" words="s.3.w.18 s.3.w.19 s.3.w.20 s.3.w.21 s.3.w.22 s.3.w.23 s.3.w.24 s.3.w.25 s.3.w.26 s.3.w.27 s.3.w.28 s.3.w.29 s.3.w.30 s.3.w.31 s.3.w.32 s.3.w.33 s.3.w.34 s.3.w.35 s.3.w.36 s.3.w.37 s.3.w.38 s.3.w.39 s.3.w.40" repr="Sometimes, face-to face communication can lead us to convince or complain someone successfully, and a fitting example can be found from my uncle" spans="632|776" Premise=""/>
+    <annotation id="ann7" words="s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="He once complained a service of a restaurant" spans="778|822" Premise=""/>
+    <annotation id="ann7" words="s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="He once complained a service of a restaurant" spans="778|822" Premise=""/>
+    <annotation id="ann7" words="s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="He once complained a service of a restaurant" spans="778|822" Premise=""/>
+    <annotation id="ann7" words="s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="He once complained a service of a restaurant" spans="778|822" Premise=""/>
+    <annotation id="ann7" words="s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="He once complained a service of a restaurant" spans="778|822" Premise=""/>
+    <annotation id="ann7" words="s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="He once complained a service of a restaurant" spans="778|822" Premise=""/>
+    <annotation id="ann7" words="s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="He once complained a service of a restaurant" spans="778|822" Premise=""/>
+    <annotation id="ann7" words="s.3.w.41 s.3.w.42 s.3.w.43 s.3.w.44 s.3.w.45 s.3.w.46 s.3.w.47 s.3.w.48" repr="He once complained a service of a restaurant" spans="778|822" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann8" words="s.3.w.49 s.3.w.50 s.3.w.51 s.3.w.52 s.3.w.53 s.3.w.54 s.3.w.55 s.3.w.56 s.3.w.57 s.3.w.58 s.3.w.59 s.3.w.60 s.3.w.61 s.3.w.62 s.3.w.63 s.3.w.64 s.3.w.65 s.3.w.66 s.3.w.67 s.3.w.68 s.3.w.69 s.3.w.70 s.3.w.71" repr="Without exaggeration, he directly went to the boss and told the boss that something wrong occurred on the meal--a fly concealed in it" spans="824|957" Premise=""/>
+    <annotation id="ann9" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="Afterward, my uncle acquired a new service thanks to face-to face communication" spans="959|1038" Premise=""/>
+    <annotation id="ann9" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="Afterward, my uncle acquired a new service thanks to face-to face communication" spans="959|1038" Premise=""/>
+    <annotation id="ann9" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="Afterward, my uncle acquired a new service thanks to face-to face communication" spans="959|1038" Premise=""/>
+    <annotation id="ann9" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="Afterward, my uncle acquired a new service thanks to face-to face communication" spans="959|1038" Premise=""/>
+    <annotation id="ann9" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="Afterward, my uncle acquired a new service thanks to face-to face communication" spans="959|1038" Premise=""/>
+    <annotation id="ann9" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="Afterward, my uncle acquired a new service thanks to face-to face communication" spans="959|1038" Premise=""/>
+    <annotation id="ann9" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="Afterward, my uncle acquired a new service thanks to face-to face communication" spans="959|1038" Premise=""/>
+    <annotation id="ann9" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="Afterward, my uncle acquired a new service thanks to face-to face communication" spans="959|1038" Premise=""/>
+    <annotation id="ann9" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="Afterward, my uncle acquired a new service thanks to face-to face communication" spans="959|1038" Premise=""/>
+    <annotation id="ann9" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="Afterward, my uncle acquired a new service thanks to face-to face communication" spans="959|1038" Premise=""/>
+    <annotation id="ann9" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="Afterward, my uncle acquired a new service thanks to face-to face communication" spans="959|1038" Premise=""/>
+    <annotation id="ann9" words="s.3.w.72 s.3.w.73 s.3.w.74 s.3.w.75 s.3.w.76 s.3.w.77 s.3.w.78 s.3.w.79 s.3.w.80 s.3.w.81 s.3.w.82 s.3.w.83" repr="Afterward, my uncle acquired a new service thanks to face-to face communication" spans="959|1038" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann10" words="s.3.w.84 s.3.w.85 s.3.w.86 s.3.w.87 s.3.w.88 s.3.w.89 s.3.w.90 s.3.w.91 s.3.w.92 s.3.w.93 s.3.w.94 s.3.w.95 s.3.w.96 s.3.w.97 s.3.w.98 s.3.w.99 s.3.w.100 s.3.w.101 s.3.w.102 s.3.w.103 s.3.w.104 s.3.w.105 s.3.w.106" repr="If he just wrote something to complain on the website or by telephone, I do not think this problem would be thought important" spans="1040|1165" Premise=""/>
+    <annotation id="ann11" words="s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112 s.3.w.113 s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122" repr="we can commence to agree that communicating with someone in person is the best way" spans="1178|1260" Claim="" Stance="For" link.supports="ann7 ann8 ann9 ann10 ann6 ann5"/>
+    <annotation id="ann11" words="s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112 s.3.w.113 s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122" repr="we can commence to agree that communicating with someone in person is the best way" spans="1178|1260" Claim="" Stance="For" link.supports="ann7 ann8 ann9 ann10 ann6 ann5"/>
+    <annotation id="ann11" words="s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112 s.3.w.113 s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122" repr="we can commence to agree that communicating with someone in person is the best way" spans="1178|1260" Claim="" Stance="For" link.supports="ann7 ann8 ann9 ann10 ann6 ann5"/>
+    <annotation id="ann11" words="s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112 s.3.w.113 s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122" repr="we can commence to agree that communicating with someone in person is the best way" spans="1178|1260" Claim="" Stance="For" link.supports="ann7 ann8 ann9 ann10 ann6 ann5"/>
+    <annotation id="ann11" words="s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112 s.3.w.113 s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122" repr="we can commence to agree that communicating with someone in person is the best way" spans="1178|1260" Claim="" Stance="For" link.supports="ann7 ann8 ann9 ann10 ann6 ann5"/>
+    <annotation id="ann11" words="s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112 s.3.w.113 s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122" repr="we can commence to agree that communicating with someone in person is the best way" spans="1178|1260" Claim="" Stance="For" link.supports="ann7 ann8 ann9 ann10 ann6 ann5"/>
+    <annotation id="ann11" words="s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112 s.3.w.113 s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122" repr="we can commence to agree that communicating with someone in person is the best way" spans="1178|1260" Claim="" Stance="For" link.supports="ann7 ann8 ann9 ann10 ann6 ann5"/>
+    <annotation id="ann11" words="s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112 s.3.w.113 s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122" repr="we can commence to agree that communicating with someone in person is the best way" spans="1178|1260" Claim="" Stance="For" link.supports="ann7 ann8 ann9 ann10 ann6 ann5"/>
+    <annotation id="ann11" words="s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112 s.3.w.113 s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122" repr="we can commence to agree that communicating with someone in person is the best way" spans="1178|1260" Claim="" Stance="For" link.supports="ann7 ann8 ann9 ann10 ann6 ann5"/>
+    <annotation id="ann11" words="s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112 s.3.w.113 s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122" repr="we can commence to agree that communicating with someone in person is the best way" spans="1178|1260" Claim="" Stance="For" link.supports="ann7 ann8 ann9 ann10 ann6 ann5"/>
+    <annotation id="ann11" words="s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112 s.3.w.113 s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122" repr="we can commence to agree that communicating with someone in person is the best way" spans="1178|1260" Claim="" Stance="For" link.supports="ann7 ann8 ann9 ann10 ann6 ann5"/>
+    <annotation id="ann11" words="s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112 s.3.w.113 s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122" repr="we can commence to agree that communicating with someone in person is the best way" spans="1178|1260" Claim="" Stance="For" link.supports="ann7 ann8 ann9 ann10 ann6 ann5"/>
+    <annotation id="ann11" words="s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112 s.3.w.113 s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122" repr="we can commence to agree that communicating with someone in person is the best way" spans="1178|1260" Claim="" Stance="For" link.supports="ann7 ann8 ann9 ann10 ann6 ann5"/>
+    <annotation id="ann11" words="s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112 s.3.w.113 s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122" repr="we can commence to agree that communicating with someone in person is the best way" spans="1178|1260" Claim="" Stance="For" link.supports="ann7 ann8 ann9 ann10 ann6 ann5"/>
+    <annotation id="ann11" words="s.3.w.108 s.3.w.109 s.3.w.110 s.3.w.111 s.3.w.112 s.3.w.113 s.3.w.114 s.3.w.115 s.3.w.116 s.3.w.117 s.3.w.118 s.3.w.119 s.3.w.120 s.3.w.121 s.3.w.122" repr="we can commence to agree that communicating with someone in person is the best way" spans="1178|1260" Claim="" Stance="For" link.supports="ann7 ann8 ann9 ann10 ann6 ann5"/>
+    <annotation id="ann12" words="s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23" repr="it is easy to be deceived without face-to face communication" spans="1346|1406" Premise=""/>
+    <annotation id="ann12" words="s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23" repr="it is easy to be deceived without face-to face communication" spans="1346|1406" Premise=""/>
+    <annotation id="ann12" words="s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23" repr="it is easy to be deceived without face-to face communication" spans="1346|1406" Premise=""/>
+    <annotation id="ann12" words="s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23" repr="it is easy to be deceived without face-to face communication" spans="1346|1406" Premise=""/>
+    <annotation id="ann12" words="s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23" repr="it is easy to be deceived without face-to face communication" spans="1346|1406" Premise=""/>
+    <annotation id="ann12" words="s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23" repr="it is easy to be deceived without face-to face communication" spans="1346|1406" Premise=""/>
+    <annotation id="ann12" words="s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23" repr="it is easy to be deceived without face-to face communication" spans="1346|1406" Premise=""/>
+    <annotation id="ann12" words="s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23" repr="it is easy to be deceived without face-to face communication" spans="1346|1406" Premise=""/>
+    <annotation id="ann12" words="s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23" repr="it is easy to be deceived without face-to face communication" spans="1346|1406" Premise=""/>
+    <annotation id="ann12" words="s.4.w.14 s.4.w.15 s.4.w.16 s.4.w.17 s.4.w.18 s.4.w.19 s.4.w.20 s.4.w.21 s.4.w.22 s.4.w.23" repr="it is easy to be deceived without face-to face communication" spans="1346|1406" Premise=""/>
+    <annotation id="ann13" words="s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38" repr="I had received some harmful words on facebook from my best friend, Eric" spans="1422|1493" Premise=""/>
+    <annotation id="ann13" words="s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38" repr="I had received some harmful words on facebook from my best friend, Eric" spans="1422|1493" Premise=""/>
+    <annotation id="ann13" words="s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38" repr="I had received some harmful words on facebook from my best friend, Eric" spans="1422|1493" Premise=""/>
+    <annotation id="ann13" words="s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38" repr="I had received some harmful words on facebook from my best friend, Eric" spans="1422|1493" Premise=""/>
+    <annotation id="ann13" words="s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38" repr="I had received some harmful words on facebook from my best friend, Eric" spans="1422|1493" Premise=""/>
+    <annotation id="ann13" words="s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38" repr="I had received some harmful words on facebook from my best friend, Eric" spans="1422|1493" Premise=""/>
+    <annotation id="ann13" words="s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38" repr="I had received some harmful words on facebook from my best friend, Eric" spans="1422|1493" Premise=""/>
+    <annotation id="ann13" words="s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38" repr="I had received some harmful words on facebook from my best friend, Eric" spans="1422|1493" Premise=""/>
+    <annotation id="ann13" words="s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38" repr="I had received some harmful words on facebook from my best friend, Eric" spans="1422|1493" Premise=""/>
+    <annotation id="ann13" words="s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38" repr="I had received some harmful words on facebook from my best friend, Eric" spans="1422|1493" Premise=""/>
+    <annotation id="ann13" words="s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38" repr="I had received some harmful words on facebook from my best friend, Eric" spans="1422|1493" Premise=""/>
+    <annotation id="ann13" words="s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38" repr="I had received some harmful words on facebook from my best friend, Eric" spans="1422|1493" Premise=""/>
+    <annotation id="ann13" words="s.4.w.26 s.4.w.27 s.4.w.28 s.4.w.29 s.4.w.30 s.4.w.31 s.4.w.32 s.4.w.33 s.4.w.34 s.4.w.35 s.4.w.36 s.4.w.37 s.4.w.38" repr="I had received some harmful words on facebook from my best friend, Eric" spans="1422|1493" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann14" words="s.4.w.39 s.4.w.40 s.4.w.41 s.4.w.42 s.4.w.43 s.4.w.44 s.4.w.45 s.4.w.46 s.4.w.47 s.4.w.48 s.4.w.49 s.4.w.50 s.4.w.51 s.4.w.52 s.4.w.53 s.4.w.54 s.4.w.55 s.4.w.56 s.4.w.57 s.4.w.58 s.4.w.59 s.4.w.60 s.4.w.61 s.4.w.62" repr="He said that I was totally failed in building a good friendship and he did not want to be one of my friends anymore" spans="1495|1610" Premise=""/>
+    <annotation id="ann15" words="s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71" repr="I just shocked and did not know what happened" spans="1612|1657" Premise=""/>
+    <annotation id="ann15" words="s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71" repr="I just shocked and did not know what happened" spans="1612|1657" Premise=""/>
+    <annotation id="ann15" words="s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71" repr="I just shocked and did not know what happened" spans="1612|1657" Premise=""/>
+    <annotation id="ann15" words="s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71" repr="I just shocked and did not know what happened" spans="1612|1657" Premise=""/>
+    <annotation id="ann15" words="s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71" repr="I just shocked and did not know what happened" spans="1612|1657" Premise=""/>
+    <annotation id="ann15" words="s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71" repr="I just shocked and did not know what happened" spans="1612|1657" Premise=""/>
+    <annotation id="ann15" words="s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71" repr="I just shocked and did not know what happened" spans="1612|1657" Premise=""/>
+    <annotation id="ann15" words="s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71" repr="I just shocked and did not know what happened" spans="1612|1657" Premise=""/>
+    <annotation id="ann15" words="s.4.w.63 s.4.w.64 s.4.w.65 s.4.w.66 s.4.w.67 s.4.w.68 s.4.w.69 s.4.w.70 s.4.w.71" repr="I just shocked and did not know what happened" spans="1612|1657" Premise=""/>
+    <annotation id="ann16" words="s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="I realized that his facebook account was stolen" spans="1668|1715" Premise=""/>
+    <annotation id="ann16" words="s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="I realized that his facebook account was stolen" spans="1668|1715" Premise=""/>
+    <annotation id="ann16" words="s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="I realized that his facebook account was stolen" spans="1668|1715" Premise=""/>
+    <annotation id="ann16" words="s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="I realized that his facebook account was stolen" spans="1668|1715" Premise=""/>
+    <annotation id="ann16" words="s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="I realized that his facebook account was stolen" spans="1668|1715" Premise=""/>
+    <annotation id="ann16" words="s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="I realized that his facebook account was stolen" spans="1668|1715" Premise=""/>
+    <annotation id="ann16" words="s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="I realized that his facebook account was stolen" spans="1668|1715" Premise=""/>
+    <annotation id="ann16" words="s.4.w.73 s.4.w.74 s.4.w.75 s.4.w.76 s.4.w.77 s.4.w.78 s.4.w.79 s.4.w.80" repr="I realized that his facebook account was stolen" spans="1668|1715" Premise=""/>
+    <annotation id="ann17" words="s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98" repr="we are capable of stating that it is important to talk to people face-to-face" spans="1740|1817" Claim="" Stance="For" link.supports="ann15 ann16 ann13 ann14 ann12"/>
+    <annotation id="ann17" words="s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98" repr="we are capable of stating that it is important to talk to people face-to-face" spans="1740|1817" Claim="" Stance="For" link.supports="ann15 ann16 ann13 ann14 ann12"/>
+    <annotation id="ann17" words="s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98" repr="we are capable of stating that it is important to talk to people face-to-face" spans="1740|1817" Claim="" Stance="For" link.supports="ann15 ann16 ann13 ann14 ann12"/>
+    <annotation id="ann17" words="s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98" repr="we are capable of stating that it is important to talk to people face-to-face" spans="1740|1817" Claim="" Stance="For" link.supports="ann15 ann16 ann13 ann14 ann12"/>
+    <annotation id="ann17" words="s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98" repr="we are capable of stating that it is important to talk to people face-to-face" spans="1740|1817" Claim="" Stance="For" link.supports="ann15 ann16 ann13 ann14 ann12"/>
+    <annotation id="ann17" words="s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98" repr="we are capable of stating that it is important to talk to people face-to-face" spans="1740|1817" Claim="" Stance="For" link.supports="ann15 ann16 ann13 ann14 ann12"/>
+    <annotation id="ann17" words="s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98" repr="we are capable of stating that it is important to talk to people face-to-face" spans="1740|1817" Claim="" Stance="For" link.supports="ann15 ann16 ann13 ann14 ann12"/>
+    <annotation id="ann17" words="s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98" repr="we are capable of stating that it is important to talk to people face-to-face" spans="1740|1817" Claim="" Stance="For" link.supports="ann15 ann16 ann13 ann14 ann12"/>
+    <annotation id="ann17" words="s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98" repr="we are capable of stating that it is important to talk to people face-to-face" spans="1740|1817" Claim="" Stance="For" link.supports="ann15 ann16 ann13 ann14 ann12"/>
+    <annotation id="ann17" words="s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98" repr="we are capable of stating that it is important to talk to people face-to-face" spans="1740|1817" Claim="" Stance="For" link.supports="ann15 ann16 ann13 ann14 ann12"/>
+    <annotation id="ann17" words="s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98" repr="we are capable of stating that it is important to talk to people face-to-face" spans="1740|1817" Claim="" Stance="For" link.supports="ann15 ann16 ann13 ann14 ann12"/>
+    <annotation id="ann17" words="s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98" repr="we are capable of stating that it is important to talk to people face-to-face" spans="1740|1817" Claim="" Stance="For" link.supports="ann15 ann16 ann13 ann14 ann12"/>
+    <annotation id="ann17" words="s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98" repr="we are capable of stating that it is important to talk to people face-to-face" spans="1740|1817" Claim="" Stance="For" link.supports="ann15 ann16 ann13 ann14 ann12"/>
+    <annotation id="ann17" words="s.4.w.85 s.4.w.86 s.4.w.87 s.4.w.88 s.4.w.89 s.4.w.90 s.4.w.91 s.4.w.92 s.4.w.93 s.4.w.94 s.4.w.95 s.4.w.96 s.4.w.97 s.4.w.98" repr="we are capable of stating that it is important to talk to people face-to-face" spans="1740|1817" Claim="" Stance="For" link.supports="ann15 ann16 ann13 ann14 ann12"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann18" words="s.5.w.12 s.5.w.13 s.5.w.14 s.5.w.15 s.5.w.16 s.5.w.17 s.5.w.18 s.5.w.19 s.5.w.20 s.5.w.21 s.5.w.22 s.5.w.23 s.5.w.24 s.5.w.25 s.5.w.26 s.5.w.27 s.5.w.28 s.5.w.29 s.5.w.30 s.5.w.31 s.5.w.32 s.5.w.33 s.5.w.34 s.5.w.35" repr="communication by letters, email, or telephone can enable them to talk without scruple, which is also one of the most important parts in communication" spans="1899|2048" Claim="" Stance="Against" link.supports="ann19" link.attacks="ann20"/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann19" words="s.5.w.49 s.5.w.50 s.5.w.51 s.5.w.52 s.5.w.53 s.5.w.54 s.5.w.55 s.5.w.56 s.5.w.57 s.5.w.58 s.5.w.59 s.5.w.60 s.5.w.61 s.5.w.62 s.5.w.63 s.5.w.64 s.5.w.65 s.5.w.66" repr="It is conceivable that before we talk, it is necessary for us to be imprudent about our words" spans="2135|2228" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann20" words="s.5.w.67 s.5.w.68 s.5.w.69 s.5.w.70 s.5.w.71 s.5.w.72 s.5.w.73 s.5.w.74 s.5.w.75 s.5.w.76 s.5.w.77 s.5.w.78 s.5.w.79 s.5.w.80 s.5.w.81 s.5.w.82 s.5.w.83 s.5.w.84" repr="Talking without scruple is not the indispensable part in communication; in contrast, it is usually detrimental to us" spans="2230|2346" Premise=""/>
+    <annotation id="ann2" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13" repr="I prefer to express my opinion in person" spans="2390|2430" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13" repr="I prefer to express my opinion in person" spans="2390|2430" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13" repr="I prefer to express my opinion in person" spans="2390|2430" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13" repr="I prefer to express my opinion in person" spans="2390|2430" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13" repr="I prefer to express my opinion in person" spans="2390|2430" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13" repr="I prefer to express my opinion in person" spans="2390|2430" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13" repr="I prefer to express my opinion in person" spans="2390|2430" MajorClaim=""/>
+    <annotation id="ann2" words="s.6.w.6 s.6.w.7 s.6.w.8 s.6.w.9 s.6.w.10 s.6.w.11 s.6.w.12 s.6.w.13" repr="I prefer to express my opinion in person" spans="2390|2430" MajorClaim=""/>
+    <annotation id="ann3" words="s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26" repr="the advantages of this are qualitatively greater than that of the opposite" spans="2439|2513" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26" repr="the advantages of this are qualitatively greater than that of the opposite" spans="2439|2513" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26" repr="the advantages of this are qualitatively greater than that of the opposite" spans="2439|2513" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26" repr="the advantages of this are qualitatively greater than that of the opposite" spans="2439|2513" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26" repr="the advantages of this are qualitatively greater than that of the opposite" spans="2439|2513" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26" repr="the advantages of this are qualitatively greater than that of the opposite" spans="2439|2513" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26" repr="the advantages of this are qualitatively greater than that of the opposite" spans="2439|2513" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26" repr="the advantages of this are qualitatively greater than that of the opposite" spans="2439|2513" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26" repr="the advantages of this are qualitatively greater than that of the opposite" spans="2439|2513" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26" repr="the advantages of this are qualitatively greater than that of the opposite" spans="2439|2513" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26" repr="the advantages of this are qualitatively greater than that of the opposite" spans="2439|2513" Claim="" Stance="For"/>
+    <annotation id="ann3" words="s.6.w.15 s.6.w.16 s.6.w.17 s.6.w.18 s.6.w.19 s.6.w.20 s.6.w.21 s.6.w.22 s.6.w.23 s.6.w.24 s.6.w.25 s.6.w.26" repr="the advantages of this are qualitatively greater than that of the opposite" spans="2439|2513" Claim="" Stance="For"/>
+    <annotation id="ann4" words="s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38 s.6.w.39 s.6.w.40 s.6.w.41" repr="the best way of communication is by means of face-to-face" spans="2539|2596" MajorClaim=""/>
+    <annotation id="ann4" words="s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38 s.6.w.39 s.6.w.40 s.6.w.41" repr="the best way of communication is by means of face-to-face" spans="2539|2596" MajorClaim=""/>
+    <annotation id="ann4" words="s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38 s.6.w.39 s.6.w.40 s.6.w.41" repr="the best way of communication is by means of face-to-face" spans="2539|2596" MajorClaim=""/>
+    <annotation id="ann4" words="s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38 s.6.w.39 s.6.w.40 s.6.w.41" repr="the best way of communication is by means of face-to-face" spans="2539|2596" MajorClaim=""/>
+    <annotation id="ann4" words="s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38 s.6.w.39 s.6.w.40 s.6.w.41" repr="the best way of communication is by means of face-to-face" spans="2539|2596" MajorClaim=""/>
+    <annotation id="ann4" words="s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38 s.6.w.39 s.6.w.40 s.6.w.41" repr="the best way of communication is by means of face-to-face" spans="2539|2596" MajorClaim=""/>
+    <annotation id="ann4" words="s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38 s.6.w.39 s.6.w.40 s.6.w.41" repr="the best way of communication is by means of face-to-face" spans="2539|2596" MajorClaim=""/>
+    <annotation id="ann4" words="s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38 s.6.w.39 s.6.w.40 s.6.w.41" repr="the best way of communication is by means of face-to-face" spans="2539|2596" MajorClaim=""/>
+    <annotation id="ann4" words="s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38 s.6.w.39 s.6.w.40 s.6.w.41" repr="the best way of communication is by means of face-to-face" spans="2539|2596" MajorClaim=""/>
+    <annotation id="ann4" words="s.6.w.32 s.6.w.33 s.6.w.34 s.6.w.35 s.6.w.36 s.6.w.37 s.6.w.38 s.6.w.39 s.6.w.40 s.6.w.41" repr="the best way of communication is by means of face-to-face" spans="2539|2596" MajorClaim=""/>
+  </annotations>
+</document>
