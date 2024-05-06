@@ -253,12 +253,12 @@ def main():
     model_id = args.model_name
 
     
-    tokenizer = AutoTokenizer.from_pretrained(model_id,token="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")
+    tokenizer = AutoTokenizer.from_pretrained(model_id,token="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")
     model = AutoModelForCausalLM.from_pretrained(model_id,
                                                 device_map="auto",
                                                 use_cache=False,
                                                 load_in_4bit=True,
-                                                token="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"
+                                                token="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"
                                                 )
     stop_words = ["\n\n", "\n"]
     stop_words_ids = [tokenizer(stop_word, return_tensors='pt')['input_ids'].squeeze()[2:] for stop_word in stop_words]
