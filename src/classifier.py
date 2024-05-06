@@ -247,7 +247,12 @@ def main():
                                                 token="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"
                                                 )
     stop_words = ["\n\n", "\n"]
-    stop_words_ids = [tokenizer(stop_word, return_tensors='pt')['input_ids'].squeeze()[2:] for stop_word in stop_words]
+    if "Llama-3" in model_id:
+        stop_word_idx = 1
+    else:
+        stop_word_idx = 2
+    stop_words_ids = [tokenizer(stop_word, return_tensors='pt')['input_ids'].squeeze()[stop_word_idx:] for stop_word in stop_words]
+
     print("stop_word_ids: ",stop_words_ids)
     stopping_criteria = StoppingCriteriaList([StoppingCriteriaarg(stops=stop_words_ids)])
     pipe = pipeline(
