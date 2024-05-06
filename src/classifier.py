@@ -13,18 +13,13 @@ filterwarnings('ignore')
 #import spacy
 #from spacy.lang.fa import Persian
 #from __future__ import unicode_literals
-from transformers import StoppingCriteria, StoppingCriteriaList
+
 from langchain_openai import ChatOpenAI
 from langchain.callbacks.streaming_stdout import StreamingStdOutCallbackHandler
 from langchain.prompts import PromptTemplate
-from langchain import LLMChain
-from langchain_community.llms import OpenAI, cohere
-from langchain import HuggingFaceHub
-from langchain.llms import HuggingFacePipeline, gpt4all
-from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline, AutoModelForSeq2SeqLM
-from langchain_community.llms import HuggingFaceEndpoint, GPT4All
-#from gpt4all import GPT4All
-from langchain_community.llms import ollama
+from langchain import LLMChain, HuggingFaceHub
+from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline, AutoModelForSeq2SeqLM, StoppingCriteria, StoppingCriteriaList
+from langchain_community.llms import HuggingFaceEndpoint, GPT4All, ollama, HuggingFacePipeline, OpenAI, cohere
 import json 
 from sklearn.metrics  import classification_report
 from sklearn.metrics import precision_recall_fscore_support, f1_score, accuracy_score
