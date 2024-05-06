@@ -1,26 +1,19 @@
 import pandas as pd
 from pandas import DataFrame
-from transformers import AutoTokenizer, AutoConfig, AutoModelForCausalLM, BitsAndBytesConfig,TrainingArguments, DataCollatorWithPadding, HfArgumentParser
 import json
 import numpy as np
 import os
-import xml.etree.ElementTree as ET
 from warnings import filterwarnings
+filterwarnings('ignore')
 import re
 import yaml
 import torch
-filterwarnings('ignore')
-#import spacy
-#from spacy.lang.fa import Persian
-#from __future__ import unicode_literals
-
 from langchain_openai import ChatOpenAI
 from langchain.callbacks.streaming_stdout import StreamingStdOutCallbackHandler
 from langchain.prompts import PromptTemplate
 from langchain import LLMChain, HuggingFaceHub
-from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline, AutoModelForSeq2SeqLM, StoppingCriteria, StoppingCriteriaList
+from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline, AutoModelForSeq2SeqLM, StoppingCriteria, StoppingCriteriaList, HfArgumentParser
 from langchain_community.llms import HuggingFaceEndpoint, GPT4All, ollama, HuggingFacePipeline, OpenAI, cohere
-import json 
 from sklearn.metrics  import classification_report
 from sklearn.metrics import precision_recall_fscore_support, f1_score, accuracy_score
 from sklearn.metrics import confusion_matrix
@@ -29,12 +22,10 @@ import seaborn as sns
 import plotly.graph_objects as go
 import plotly.express as px
 import matplotlib.pyplot as plt
-import numpy as np
-import ipywidgets as widgets
-from IPython.display import display
 from typing import Optional, List
 from dataclasses import dataclass, field
 from huggingface_hub import login
+
 login(token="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")
 work_dir = os.getcwd()
 root_dir = os.path.dirname(work_dir)
