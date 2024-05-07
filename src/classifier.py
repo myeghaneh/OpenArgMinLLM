@@ -12,7 +12,7 @@ from langchain_openai import ChatOpenAI
 from langchain.callbacks.streaming_stdout import StreamingStdOutCallbackHandler
 from langchain.prompts import PromptTemplate
 from langchain import LLMChain, HuggingFaceHub
-from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline, AutoModelForSeq2SeqLM, StoppingCriteria, StoppingCriteriaList, HfArgumentParser
+from transformers import BitsAndBytesConfig, AutoTokenizer, AutoModelForCausalLM, pipeline, AutoModelForSeq2SeqLM, StoppingCriteria, StoppingCriteriaList, HfArgumentParser
 from langchain_community.llms import HuggingFaceEndpoint, GPT4All, ollama, HuggingFacePipeline, OpenAI, cohere
 from sklearn.metrics  import classification_report
 from sklearn.metrics import precision_recall_fscore_support, f1_score, accuracy_score
@@ -90,6 +90,8 @@ class StoppingCriteriaarg(StoppingCriteria):
     def __call__(self, input_ids: torch.LongTensor, scores: torch.FloatTensor, **kwargs) -> bool:
         for seq in input_ids:
             for stop in self.stops:
+                if len(stop.shape)==0:
+                    stop=stop.unsqueeze(0)
                 if len(seq) >= len(stop) and torch.all((stop == seq[-len(stop):])).item():
                     #print(stop, seq[-len(stop):])
                     return True
@@ -155,6 +157,7 @@ def format_prompt_llama3(shot_num, demo_list, query):
         messages.append({"role": "user", "content": f"Paragraph:{demo_list[i]['text']}"})
         messages.append({"role": "assistant", "content": f"The answer is:{demo_list[i]['label']}\n\n"})
     messages.append({"role": "user", "content": f"Paragraph:{query}"})
+    messages.append({"role": "assistant", "content": f"The answer is:"})
     return messages
 
 #def chat_completation()
@@ -256,13 +259,15 @@ def main():
 
     # prepare model
     model_id = args.model_name
-
+    quantization_config = BitsAndBytesConfig(
+            load_in_4bit=True
+            )
     
     tokenizer = AutoTokenizer.from_pretrained(model_id,token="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")
     model = AutoModelForCausalLM.from_pretrained(model_id,
                                                 device_map="auto",
                                                 use_cache=False,
-                                                load_in_4bit=True,
+                                                quantization_config=quantization_config,
                                                 token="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"
                                                 )
     stop_words = ["\n\n", "\n"]
@@ -291,7 +296,7 @@ def main():
                 if int(val) == 1:
                     gt = i+1
                     break
-                gts.append(gt)
+            gts.append(gt)
 
             # prepare input data:
             messages = format_prompt_llama3(shot_num, demo_list, query)
@@ -300,6 +305,8 @@ def main():
                 add_generation_prompt=True,
                 return_tensors="pt"
             ).to(model.device)
+
+            #print(tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=False))
 
             outputs = model.generate(
                 input_ids,
