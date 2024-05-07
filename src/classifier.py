@@ -140,6 +140,25 @@ def format_prompt2(shot_num):
     prompt = PromptTemplate(template=prompt_temp, input_variables=["text"])
     return prompt
 
+def format_prompt_llama3(shot_num, demo_list, query):
+    """
+    format the input prompt for llama3 instruct based on the numebr of shots
+    
+    #NOTE: input variables are hard coded for now
+    """
+    system = "You are an expert in linguistics and you are very good at Argumentation mining. Now you are given a paragraph with indexs. Each sub-text is either the claim or premise. Your task is to find the claim in the paragraph. Provide the index of the claim in the text with < >. There is only one correct index."
+    messages = [
+        {"role": "system", "content": system},
+    ]
+    #{"role": "user", "content": "Who are you?"},
+    for i in range(shot_num):
+        messages.append({"role": "user", "content": f"Paragraph:{demo_list[i]['text']}"})
+        messages.append({"role": "assistant", "content": f"The answer is:{demo_list[i]['label']}\n\n"})
+    messages.append({"role": "user", "content": f"Paragraph:{query}"})
+    return messages
+
+#def chat_completation()
+
 def format_data(data):
     """
     format the input data to fit the prompting templates: <1>xxxx <2>xxxx ...
@@ -247,21 +266,12 @@ def main():
                                                 token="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"
                                                 )
     stop_words = ["\n\n", "\n"]
-    if "Llama-3" in model_id:
-        stop_word_idx = 1
-    else:
-        stop_word_idx = 2
-    stop_words_ids = [tokenizer(stop_word, return_tensors='pt')['input_ids'].squeeze()[stop_word_idx:] for stop_word in stop_words]
-
+    stop_words_ids = [tokenizer(stop_word, add_special_tokens=False, return_tensors='pt')['input_ids'].squeeze() for stop_word in stop_words]
+    stop_words_ids.append(tokenizer.eos_token_id)
+    stop_words_ids.append(tokenizer.convert_tokens_to_ids("<|eot_id|>"))
+    
     print("stop_word_ids: ",stop_words_ids)
     stopping_criteria = StoppingCriteriaList([StoppingCriteriaarg(stops=stop_words_ids)])
-    pipe = pipeline(
-        "text-generation", 
-        model=model, 
-        tokenizer=tokenizer, 
-        max_length=2048,
-        stopping_criteria=stopping_criteria,
-    )
 
 
     # prepare dataset:
@@ -269,21 +279,58 @@ def main():
     df = df[12:]
     df = df.reset_index(drop=True)
     res = {}
+
     for shot_num in shot_numbers:
         print(f"---------------------running with {shot_num} shots---------------------")
-        # run Langchain
-        llm = HuggingFacePipeline(pipeline=pipe)
-        predictions, ground_truth = adu_classifer(llm, df, 42, shot_num)
+        gts = []
+        ans = []
+        for q in range(len(df)):
+            query = format_data(df.EDU[q])
+            labels = df.Label[q]#.strip('][').split(', ')
+            for i, val in enumerate(labels):
+                if int(val) == 1:
+                    gt = i+1
+                    break
+                gts.append(gt)
+
+            # prepare input data:
+            messages = format_prompt_llama3(shot_num, demo_list, query)
+            input_ids = tokenizer.apply_chat_template(
+                messages,
+                add_generation_prompt=True,
+                return_tensors="pt"
+            ).to(model.device)
+
+            outputs = model.generate(
+                input_ids,
+                max_new_tokens=256,
+                stopping_criteria=stopping_criteria,
+                do_sample=True,
+                temperature=0.75,
+                top_p=0.9,
+            )
+            response = outputs[0][input_ids.shape[-1]:]
+            response = tokenizer.decode(response, skip_special_tokens=True)
+
+            find = re.findall(r'<(\d)>', response)
+            if len(find) != 1:
+                pred = -1
+            else:
+                pred = int(find[0])
+            ans.append(pred)
+            print("output:",response, "predicted:", pred, "gt:", gt)
+
+
 
         #calculate the accuracy:
-        print("accuracy:", accuracy_score(ground_truth, predictions))
+        print("accuracy:", accuracy_score(gts, ans))
 
         # create a dataframe with the predictions and the ground truth:
-        all_labels = {"predictions": predictions, "ground_truth": ground_truth}
+        all_labels = {"predictions": ans, "ground_truth": gts}
         res[str(shot_num)] = all_labels
 
-        # saving results
-        #df_labels.to_csv(os.path.join(root_dir,f'results/{args.output_name}.csv'), index=False)
+    # saving results
+    #df_labels.to_csv(os.path.join(root_dir,f'results/{args.output_name}.csv'), index=False)
     with open(os.path.join(root_dir,f'results/{args.output_name}.json'), 'w') as f:
         json.dump(res, f)
 
