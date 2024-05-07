@@ -267,8 +267,8 @@ def main():
                                                 )
     stop_words = ["\n\n", "\n"]
     stop_words_ids = [tokenizer(stop_word, add_special_tokens=False, return_tensors='pt')['input_ids'].squeeze() for stop_word in stop_words]
-    stop_words_ids.append(tokenizer.eos_token_id)
-    stop_words_ids.append(tokenizer.convert_tokens_to_ids("<|eot_id|>"))
+    stop_words_ids.append(torch.tensor(tokenizer.eos_token_id))
+    stop_words_ids.append(torch.tensor(tokenizer.convert_tokens_to_ids("<|eot_id|>")))
     
     print("stop_word_ids: ",stop_words_ids)
     stopping_criteria = StoppingCriteriaList([StoppingCriteriaarg(stops=stop_words_ids)])
