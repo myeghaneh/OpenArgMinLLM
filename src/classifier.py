@@ -143,9 +143,8 @@ def format_prompt_context(shot_num, query_text,query_context,df_pool):
     """
     format the input prompt for llama3 instruct based on the numebr of shots
     
-    #NOTE: input variables are hard coded for now
     """
-    system = "You are an expert in linguistics and you are very good at Argumentation mining. Now you are given a paragraph and a sentence from the paragraph. Your task is to classify the sentence as either a claim or a premise. Answer with <0> for premise and <1> for claim."
+    system = "You are an expert in linguistics and you are very good at Argumentation Mining. Now you are given a sentence and a paragraph containing this sentence as a reference. Your task is to classify the sentence as either a claim or a premise according to the paragraph. Answer with <0> for premise and <1> for claim. There is only one claim in the paragraph."
     messages = [
         {"role": "system", "content": system},
     ]
