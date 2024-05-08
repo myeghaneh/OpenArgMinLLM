@@ -108,17 +108,20 @@ def format_prompt2(shot_num):
     prompt = PromptTemplate(template=prompt_temp, input_variables=["text"])
     return prompt
 
-def format_prompt_llama3(shot_num, demo_list, query):
+def format_prompt_llama3(shot_num, demo_list, query,with_sys=True):
     """
     format the input prompt for llama3 instruct based on the numebr of shots
     
-    #NOTE: input variables are hard coded for now
+    #NOTE: Mistral family models do not support system prompts, so we have a workaround for that by adding a round of conversation in the beginning.
     """
     system = "You are an expert in linguistics and you are very good at Argumentation mining. Now you are given a paragraph with indexs. Each sub-text is either the claim or premise. Your task is to find the claim in the paragraph. Provide the index of the claim in the text with < >. There is only one correct index."
-    messages = [
-        {"role": "system", "content": system},
-    ]
-    #{"role": "user", "content": "Who are you?"},
+    if with_sys:
+        messages = [
+            {"role": "system", "content": system},
+        ]
+    else:
+        messages = [{"role": "user", "content": system}]
+        messages.append({"role": "assistant", "content": "Sure, I can help you with that. Let's start.\n"})
     for i in range(shot_num):
         messages.append({"role": "user", "content": f"Paragraph:{demo_list[i]['text']}"})
         messages.append({"role": "assistant", "content": f"The answer is:{demo_list[i]['label']}\n\n"})
@@ -139,16 +142,19 @@ def prepare_demo(df,idx):
     context = ' '.join(text_list)
     return text, label, context
 
-def format_prompt_context(shot_num, query_text,query_context,df_pool):
+def format_prompt_context(shot_num, query_text,query_context,df_pool,with_sys=True):
     """
     format the input prompt for llama3 instruct based on the numebr of shots
     
     """
     system = "You are an expert in linguistics and you are very good at Argumentation Mining. Now you are given a sentence and a paragraph containing this sentence as a reference. Your task is to classify the sentence as either a claim or a premise according to the paragraph. Answer with <0> for premise and <1> for claim. There is only one claim in the paragraph."
-    messages = [
-        {"role": "system", "content": system},
-    ]
-    #{"role": "user", "content": "Who are you?"},
+    if with_sys:
+        messages = [
+            {"role": "system", "content": system},
+        ]
+    else:
+        messages = [{"role": "user", "content": system}]
+        messages.append({"role": "assistant", "content": "Sure, I can help you with that. Let's start.\n"})
     for i in range(shot_num):
         text, label, context = prepare_demo(df_pool,i)
         messages.append({"role": "user", "content": f"Paragraph:{context}\nSentence:{text}\n"})
@@ -165,7 +171,7 @@ def format_data(data):
         txt+= f"<{i+1}>" + data[i]
     return txt
 
-def classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria):
+def classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=True):
     """
     classify the data using the simple prompt
     """
@@ -180,7 +186,7 @@ def classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria
                 break
         # prepare input data:
         
-        messages = format_prompt_llama3(shot_num, demo_list, query)
+        messages = format_prompt_llama3(shot_num, demo_list, query, with_sys=with_sys)
         input_ids = tokenizer.apply_chat_template(
             messages,
             add_generation_prompt=True,
@@ -211,7 +217,7 @@ def classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria
     print("accuracy:", accuracy_score(gts, ans))
     return gts, ans
 
-def classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria):
+def classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=True):
     """
     classify the data using the context prompt
     """
@@ -224,7 +230,7 @@ def classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping
             gts.append(label)
         for j in range(len(df.EDU[q])):
             query_text = df.EDU[q][j]
-            messages = format_prompt_context(shot_num, query_text, query_context, df_pool)
+            messages = format_prompt_context(shot_num, query_text, query_context, df_pool, with_sys=with_sys)
             input_ids = tokenizer.apply_chat_template(
                 messages,
                 add_generation_prompt=True,
@@ -282,6 +288,10 @@ def main():
     print("stop_word_ids: ",stop_words_ids)
     stopping_criteria = StoppingCriteriaList([StoppingCriteriaarg(stops=stop_words_ids)])
 
+    if "llama" in model_id.lower():
+        use_sys=True
+    elif "mistral" in model_id.lower():
+        use_sys=False
 
     # prepare dataset:
     df =pd.read_json(os.path.join(root_dir,f'data/{args.dataset_name}'))
@@ -294,9 +304,9 @@ def main():
         print(f"---------------------running with {shot_num} shots---------------------")
         
         if args.prompt_style == "simple":
-            gts, ans = classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria)
+            gts, ans = classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=use_sys)
         elif args.prompt_style == "context":
-            gts, ans = classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria)
+            gts, ans = classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=use_sys)
         # create a dataframe with the predictions and the ground truth:
         all_labels = {"predictions": ans, "ground_truth": gts}
         res[str(shot_num)] = all_labels
