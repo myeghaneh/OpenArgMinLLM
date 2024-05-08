@@ -159,7 +159,7 @@ def format_prompt_context(shot_num, query_text,query_context,df_pool,with_sys=Tr
         text, label, context = prepare_demo(df_pool,i)
         messages.append({"role": "user", "content": f"Please classify the sentence:{text} as either <1> for claim or <0> for premise in the given context: {context}\n"})
         messages.append({"role": "assistant", "content": f"The answer is:<{label}>\n\n"})
-    messages.append({"role": "user", "content": f"Please classify the sentence:{text} as either <1> for claim or <0> for premise in the given context: {context}\n"})
+    messages.append({"role": "user", "content": f"Please classify the sentence:{query_text} as either <1> for claim or <0> for premise in the given context: {query_context}\n"})
     return messages
 
 def format_data(data):
