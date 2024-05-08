@@ -158,7 +158,7 @@ def format_prompt_context(shot_num, query_text,query_context,df_pool,with_sys=Tr
     for i in range(shot_num):
         text, label, context = prepare_demo(df_pool,i)
         messages.append({"role": "user", "content": f"Paragraph:{context}\nSentence:{text}\n"})
-        messages.append({"role": "assistant", "content": f"The answer is:{label}\n\n"})
+        messages.append({"role": "assistant", "content": f"The answer is:<{label}>\n\n"})
     messages.append({"role": "user", "content": f"Paragraph:{query_context}\nSentence:{query_text}\n"})
     return messages
 
@@ -228,7 +228,7 @@ def classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping
         labels = df.Label[q]
         for label in labels:
             gts.append(label)
-        for j in range(len(df.EDU[q])):
+        for j in range(len(labels)):
             query_text = df.EDU[q][j]
             messages = format_prompt_context(shot_num, query_text, query_context, df_pool, with_sys=with_sys)
             input_ids = tokenizer.apply_chat_template(
