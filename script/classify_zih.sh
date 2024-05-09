@@ -22,7 +22,7 @@ source ../../env/bin/activate
 
 echo "Start Python Script"
 
-#python3 -m classifier --prompt_style=context  --model_name=meta-llama/Meta-Llama-3-8B-Instruct --output_name=llama3_instruct_ds1_0-12_context --dataset_name=dfMT_PC.json --shot_num=12
+python3 -m classifier --prompt_style=context  --model_name=meta-llama/Meta-Llama-3-8B-Instruct --output_name=llama3_instruct_ds1_0-12_context --dataset_name=dfMT_PC.json --shot_num=12
 python3 -m classifier --prompt_style=context --model_name=meta-llama/Meta-Llama-3-8B-Instruct --output_name=llama3_instruct_ds2_0-12_context --dataset_name=dfMTv2-PC.json --shot_num=12
 
 python3 -m classifier --prompt_style=context --model_name=mistralai/Mistral-7B-Instruct-v0.2 --output_name=mistral_instruct_ds1_0-12_context --dataset_name=dfMT_PC.json --shot_num=12
