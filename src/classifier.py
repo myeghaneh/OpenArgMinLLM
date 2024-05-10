@@ -136,7 +136,7 @@ def prepare_demo(df,idx):
     text_list=df.EDU[idx]
     label_list=df.Label[idx]
     # generate random index:
-    i = random.randint(0, len(text_list)-1)
+    i = random.randint(0, len(label_list)-1)
     text = text_list[i]
     label = label_list[i]
     context = ' '.join(text_list)
