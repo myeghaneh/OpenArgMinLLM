@@ -21,6 +21,10 @@ matplotlib = "^3.8.3"
 seaborn = "^0.13.2"
 plotly = "^5.20.0"
 nbformat = "4.2.0"
+brat-reader = "^0.0.0"
+lxml = "^5.2.1"
+mendelai-brat-parser = "^0.0.11"
+smart-open = "^7.0.4"
 
 
 [tool.poetry.group.dev.dependencies]
