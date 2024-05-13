@@ -71,15 +71,16 @@ def to_class(text):
 
 def extract_answer(response,true_label, use_PE=False):
     if not use_PE:
-        find = re.findall(r'<(\d)>', response)
+        find = re.findall(r'<(\d+)>', response)
         if len(find) != 1:
             pred = -1
         else:
             pred = int(find[0])
         print("output:",response, "predicted:", pred, "gt:", true_label)
     else:
-        find_res = re.findall(r'<(\d)>', response)
+        find_res = re.findall(r'<(\d+)>', response)
         pred = [int(i) for i in find_res]
+        pred = list(set(pred))
         print("output:",response, "predicted:", pred, "gt:", true_label)
     return pred, true_label
 
@@ -281,7 +282,7 @@ def classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping
             response = outputs[0][input_ids.shape[-1]:]
             response = tokenizer.decode(response, skip_special_tokens=True)
 
-            find = re.findall(r'<(\d)>', response)
+            find = re.findall(r'<(\d+)>', response)
             if len(find) != 1:
                 pred = -1
             else:
