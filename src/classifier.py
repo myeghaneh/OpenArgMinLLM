@@ -62,9 +62,26 @@ class StoppingCriteriaarg(StoppingCriteria):
                     #print(stop, seq[-len(stop):])
                     return True
         return False
+    
+
+def to_class(text):
+    to_class = {"Major Claim":1, "Claim":1, "Premise":0}
+    return to_class.get(text,text)
 
 
-
+def extract_answer(response,true_label, use_PE=False):
+    if not use_PE:
+        find = re.findall(r'<(\d)>', response)
+        if len(find) != 1:
+            pred = -1
+        else:
+            pred = int(find[0])
+        print("output:",response, "predicted:", pred, "gt:", true_label)
+    else:
+        find_res = re.findall(r'<(\d)>', response)
+        pred = [int(i) for i in find_res]
+        print("output:",response, "predicted:", pred, "gt:", true_label)
+    return pred, true_label
 
 def format_prompt(shot_num):
     """
@@ -108,13 +125,16 @@ def format_prompt2(shot_num):
     prompt = PromptTemplate(template=prompt_temp, input_variables=["text"])
     return prompt
 
-def format_prompt_llama3(shot_num, demo_list, query,with_sys=True):
+def format_prompt_llama3(shot_num, demo_list, query,with_sys=True, use_PE = False):
     """
     format the input prompt for llama3 instruct based on the numebr of shots
     
     #NOTE: Mistral family models do not support system prompts, so we have a workaround for that by adding a round of conversation in the beginning.
     """
-    system = "You are an expert in linguistics and you are very good at Argumentation mining. Now you are given a paragraph with indexs. Each sub-text is either the claim or premise. Your task is to find the claim in the paragraph. Provide the index of the claim in the text with < >. There is only one correct index."
+    if not use_PE:
+        system = "You are an expert in linguistics and you are very good at argumentation mining. Now you are given a paragraph with indexs. Each sub-text is either the claim or premise. Your task is to find the claim in the paragraph. Provide the index of the claim in the text with < >. There is only one correct index."
+    else:
+        system = "You are an expert in linguistics and you are very good at argumentation mining. Now you are given a paragraph with indexs. Each sub-text is either the claim or premise. Your task is to classify each sub-text as either 'Claim' or 'Premise'. Provide the indexs of the claim in the text with < >. There can be multiple claims. Seperate each correct index with a comma."
     if with_sys:
         messages = [
             {"role": "system", "content": system},
@@ -147,7 +167,7 @@ def format_prompt_context(shot_num, query_text,query_context,df_pool,with_sys=Tr
     format the input prompt for llama3 instruct based on the numebr of shots
     
     """
-    system = "You are an expert in linguistics and you are very good at Argumentation Mining. Now you are given a sentence and a paragraph containing this sentence as a reference. Your task is to classify the sentence as either a claim or a premise according to the paragraph. Answer with <0> for premise and <1> for claim. There is only one claim in the paragraph."
+    system = "You are an expert in linguistics and you are very good at argumentation Mining. Now you are given a sentence and a paragraph containing this sentence as a reference. Your task is to classify the sentence as either a claim or a premise according to the paragraph. Answer with <0> for premise and <1> for claim. There is only one claim in the paragraph."
     if with_sys:
         messages = [
             {"role": "system", "content": system},
@@ -171,22 +191,30 @@ def format_data(data):
         txt+= f"<{i+1}>" + data[i]
     return txt
 
-def classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=True):
+def classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=True,use_PE=False):
     """
     classify the data using the simple prompt
     """
+    
     ans = []
     gts = []
     for q in range(len(df)):
-        query = format_data(df.EDU[q])
-        labels = df.Label[q]#.strip('][').split(', ')
-        for i, val in enumerate(labels):
-            if int(val) == 1:
-                gt = i+1
-                break
+        if not use_PE:
+            query = format_data(df.EDU[q])
+            labels = df.Label[q]#.strip('][').split(', ')
+            for i, val in enumerate(labels):
+                if int(val) == 1:
+                    gt = i+1
+                    break
+        else:
+            query = format_data(df.EDU[q])
+            gt = df.Label[q]
+            gt = [to_class(i) for i in gt] # covnert ["Claim","Major Claim", "Premise"] to [1,1,0]
+
+            
         # prepare input data:
         
-        messages = format_prompt_llama3(shot_num, demo_list, query, with_sys=with_sys)
+        messages = format_prompt_llama3(shot_num, demo_list, query, with_sys=with_sys,use_PE=use_PE)
         input_ids = tokenizer.apply_chat_template(
             messages,
             add_generation_prompt=True,
@@ -206,28 +234,31 @@ def classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria
         response = outputs[0][input_ids.shape[-1]:]
         response = tokenizer.decode(response, skip_special_tokens=True)
 
-        find = re.findall(r'<(\d)>', response)
-        if len(find) != 1:
-            pred = -1
-        else:
-            pred = int(find[0])
-        print("output:",response, "predicted:", pred, "gt:", gt)
+        pred,gt = extract_answer(response,gt,use_PE=use_PE)
         ans.append(pred)
         gts.append(gt)
-    print("accuracy:", accuracy_score(gts, ans))
     return gts, ans
 
-def classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=True):
+def classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=True, use_PE=False):
     """
     classify the data using the context prompt
     """
     ans = []
     gts = []
     for q in range(len(df)):
-        query_context = ' '.join(df.EDU[q])
-        labels = df.Label[q]
-        for label in labels:
-            gts.append(label)
+        
+        if not use_PE:
+            query_context = ". ".join(df.EDU[q])
+            labels = df.Label[q]#.strip('][').split(', ')
+            for label in labels:
+                gts.append(label)
+        else:
+            query_context = ". ".join(df.EDU[q])
+            labels = df.Label[q]
+            labels = [to_class(i) for i in labels] # covnert ["Claim","Major Claim", "Premise"] to [1,1,0]
+            for label in labels:
+                gts.append(label)
+        
         for j in range(len(labels)):
             query_text = df.EDU[q][j]
             messages = format_prompt_context(shot_num, query_text, query_context, df_pool, with_sys=with_sys)
@@ -299,14 +330,19 @@ def main():
     df = df[12:]
     df = df.reset_index(drop=True)
     res = {}
+    if args.dataset_name == "dfPE_PC.json":
+        use_PE = True
+        print("----------using PE dataset------------")
+    else:
+        use_PE = False
 
     for shot_num in shot_numbers:
         print(f"---------------------running with {shot_num} shots---------------------")
         
         if args.prompt_style == "simple":
-            gts, ans = classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=use_sys)
+            gts, ans = classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=use_sys,use_PE=use_PE)
         elif args.prompt_style == "context":
-            gts, ans = classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=use_sys)
+            gts, ans = classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=use_sys,use_PE=use_PE)
         # create a dataframe with the predictions and the ground truth:
         all_labels = {"predictions": ans, "ground_truth": gts}
         res[str(shot_num)] = all_labels
