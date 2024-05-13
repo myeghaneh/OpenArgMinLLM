@@ -134,7 +134,7 @@ def format_prompt_llama3(shot_num, demo_list, query,with_sys=True, use_PE = Fals
     if not use_PE:
         system = "You are an expert in linguistics and you are very good at argumentation mining. Now you are given a paragraph with indexs. Each sub-text is either the claim or premise. Your task is to find the claim in the paragraph. Provide the index of the claim in the text with < >. There is only one correct index."
     else:
-        system = "You are an expert in linguistics and you are very good at argumentation mining. Now you are given a paragraph with indexs. Each sub-text is either the claim or premise. Your task is to classify each sub-text as either 'Claim' or 'Premise'. Provide the indexs of the claim in the text with < >. There can be multiple claims. Seperate each correct index with a comma."
+        system = "You are an expert in linguistics and you are very good at argumentation mining. Now you are given a paragraph with indexs. Each sub-text is either the claim or premise. Your task is to classify each sub-text as either 'Claim' or 'Premise'. Provide the indexs of the claim in the text with < >. There can be multiple claims. DO NOT provide indexs of premise class. Seperate each correct index with a comma."
     if with_sys:
         messages = [
             {"role": "system", "content": system},
