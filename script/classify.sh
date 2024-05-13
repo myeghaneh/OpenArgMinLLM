@@ -28,10 +28,10 @@ conda activate openarg
 #python3 -m classifier --model_name=mistralai/Mixtral-8x7B-v0.1 --output_name=mixrtral_ds2_0-12 --dataset_name=dfMTv2-PC.json --shot_num=12
 
 
-python3 -m classifier --prompt_style=context --model_name=mistralai/Mistral-7B-Instruct-v0.2 --output_name=mistral_instruct_pe_0-6_context --dataset_name=dfPE_PC.json --shot_num=6
-python3 -m classifier --prompt_style=context --model_name=meta-llama/Llama-2-7b-chat-hf --output_name=llama2_chat_pe_0-6_context --dataset_name=dfPE_PC.json --shot_num=6
-python3 -m classifier --prompt_style=context --model_name=mistralai/Mixtral-8x7B-Instruct-v0.1 --output_name=mixtral_instruct_pe_0-6_context --dataset_name=dfPE_PC.json --shot_num=6
-python3 -m classifier --prompt_style=context --model_name=meta-llama/Meta-Llama-3-8B-Instruct --output_name=llama3_instruct_pe_0-6_context --dataset_name=dfPE_PC.json --shot_num=6
+python3 -m classifier --prompt_style=simple --model_name=mistralai/Mistral-7B-Instruct-v0.2 --output_name=mistral_instruct_pe_0-6 --dataset_name=dfPE_PC.json --shot_num=6
+python3 -m classifier --prompt_style=simple --model_name=meta-llama/Llama-2-7b-chat-hf --output_name=llama2_chat_pe_0-6 --dataset_name=dfPE_PC.json --shot_num=6
+python3 -m classifier --prompt_style=simple --model_name=mistralai/Mixtral-8x7B-Instruct-v0.1 --output_name=mixtral_instruct_pe_0-6 --dataset_name=dfPE_PC.json --shot_num=6
+python3 -m classifier --prompt_style=simple --model_name=meta-llama/Meta-Llama-3-8B-Instruct --output_name=llama3_instruct_pe_0-6 --dataset_name=dfPE_PC.json --shot_num=6
 #python3 -m classifier --prompt_style=context --model_name=mistralai/Mixtral-8x7B-Instruct-v0.1 --output_name=mixrtral_instruct_ds2_0-12_context --dataset_name=dfMTv2-PC.json --shot_num=12
 
 
