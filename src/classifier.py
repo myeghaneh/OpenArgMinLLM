@@ -254,7 +254,7 @@ def classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping
             for label in labels:
                 gts.append(label)
         else:
-            query_context = ". ".join(df.EDU[q])
+            query_context = df.Essay[q]
             labels = df.Label[q]
             labels = [to_class(i) for i in labels] # covnert ["Claim","Major Claim", "Premise"] to [1,1,0]
             for label in labels:
