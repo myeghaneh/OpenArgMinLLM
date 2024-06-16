@@ -46,6 +46,7 @@ class ScriptArguments:
     )
     shot_num: Optional[int] = field(default=int, metadata={"help": "the number of shots. Could be 0-12"})
     prompt_style: Optional[str] = field(default="simple", metadata={"help": "the prompt style. Can be simple or context"})
+    gen_seed: Optional[int] = field(default=42, metadata={"help": "the seed for generation"})
 
 class StoppingCriteriaarg(StoppingCriteria):
 
@@ -240,7 +241,7 @@ def classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria
         gts.append(gt)
     return gts, ans
 
-def classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=True, use_PE=False):
+def classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=True, use_PE=False,gen_seed=42):
     """
     classify the data using the context prompt
     """
@@ -278,6 +279,7 @@ def classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping
                 do_sample=True,
                 temperature=0.75,
                 top_p=0.9,
+                seed=gen_seed
             )
             response = outputs[0][input_ids.shape[-1]:]
             response = tokenizer.decode(response, skip_special_tokens=True)
@@ -343,7 +345,7 @@ def main():
         if args.prompt_style == "simple":
             gts, ans = classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=use_sys,use_PE=use_PE)
         elif args.prompt_style == "context":
-            gts, ans = classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=use_sys,use_PE=use_PE)
+            gts, ans = classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=use_sys,use_PE=use_PE,gen_seed=args.gen_seed)
         # create a dataframe with the predictions and the ground truth:
         all_labels = {"predictions": ans, "ground_truth": gts}
         res[str(shot_num)] = all_labels
