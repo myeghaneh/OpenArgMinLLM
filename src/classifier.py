@@ -193,7 +193,7 @@ def format_data(data):
         txt+= f"<{i+1}>" + data[i]
     return txt
 
-def classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=True,use_PE=False):
+def classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=True,use_PE=False,gen_seed=42):
     """
     classify the data using the simple prompt
     """
@@ -278,8 +278,8 @@ def classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping
                 stopping_criteria=stopping_criteria,
                 do_sample=True,
                 temperature=0.75,
-                top_p=0.9,
-                seed=gen_seed
+                top_p=0.9
+                
             )
             response = outputs[0][input_ids.shape[-1]:]
             response = tokenizer.decode(response, skip_special_tokens=True)
@@ -343,7 +343,7 @@ def main():
         print(f"---------------------running with {shot_num} shots---------------------")
         
         if args.prompt_style == "simple":
-            gts, ans = classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=use_sys,use_PE=use_PE)
+            gts, ans = classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=use_sys,use_PE=use_PE,gen_seed=args.gen_seed)
         elif args.prompt_style == "context":
             gts, ans = classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=use_sys,use_PE=use_PE,gen_seed=args.gen_seed)
         # create a dataframe with the predictions and the ground truth:
