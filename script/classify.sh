@@ -18,17 +18,17 @@ conda activate openarg
 
 
 
-python3 -m classifier --model_name=mistralai/Mistral-7B-Instruct-v0.2 --output_name=mistral_ds1_0-12_33 --gen_seed=33 --dataset_name=dfMT_PC.json --shot_num=12
-python3 -m classifier --model_name=mistralai/Mistral-7B-Instruct-v0.2 --output_name=mistral_ds2_0-12_33 --gen_seed=33 --dataset_name=dfMTv2-PC.json --shot_num=12
+python3 -m classifier --prompt_style=context --model_name=mistralai/Mistral-7B-Instruct-v0.2 --output_name=mistral_ds1_0-12_context_55 --gen_seed=55 --dataset_name=dfMT_PC.json --shot_num=12
+python3 -m classifier --prompt_style=context --model_name=mistralai/Mistral-7B-Instruct-v0.2 --output_name=mistral_ds2_0-12_context_55 --gen_seed=55 --dataset_name=dfMTv2-PC.json --shot_num=12
 
-python3 -m classifier --model_name=meta-llama/Llama-2-7b-chat-hf --output_name=llama2_ds1_0-12_33 --gen_seed=33 --dataset_name=dfMT_PC.json --shot_num=12
-python3 -m classifier --model_name=meta-llama/Llama-2-7b-chat-hf --output_name=llama2_ds2_0-12_33 --gen_seed=33 --dataset_name=dfMTv2-PC.json --shot_num=12
+python3 -m classifier --prompt_style=context --model_name=meta-llama/Llama-2-7b-chat-hf --output_name=llama2_ds1_0-12_context_55 --gen_seed=55 --dataset_name=dfMT_PC.json --shot_num=12
+python3 -m classifier --prompt_style=context --model_name=meta-llama/Llama-2-7b-chat-hf --output_name=llama2_ds2_0-12_context_55 --gen_seed=55 --dataset_name=dfMTv2-PC.json --shot_num=12
 
-python3 -m classifier --model_name=mistralai/Mixtral-8x7B-Instruct-v0.1 --output_name=mixtral_ds1_0-12_33 --gen_seed=33 --dataset_name=dfMT_PC.json --shot_num=12
-python3 -m classifier --model_name=mistralai/Mixtral-8x7B-Instruct-v0.1 --output_name=mixrtral_ds2_0-12_33 --gen_seed=33 --dataset_name=dfMTv2-PC.json --shot_num=12
+python3 -m classifier --prompt_style=context --model_name=mistralai/Mixtral-8x7B-Instruct-v0.1 --output_name=mixtral_ds1_0-12_context_55 --gen_seed=55 --dataset_name=dfMT_PC.json --shot_num=12
+python3 -m classifier --prompt_style=context --model_name=mistralai/Mixtral-8x7B-Instruct-v0.1 --output_name=mixtral_ds2_0-12_context_55 --gen_seed=55 --dataset_name=dfMTv2-PC.json --shot_num=12
 
-python3 -m classifier --model_name=meta-llama/Meta-Llama-3-8B-Instruct --output_name=llama3_ds1_0-12_33 --gen_seed=33 --dataset_name=dfMT_PC.json --shot_num=12
-python3 -m classifier --model_name=meta-llama/Meta-Llama-3-8B-Instruct --output_name=llama3_ds2_0-12_33 --gen_seed=33 --dataset_name=dfMTv2-PC.json --shot_num=12
+python3 -m classifier --prompt_style=context --model_name=meta-llama/Meta-Llama-3-8B-Instruct --output_name=llama3_ds1_0-12_context_55 --gen_seed=55 --dataset_name=dfMT_PC.json --shot_num=12
+python3 -m classifier --prompt_style=context --model_name=meta-llama/Meta-Llama-3-8B-Instruct --output_name=llama3_ds2_0-12_context_55 --gen_seed=55 --dataset_name=dfMTv2-PC.json --shot_num=12
 
 
 #python3 -m classifier --prompt_style=context --model_name=mistralai/Mistral-7B-Instruct-v0.2 --output_name=mistral_instruct_pe_0-6_context --dataset_name=dfPE_PC.json --shot_num=6
