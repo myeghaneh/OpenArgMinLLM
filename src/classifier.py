@@ -169,7 +169,7 @@ def format_prompt_context(shot_num, query_text,query_context,df_pool,with_sys=Tr
     format the input prompt for llama3 instruct based on the numebr of shots
     
     """
-    system = "You are an expert in linguistics and you are very good at argumentation Mining. Now you are given a sentence and a paragraph containing this sentence as a reference. Your task is to classify the sentence as either a claim or a premise according to the paragraph. Answer with <0> for premise and <1> for claim. There is only one claim in the paragraph."
+    system = "You are an expert in linguistics and you are very good at argumentation Mining. Now you are given a sentence and a paragraph containing this sentence as a reference. Your task is to classify the sentence as either a Claim or a Premise according to the paragraph. Answer with <0> for Premise and <1> for Claim. There is only one Claim in the paragraph."
     if with_sys:
         messages = [
             {"role": "system", "content": system},
@@ -179,9 +179,9 @@ def format_prompt_context(shot_num, query_text,query_context,df_pool,with_sys=Tr
         messages.append({"role": "assistant", "content": "Sure, I can help you with that. Let's start.\n"})
     for i in range(shot_num):
         text, label, context = prepare_demo(df_pool,i)
-        messages.append({"role": "user", "content": f"Please classify the sentence:{text} as either <1> for claim or <0> for premise in the given context: {context}\n"})
+        messages.append({"role": "user", "content": f"Please classify the sentence:{text} as either <1> for Claim or <0> for Premise in the given context: {context}\n"})
         messages.append({"role": "assistant", "content": f"The answer is:<{label}>\n\n"})
-    messages.append({"role": "user", "content": f"Please classify the sentence:{query_text} as either <1> for claim or <0> for premise in the given context: {query_context}\n"})
+    messages.append({"role": "user", "content": f"Please classify the sentence:{query_text} as either <1> for Claim or <0> for Premise in the given context: {query_context}\n"})
     return messages
 
 def format_data(data):
@@ -279,7 +279,6 @@ def classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping
                 do_sample=True,
                 temperature=0.75,
                 top_p=0.9
-                
             )
             response = outputs[0][input_ids.shape[-1]:]
             response = tokenizer.decode(response, skip_special_tokens=True)
