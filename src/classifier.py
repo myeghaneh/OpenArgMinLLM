@@ -46,6 +46,7 @@ class ScriptArguments:
     )
     shot_num: Optional[int] = field(default=int, metadata={"help": "the number of shots. Could be 0-12"})
     prompt_style: Optional[str] = field(default="simple", metadata={"help": "the prompt style. Can be simple or context"})
+    gen_seed: Optional[int] = field(default=42, metadata={"help": "the seed for generation"})
 
 class StoppingCriteriaarg(StoppingCriteria):
 
@@ -168,7 +169,7 @@ def format_prompt_context(shot_num, query_text,query_context,df_pool,with_sys=Tr
     format the input prompt for llama3 instruct based on the numebr of shots
     
     """
-    system = "You are an expert in linguistics and you are very good at argumentation Mining. Now you are given a sentence and a paragraph containing this sentence as a reference. Your task is to classify the sentence as either a claim or a premise according to the paragraph. Answer with <0> for premise and <1> for claim. There is only one claim in the paragraph."
+    system = "You are an expert in linguistics and you are very good at argumentation Mining. Now you are given a sentence and a paragraph containing this sentence as a reference. Your task is to classify the sentence as either a Claim or a Premise according to the paragraph. Answer with <0> for Premise and <1> for Claim. There is only one Claim in the paragraph."
     if with_sys:
         messages = [
             {"role": "system", "content": system},
@@ -178,9 +179,9 @@ def format_prompt_context(shot_num, query_text,query_context,df_pool,with_sys=Tr
         messages.append({"role": "assistant", "content": "Sure, I can help you with that. Let's start.\n"})
     for i in range(shot_num):
         text, label, context = prepare_demo(df_pool,i)
-        messages.append({"role": "user", "content": f"Please classify the sentence:{text} as either <1> for claim or <0> for premise in the given context: {context}\n"})
+        messages.append({"role": "user", "content": f"Please classify the sentence:{text} as either <1> for Claim or <0> for Premise in the given context: {context}\n"})
         messages.append({"role": "assistant", "content": f"The answer is:<{label}>\n\n"})
-    messages.append({"role": "user", "content": f"Please classify the sentence:{query_text} as either <1> for claim or <0> for premise in the given context: {query_context}\n"})
+    messages.append({"role": "user", "content": f"Please classify the sentence:{query_text} as either <1> for Claim or <0> for Premise in the given context: {query_context}\n"})
     return messages
 
 def format_data(data):
@@ -192,7 +193,7 @@ def format_data(data):
         txt+= f"<{i+1}>" + data[i]
     return txt
 
-def classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=True,use_PE=False):
+def classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=True,use_PE=False,gen_seed=42):
     """
     classify the data using the simple prompt
     """
@@ -240,7 +241,7 @@ def classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria
         gts.append(gt)
     return gts, ans
 
-def classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=True, use_PE=False):
+def classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=True, use_PE=False,gen_seed=42):
     """
     classify the data using the context prompt
     """
@@ -277,7 +278,7 @@ def classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping
                 stopping_criteria=stopping_criteria,
                 do_sample=True,
                 temperature=0.75,
-                top_p=0.9,
+                top_p=0.9
             )
             response = outputs[0][input_ids.shape[-1]:]
             response = tokenizer.decode(response, skip_special_tokens=True)
@@ -341,9 +342,9 @@ def main():
         print(f"---------------------running with {shot_num} shots---------------------")
         
         if args.prompt_style == "simple":
-            gts, ans = classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=use_sys,use_PE=use_PE)
+            gts, ans = classify_simple(df, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=use_sys,use_PE=use_PE,gen_seed=args.gen_seed)
         elif args.prompt_style == "context":
-            gts, ans = classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=use_sys,use_PE=use_PE)
+            gts, ans = classify_context(df,df_pool, shot_num, demo_list, model, tokenizer, stopping_criteria, with_sys=use_sys,use_PE=use_PE,gen_seed=args.gen_seed)
         # create a dataframe with the predictions and the ground truth:
         all_labels = {"predictions": ans, "ground_truth": gts}
         res[str(shot_num)] = all_labels
