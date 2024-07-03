@@ -25,6 +25,7 @@ brat-reader = "^0.0.0"
 lxml = "^5.2.1"
 mendelai-brat-parser = "^0.0.11"
 smart-open = "^7.0.4"
+spacy = "^3.7.5"
 
 
 [tool.poetry.group.dev.dependencies]
