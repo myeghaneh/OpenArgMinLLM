@@ -83,10 +83,10 @@ def extract_ans_sa(output):
     else:
         match = re.search(r'\b(Support|Attack|Contrast)\b', output)
         if match:
-            out = matches.group(1)
+            out = match.group(1)
             if out.lower() == "contrast":
                 out = "Attack"
-                return out
+            return out
         else:
             return 'INVALID'
 
@@ -95,7 +95,7 @@ def format_prompt_context(Essay,se1,se2, with_sys=True):
     format the input prompt with the given context and query text
     
     """
-    system = f"You are an expert in linguistics and you are very good at Relation Mining. Here is an essay: {Essay}. Now you are given two sentences in this paragraph. Your task is to classify the relationship between the two sentences as **Support** if Sentence 1 supports Sentence 2; or **Attack** if Sentence 1 does not support Sentence 2. Do not provide reasoning steps. Do not give other answers such as Contrast."
+    system = f"You are an expert in linguistics and you are very good at Relation Mining. Here is an essay: {Essay}. Now you are given two sentences in this paragraph. Your task is to classify the relationship between the two sentences as **Support** if Sentence 1 supports the stance of Sentence 2; or **Attack** if Sentence 1 does not support Sentence 2. Do not provide reasoning steps."
     if with_sys:
         messages = [
             {"role": "system", "content": system},
@@ -166,7 +166,7 @@ def main():
     model = AutoModelForCausalLM.from_pretrained(model_id,
                                                 device_map="auto",
                                                 use_cache=False,
-                                                quantization_config=quantization_config,
+                                                #quantization_config=quantization_config,
                                                 token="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"
                                                 )
     stop_words = ["\n\n", "\n"]
