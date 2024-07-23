@@ -74,21 +74,14 @@ def extract_ans_sa(output):
     use re to find and extract the answe 'Support' or 'Attack' from the model output ('**Support** each other.' If no answer found return 'INVALID')
     
     """
-    matches = re.findall(r'\*\*(.*?)\*\*', output)
-    if matches:
-        out = matches[0]
+    match = re.search(r'\b(Support|Attack|Contrast)\b', output)
+    if match:
+        out = match.group(1)
         if out.lower() == "contrast":
             out = "Attack"
         return out
     else:
-        match = re.search(r'\b(Support|Attack|Contrast)\b', output)
-        if match:
-            out = match.group(1)
-            if out.lower() == "contrast":
-                out = "Attack"
-            return out
-        else:
-            return 'INVALID'
+        return 'INVALID'
 
 def format_prompt_context(Essay,se1,se2, with_sys=True):
     """
@@ -163,12 +156,19 @@ def main():
             )
     
     tokenizer = AutoTokenizer.from_pretrained(model_id,token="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")
-    model = AutoModelForCausalLM.from_pretrained(model_id,
-                                                device_map="auto",
-                                                use_cache=False,
-                                                #quantization_config=quantization_config,
-                                                token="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"
-                                                )
+    if "Mixtral" in model_id:
+        model = AutoModelForCausalLM.from_pretrained(model_id,
+                                                    device_map="auto",
+                                                    use_cache=False,
+                                                    quantization_config=quantization_config,
+                                                    token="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"
+                                                    )
+    else:
+        model = AutoModelForSeq2SeqLM.from_pretrained(model_id,
+                                                    device_map="auto",
+                                                    use_cache=False,
+                                                    token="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"
+                                                    )
     stop_words = ["\n\n", "\n"]
     stop_words_ids = [tokenizer(stop_word, add_special_tokens=False, return_tensors='pt')['input_ids'].squeeze() for stop_word in stop_words]
     stop_words_ids.append(torch.tensor(tokenizer.eos_token_id))
