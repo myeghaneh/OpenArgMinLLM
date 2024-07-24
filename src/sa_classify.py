@@ -156,19 +156,11 @@ def main():
             )
     
     tokenizer = AutoTokenizer.from_pretrained(model_id,token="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")
-    if "Mixtral" in model_id:
-        model = AutoModelForCausalLM.from_pretrained(model_id,
-                                                    device_map="auto",
-                                                    use_cache=False,
-                                                    quantization_config=quantization_config,
-                                                    token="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"
-                                                    )
-    else:
-        model = AutoModelForSeq2SeqLM.from_pretrained(model_id,
-                                                    device_map="auto",
-                                                    use_cache=False,
-                                                    token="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"
-                                                    )
+    model = AutoModelForCausalLM.from_pretrained(model_id,
+                                                device_map="auto",
+                                                use_cache=False,
+                                                token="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"
+                                                )
     stop_words = ["\n\n", "\n"]
     stop_words_ids = [tokenizer(stop_word, add_special_tokens=False, return_tensors='pt')['input_ids'].squeeze() for stop_word in stop_words]
     stop_words_ids.append(torch.tensor(tokenizer.eos_token_id))
