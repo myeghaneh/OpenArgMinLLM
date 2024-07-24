@@ -181,13 +181,13 @@ def main():
     #df = df.reset_index(drop=True)
     res = {}
 
-    for shot_num in shot_numbers:
-        print(f"---------------------running with {shot_num} shots---------------------")
+    
+        #print(f"---------------------running with {shot_num} shots---------------------")
         
-        gts, ans = classify_simple(df, model, tokenizer, stopping_criteria, use_sys=use_sys)
-        # create a dataframe with the predictions and the ground truth:
-        all_labels = {"predictions": ans, "ground_truth": gts}
-        res[str(shot_num)] = all_labels
+    gts, ans = classify_simple(df, model, tokenizer, stopping_criteria, use_sys=use_sys)
+    # create a dataframe with the predictions and the ground truth:
+    all_labels = {"predictions": ans, "ground_truth": gts}
+    res["0"] = all_labels
 
     # saving results
     #df_labels.to_csv(os.path.join(root_dir,f'results/{args.output_name}.csv'), index=False)
