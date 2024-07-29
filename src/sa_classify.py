@@ -71,13 +71,18 @@ class StoppingCriteriaarg(StoppingCriteria):
     
 def extract_ans_sa(output):
     """
-    use re to find and extract the answe 'Support' or 'Attack' from the model output ('**Support** each other.' If no answer found return 'INVALID')
+    use re to find and extract the answe 'Support' or 'Attack' from the model output. If no answer found return 'INVALID')
     
     """
-    match = re.search(r'\b(Support|Attack|Contrast)\b', output)
+    output = output.lower()
+    match = re.search(r'\b(support|attack|contrast)\b', output)
     if match:
         out = match.group(1)
-        if out.lower() == "contrast":
+        if out == "contrast":
+            out = "Attack"
+        elif out == "support":
+            out = "Support"
+        else:
             out = "Attack"
         return out
     else:
@@ -88,7 +93,7 @@ def format_prompt_context(Essay,se1,se2, with_sys=True):
     format the input prompt with the given context and query text
     
     """
-    system = f"You are an expert in linguistics and you are very good at Relation Mining. Here is an essay: {Essay}. Now you are given two sentences in this paragraph. Your task is to classify the relationship between the two sentences as **Support** if Sentence 1 supports the stance of Sentence 2; or **Attack** if Sentence 1 does not support Sentence 2. Do not provide reasoning steps."
+    system = f"You are an expert in linguistics and you are very good at Relation Mining. Here is an essay: {Essay}. Now you are given two sentences in this paragraph. Your task is to classify the relationship between the two sentences as 'Support' if Sentence 1 supports the stance of Sentence 2; or 'Attack' if Sentence 1 does not support Sentence 2. Do not provide reasoning steps."
     if with_sys:
         messages = [
             {"role": "system", "content": system},
@@ -124,7 +129,7 @@ def classify_simple(df, model, tokenizer, stopping_criteria, use_sys=True):
 
             outputs = model.generate(
                 input_ids,
-                max_new_tokens=256,
+                max_new_tokens=100,
                 stopping_criteria=stopping_criteria,
                 do_sample=True,
                 temperature=0.75,
@@ -137,7 +142,7 @@ def classify_simple(df, model, tokenizer, stopping_criteria, use_sys=True):
             answer = extract_ans_sa(response)
             gts.append(ground_truth)
             ans.append(answer)
-            print(f"Ground Truth: {ground_truth}, Prediction: {answer}")
+            print(f"Ground Truth: {ground_truth}, Prediction: {answer} from {response}")
     return gts, ans
 
 
