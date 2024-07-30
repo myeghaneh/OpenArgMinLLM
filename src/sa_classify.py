@@ -28,9 +28,14 @@ from transformers import logging as transformers_logging
 logging.getLogger("transformers").setLevel(logging.ERROR)
 transformers_logging.set_verbosity_error()
 
+
 login(token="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")
 work_dir = os.getcwd()
 root_dir = os.path.dirname(work_dir)
+with open(os.path.join(root_dir,'data/prompt_sa.yaml'), 'r') as file:
+    Prompt = yaml.safe_load(file)
+
+demo_list = [Prompt["p1"], Prompt["p2"], Prompt["p3"], Prompt["p4"], Prompt["p5"], Prompt["p6"], Prompt["p7"], Prompt["p8"]]
 
 # Set seeds for reproducibility
 def set_random_seed(seed: int):
@@ -88,12 +93,12 @@ def extract_ans_sa(output):
     else:
         return 'INVALID'
 
-def format_prompt_context(Essay,se1,se2, with_sys=True):
+def format_prompt_context(Essay, se1, se2, shot_numbers, prompt_list = demo_list, with_sys=True):
     """
     format the input prompt with the given context and query text
     
     """
-    system = f"You are an expert in linguistics and you are very good at Relation Mining. Here is an essay: {Essay}. Now you are given two sentences in this paragraph. Your task is to classify the relationship between the two sentences as 'Support' if Sentence 1 supports the stance of Sentence 2; or 'Attack' if Sentence 1 does not support Sentence 2. Do not provide reasoning steps."
+    system = f"You are an expert in linguistics and you are very good at Relation Mining.  Now you are given two sentences in an essay. Your task is to classify the relationship between the two sentences as 'Support' if Sentence 1 supports the stance of Sentence 2; or 'Attack' if Sentence 1 does not support Sentence 2. Do not provide reasoning steps."
     if with_sys:
         messages = [
             {"role": "system", "content": system},
@@ -102,12 +107,16 @@ def format_prompt_context(Essay,se1,se2, with_sys=True):
         messages = [{"role": "user", "content": system}]
         messages.append({"role": "assistant", "content": "Sure, I can help you with that. Let's start.\n"})
     
-    messages.append({"role": "user", "content": f"Sentence 1:{se1}. Sentence 2:{se2}."})
+    for i in range(shot_numbers):
+        messages.append({"role": "user", "content": f"{prompt_list[i]["demo"]}"})
+        messages.append({"role": "assistant", "content": f"{prompt_list[i]['answer']}"})
+    
+    messages.append({"role": "user", "content": f"Consider the Essay:{Essay}. Sentence 1:{se1}. Sentence 2:{se2}."})
     messages.append({"role": "assistant", "content": f"The relationship between Sentence 1 and Sentence 2 is:"})
     return messages
 
 
-def classify_simple(df, model, tokenizer, stopping_criteria, use_sys=True):
+def classify_simple(df, model, tokenizer, stopping_criteria, shot_number, use_sys=True):
     """
     classify the relationship between two sentences using the model with simple prompt style
     
@@ -120,7 +129,7 @@ def classify_simple(df, model, tokenizer, stopping_criteria, use_sys=True):
             se1 = df.EDU[i][df.Relations[i][j][0]]
             se2 = df.EDU[i][df.Relations[i][j][1]]
             ground_truth = df.Relations[i][j][2]
-            message = format_prompt_context(Essay,se1,se2, with_sys=use_sys)
+            message = format_prompt_context(Essay,se1,se2, shot_numbers=shot_number, with_sys=use_sys)
             input_ids = tokenizer.apply_chat_template(
                 message,
                 add_generation_prompt=True,
@@ -186,13 +195,13 @@ def main():
     #df = df.reset_index(drop=True)
     res = {}
 
-    
-        #print(f"---------------------running with {shot_num} shots---------------------")
+    for shot in shot_numbers:
+        print(f"---------------------running with {shot} shots---------------------")
         
-    gts, ans = classify_simple(df, model, tokenizer, stopping_criteria, use_sys=use_sys)
-    # create a dataframe with the predictions and the ground truth:
-    all_labels = {"predictions": ans, "ground_truth": gts}
-    res["0"] = all_labels
+        gts, ans = classify_simple(df, model, tokenizer, stopping_criteria, shot, use_sys=use_sys)
+        # create a dataframe with the predictions and the ground truth:
+        all_labels = {"predictions": ans, "ground_truth": gts}
+        res[str(shot)] = all_labels
 
     # saving results
     #df_labels.to_csv(os.path.join(root_dir,f'results/{args.output_name}.csv'), index=False)
