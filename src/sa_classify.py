@@ -108,7 +108,7 @@ def format_prompt_context(Essay, se1, se2, shot_numbers, prompt_list = demo_list
         messages.append({"role": "assistant", "content": "Sure, I can help you with that. Let's start.\n"})
     
     for i in range(shot_numbers):
-        messages.append({"role": "user", "content": f"{prompt_list[i]["demo"]}"})
+        messages.append({"role": "user", "content": f"{prompt_list[i]['demo']}"})
         messages.append({"role": "assistant", "content": f"{prompt_list[i]['answer']}"})
     
     messages.append({"role": "user", "content": f"Consider the Essay:{Essay}. Sentence 1:{se1}. Sentence 2:{se2}."})
@@ -173,6 +173,7 @@ def main():
     model = AutoModelForCausalLM.from_pretrained(model_id,
                                                 device_map="auto",
                                                 use_cache=False,
+                                                quantization_config=quantization_config,
                                                 token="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"
                                                 )
     stop_words = ["\n\n", "\n"]
