@@ -23,7 +23,7 @@ from dataclasses import dataclass, field
 from huggingface_hub import login
 import logging
 from transformers import logging as transformers_logging
-
+from tqdm import tqdm
 
 logging.getLogger("transformers").setLevel(logging.ERROR)
 transformers_logging.set_verbosity_error()
@@ -98,7 +98,7 @@ def format_prompt_context(Essay, se1, se2, shot_numbers, prompt_list = demo_list
     format the input prompt with the given context and query text
     
     """
-    system = f"You are an expert in linguistics and you are very good at Relation Mining.  Now you are given two sentences in an essay. Your task is to classify the relationship between the two sentences as 'Support' if Sentence 1 supports the stance of Sentence 2; or 'Attack' if Sentence 1 does not support Sentence 2. Do not provide reasoning steps."
+    system = f"You are an expert in linguistics and you are very good at Relation Mining.  Now you are given two sentences in an essay. Your task is to classify the relationship between the two sentences as 'Support' if Sentence 1 supports the stance of Sentence 2; or 'Attack' if Sentence 1 does not support Sentence 2. Provide only one word. DO NOT give explanation."
     if with_sys:
         messages = [
             {"role": "system", "content": system},
@@ -123,7 +123,7 @@ def classify_simple(df, model, tokenizer, stopping_criteria, shot_number, use_sy
     """
     gts = []
     ans = []
-    for i in range(len(df)):
+    for i in tqdm(range(len(df))):
         Essay = df.loc[i, 'Essay']
         for j in range(len(df.loc[i,"Relations"])):
             se1 = df.EDU[i][df.Relations[i][j][0]]
@@ -138,7 +138,7 @@ def classify_simple(df, model, tokenizer, stopping_criteria, shot_number, use_sy
 
             outputs = model.generate(
                 input_ids,
-                max_new_tokens=100,
+                max_new_tokens=50,
                 stopping_criteria=stopping_criteria,
                 do_sample=True,
                 temperature=0.75,
