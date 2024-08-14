@@ -40,10 +40,10 @@ demo_list = [Prompt["p1"], Prompt["p2"], Prompt["p3"], Prompt["p4"], Prompt["p5"
 # Set seeds for reproducibility
 def set_random_seed(seed: int):
     random.seed(seed)
-    np.random.seed(seed)
-    torch.manual_seed(seed)
-    if torch.cuda.is_available():
-        torch.cuda.manual_seed_all(seed)
+    #np.random.seed(seed)
+    #torch.manual_seed(seed)
+    #if torch.cuda.is_available():
+    #    torch.cuda.manual_seed_all(seed)
     set_seed(seed)  # Setting the seed for the transformers library
 
 @dataclass
