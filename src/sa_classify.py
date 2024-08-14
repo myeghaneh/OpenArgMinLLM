@@ -37,6 +37,18 @@ with open(os.path.join(root_dir,'data/prompt_sa.yaml'), 'r') as file:
 
 demo_list = [Prompt["p1"], Prompt["p2"], Prompt["p3"], Prompt["p4"], Prompt["p5"], Prompt["p6"], Prompt["p7"], Prompt["p8"]]
 
+def map_relation(item_list):            #find from ap
+    for item in item_list:
+        number = re.findall(r'\d+', item[0])
+        item[0] = int(number[0])
+        number = re.findall(r'\d+', item[1])
+        item[1] = int(number[0])
+        if (item[2] == "sup" or item[2] == "add"):
+            item[2] = "Support"
+        if (item[2] == "und" or item[2] == "reb"):
+            item[2] = "Attack"
+    return(item_list)
+
 # Set seeds for reproducibility
 def set_random_seed(seed: int):
     random.seed(seed)
@@ -194,6 +206,9 @@ def main():
     #df_pool = df[:12]
     #df = df[12:]
     #df = df.reset_index(drop=True)
+    if "MT" in args.dataset_name:
+        df["Relations"]=df["Relations"].apply(map_relation)
+
     res = {}
 
     for shot in shot_numbers:
