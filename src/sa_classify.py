@@ -49,6 +49,13 @@ def map_relation(item_list):            #find from ap
             item[2] = "Attack"
     return(item_list)
 
+def map_essay(item_list):
+    essay = ""
+
+    for item in item_list:
+        essay += (item + " ")
+    return(essay)
+
 # Set seeds for reproducibility
 def set_random_seed(seed: int):
     random.seed(seed)
@@ -208,6 +215,7 @@ def main():
     #df = df.reset_index(drop=True)
     if "MT" in args.dataset_name:
         df["Relations"]=df["Relations"].apply(map_relation)
+        df["Essay"]=df["EDU"].apply(map_essay)
 
     res = {}
 
