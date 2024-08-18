@@ -40,9 +40,9 @@ demo_list = [Prompt["p1"], Prompt["p2"], Prompt["p3"], Prompt["p4"], Prompt["p5"
 def map_relation(item_list):            #find from ap
     for item in item_list:
         number = re.findall(r'\d+', item[0])
-        item[0] = int(number[0])
+        item[0] = int(number[0]) -1
         number = re.findall(r'\d+', item[1])
-        item[1] = int(number[0])
+        item[1] = int(number[0]) -1
         if (item[2] == "sup" or item[2] == "add"):
             item[2] = "Support"
         if (item[2] == "und" or item[2] == "reb"):
