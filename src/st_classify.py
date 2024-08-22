@@ -35,7 +35,7 @@ root_dir = os.path.dirname(work_dir)
 with open(os.path.join(root_dir,'data/prompt_st.yaml'), 'r') as file:
     Prompt = yaml.safe_load(file)
 
-demo_list = [Prompt["p1"], Prompt["p2"], Prompt["p3"], Prompt["p4"], Prompt["p5"], Prompt["p6"], Prompt["p7"], Prompt["p8"]]
+demo_list = [Prompt["p1"], Prompt["p2"], Prompt["p3"], Prompt["p4"], Prompt["p5"], Prompt["p6"]]
 
 
 # Set seeds for reproducibility
@@ -109,6 +109,7 @@ def extract_ans_st(output):
     
     """
     output = output.lower()
+    output = output.replace("\\", "")
     match = re.search(r'\b(policy|real_example|common_ground|value|statistics|other|testimony|hypothetical_instance|fact)\b', output)
     if match:
         out = match.group(1)
@@ -124,7 +125,7 @@ def format_prompt(query, shot_num, demo_list = demo_list,with_sys=True):
     #NOTE: Mistral family models do not support system prompts, so we have a workaround for that by adding a round of conversation in the beginning.
     """
     
-    system = "You are an expert in linguistics and you are very good at argumentation mining. Your task is to classify a sentence as one of the following: 'policy', 'real_example', 'common_ground', 'value', 'statistics', 'other', 'testimony', 'hypothetical_instance', 'fact'. Provide only one word. DO NOT give explanation."
+    system = "You are an expert in linguistics and you are very good at argumentation mining. Your task is to classify a sentence as one of the following: 'policy', 'real_example', 'common_ground', 'value', 'statistics', 'other', 'testimony', 'hypothetical_instance', 'fact'. Provide only one class. DO NOT give explanation."
     if with_sys:
         messages = [
             {"role": "system", "content": system},
@@ -136,15 +137,15 @@ def format_prompt(query, shot_num, demo_list = demo_list,with_sys=True):
         messages.append({"role": "user", "content": f"Sentence:{demo_list[i]['sentence']}"})
         messages.append({"role": "assistant", "content": f"The answer is:{demo_list[i]['label']}\n\n"})
     messages.append({"role": "user", "content": f"Sentence:{query}"})
-    #messages.append({"role": "assistant", "content": f"The answer is:"})
+    messages.append({"role": "assistant", "content": f"The answer is:"})
     return messages
 
-def format_prompt_context(essay, query, shot_numbers, prompt_list = demo_list, with_sys=True):
+def format_prompt_context(essay, query, shot_num, prompt_list = demo_list, with_sys=True):
     """
     format the input prompt with the given context and query text
     
     """
-    system = "You are an expert in linguistics and you are very good at argumentation mining. Your task is to classify a sentence as one of the following: 'policy', 'real_example', 'common_ground', 'value', 'statistics', 'other', 'testimony', 'hypothetical_instance', 'fact'. Provide only one word. DO NOT give explanation."
+    system = "You are an expert in linguistics and you are very good at argumentation mining. Your task is to classify a sentence as one of the following: 'policy', 'real_example', 'common_ground', 'value', 'statistics', 'other', 'testimony', 'hypothetical_instance', 'fact'. Provide only one class. DO NOT give explanation."
     if with_sys:
         messages = [
             {"role": "system", "content": system},
@@ -153,10 +154,10 @@ def format_prompt_context(essay, query, shot_numbers, prompt_list = demo_list, w
         messages = [{"role": "user", "content": system}]
         messages.append({"role": "assistant", "content": "Sure, I can help you with that. Let's start.\n"})
     
-    for i in range(shot_numbers):
+    for i in range(shot_num):
         messages.append({"role": "user", "content": f"Consider the Essay containing the Sentence: {prompt_list[i]['essay']}"})
-        messages.append({"role": "assistant", "content": f"Sentence: {prompt_list[i]['sentence']} "})
-        messages.append({"role": "assistant", "content": f"The answer is: {prompt_list[i]['label']}\n\n"})
+        messages.append({"role": "assistant", "content": f"Sentence: {prompt_list[i]['sentence']} The answer is: {prompt_list[i]['label']}\n\n"})
+        #messages.append({"role": "assistant", "content": f"The answer is: {prompt_list[i]['label']}\n\n"})
     
     messages.append({"role": "user", "content": f"Consider the Essay containing the Sentence:{essay}. Sentence:{query} "})
     messages.append({"role": "assistant", "content": f"The answer is:"})
@@ -283,7 +284,7 @@ def main():
 
     res = {}
 
-    for shot in shot_numbers:
+    for shot in [6]:
         print(f"---------------------running with {shot} shots---------------------")
         if args.prompt_style == "context":
             gts, ans = classify_context(df, model, tokenizer, stopping_criteria, shot, use_sys=use_sys)

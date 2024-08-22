@@ -219,7 +219,7 @@ def main():
 
     res = {}
 
-    for shot in shot_numbers:
+    for shot in [1,2]:
         print(f"---------------------running with {shot} shots---------------------")
         
         gts, ans = classify_simple(df, model, tokenizer, stopping_criteria, shot, use_sys=use_sys)
