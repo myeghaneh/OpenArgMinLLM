@@ -284,7 +284,7 @@ def main():
 
     res = {}
 
-    for shot in [6]:
+    for shot in shot_numbers:
         print(f"---------------------running with {shot} shots---------------------")
         if args.prompt_style == "context":
             gts, ans = classify_context(df, model, tokenizer, stopping_criteria, shot, use_sys=use_sys)
