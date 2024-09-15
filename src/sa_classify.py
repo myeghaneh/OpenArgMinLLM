@@ -117,6 +117,8 @@ def format_prompt_context(Essay, se1, se2, shot_numbers, prompt_list = demo_list
     format the input prompt with the given context and query text
     
     """
+    random.shuffle(prompt_list)
+    
     system = f"You are an expert in linguistics and you are very good at Relation Mining.  Now you are given two sentences in an essay. Your task is to classify the relationship between the two sentences as 'Support' if Sentence 1 supports the stance of Sentence 2; or 'Attack' if Sentence 1 does not support Sentence 2. Provide only one word. DO NOT give explanation."
     if with_sys:
         messages = [
@@ -139,6 +141,9 @@ def format_prompt_simple(Essay, se1, se2, shot_numbers, prompt_list = demo_list,
     format the input prompt with the given context and query text
     
     """
+    # shuffle the prompt list:
+    random.shuffle(prompt_list)
+
     system = f"You are an expert in linguistics and you are very good at Relation Mining.  Now you are given two sentences in an essay. Your task is to classify the relationship between the two sentences as 'Support' if Sentence 1 supports the stance of Sentence 2; or 'Attack' if Sentence 1 does not support Sentence 2. Provide only one word. DO NOT give explanation."
     if with_sys:
         messages = [
