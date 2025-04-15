@@ -37,6 +37,25 @@ with open(os.path.join(root_dir,'data/prompt_sa.yaml'), 'r') as file:
 
 demo_list = [Prompt["p1"], Prompt["p2"], Prompt["p3"], Prompt["p4"], Prompt["p5"], Prompt["p6"], Prompt["p7"], Prompt["p8"]]
 
+def map_relation(item_list):            #find from ap
+    for item in item_list:
+        number = re.findall(r'\d+', item[0])
+        item[0] = int(number[0]) -1
+        number = re.findall(r'\d+', item[1])
+        item[1] = int(number[0]) -1
+        if (item[2] == "sup" or item[2] == "add"):
+            item[2] = "Support"
+        if (item[2] == "und" or item[2] == "reb"):
+            item[2] = "Attack"
+    return(item_list)
+
+def map_essay(item_list):
+    essay = ""
+
+    for item in item_list:
+        essay += (item + " ")
+    return(essay)
+
 # Set seeds for reproducibility
 def set_random_seed(seed: int):
     random.seed(seed)
@@ -98,6 +117,8 @@ def format_prompt_context(Essay, se1, se2, shot_numbers, prompt_list = demo_list
     format the input prompt with the given context and query text
     
     """
+    random.shuffle(prompt_list)
+    
     system = f"You are an expert in linguistics and you are very good at Relation Mining.  Now you are given two sentences in an essay. Your task is to classify the relationship between the two sentences as 'Support' if Sentence 1 supports the stance of Sentence 2; or 'Attack' if Sentence 1 does not support Sentence 2. Provide only one word. DO NOT give explanation."
     if with_sys:
         messages = [
@@ -115,8 +136,34 @@ def format_prompt_context(Essay, se1, se2, shot_numbers, prompt_list = demo_list
     messages.append({"role": "assistant", "content": f"The relationship between Sentence 1 and Sentence 2 is:"})
     return messages
 
+def format_prompt_simple(Essay, se1, se2, shot_numbers, prompt_list = demo_list, with_sys=True):
+    """
+    format the input prompt with the given context and query text
+    
+    """
+    # shuffle the prompt list:
+    random.shuffle(prompt_list)
 
-def classify_simple(df, model, tokenizer, stopping_criteria, shot_number, use_sys=True):
+    system = f"You are an expert in linguistics and you are very good at Relation Mining.  Now you are given two sentences in an essay. Your task is to classify the relationship between the two sentences as 'Support' if Sentence 1 supports the stance of Sentence 2; or 'Attack' if Sentence 1 does not support Sentence 2. Provide only one word. DO NOT give explanation."
+    if with_sys:
+        messages = [
+            {"role": "system", "content": system},
+        ]
+    else:
+        messages = [{"role": "user", "content": system}]
+        messages.append({"role": "assistant", "content": "Sure, I can help you with that. Let's start.\n"})
+    
+    for i in range(shot_numbers):
+        messages.append({"role": "user", "content": f"{prompt_list[i]['demo']}"})
+        messages.append({"role": "assistant", "content": f"{prompt_list[i]['answer']}"})
+    
+    messages.append({"role": "user", "content": f"Sentence 1:{se1}. Sentence 2:{se2}."})
+    messages.append({"role": "assistant", "content": f"The relationship between Sentence 1 and Sentence 2 is:"})
+    return messages
+
+
+
+def classify_context(df, model, tokenizer, stopping_criteria, shot_number, use_sys=True):
     """
     classify the relationship between two sentences using the model with simple prompt style
     
@@ -153,6 +200,45 @@ def classify_simple(df, model, tokenizer, stopping_criteria, shot_number, use_sy
             ans.append(answer)
             print(f"Ground Truth: {ground_truth}, Prediction: {answer} from {response}")
     return gts, ans
+
+def classify_simple(df, model, tokenizer, stopping_criteria, shot_number, use_sys=True):
+    """
+    classify the relationship between two sentences using the model with simple prompt style
+    
+    """
+    gts = []
+    ans = []
+    for i in tqdm(range(len(df))):
+        Essay = df.loc[i, 'Essay']
+        for j in range(len(df.loc[i,"Relations"])):
+            se1 = df.EDU[i][df.Relations[i][j][0]]
+            se2 = df.EDU[i][df.Relations[i][j][1]]
+            ground_truth = df.Relations[i][j][2]
+            message = format_prompt_simple(Essay,se1,se2, shot_numbers=shot_number, with_sys=use_sys)
+            input_ids = tokenizer.apply_chat_template(
+                message,
+                add_generation_prompt=True,
+                return_tensors="pt"
+            ).to(model.device)
+
+            outputs = model.generate(
+                input_ids,
+                max_new_tokens=50,
+                stopping_criteria=stopping_criteria,
+                do_sample=True,
+                temperature=0.75,
+                top_p=0.9,
+                pad_token_id=tokenizer.eos_token_id
+            )
+
+            response = outputs[0][input_ids.shape[-1]:]
+            response = tokenizer.decode(response, skip_special_tokens=True)
+            answer = extract_ans_sa(response)
+            gts.append(ground_truth)
+            ans.append(answer)
+            print(f"Ground Truth: {ground_truth}, Prediction: {answer} from {response}")
+    return gts, ans
+
 
 
 def main():
@@ -194,12 +280,18 @@ def main():
     #df_pool = df[:12]
     #df = df[12:]
     #df = df.reset_index(drop=True)
+    if "MT" in args.dataset_name:
+        df["Relations"]=df["Relations"].apply(map_relation)
+        df["Essay"]=df["EDU"].apply(map_essay)
+
     res = {}
 
     for shot in shot_numbers:
         print(f"---------------------running with {shot} shots---------------------")
-        
-        gts, ans = classify_simple(df, model, tokenizer, stopping_criteria, shot, use_sys=use_sys)
+        if args.prompt_style == "context":
+            gts, ans = classify_context(df, model, tokenizer, stopping_criteria, shot, use_sys=use_sys)
+        else:
+            gts, ans = classify_simple(df, model, tokenizer, stopping_criteria, shot, use_sys=use_sys)
         # create a dataframe with the predictions and the ground truth:
         all_labels = {"predictions": ans, "ground_truth": gts}
         res[str(shot)] = all_labels
