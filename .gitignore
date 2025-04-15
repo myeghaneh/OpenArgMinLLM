@@ -8,3 +8,6 @@ src/__pycache__/
 *.env
 slurm_output/
 
+results/
+res/
+
