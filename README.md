@@ -1,27 +1,30 @@
-# OpenArgMinLLM
-Here is the code, pre-processed data and intermediate results of research with this title:
+**# OpenArgMinLLM
+Here is the code, pre-processed data of the project:
 
-"GIVE ME AN ARGUMENT!
-Analyzing the Reasoning Ability of Large
-Language Models in Argumentation Mining"
+**Assessing Open-Weight Large Language Models on Argumentation Mining Subtasks**
 
-on usage of open source foundational models to solve Argumetation Mining subtasks.
-### DONE
+## Abstract
+We explore the capability of four open-weight large language models (LLMs) in argumenta- tion mining (AM). We conduct experiments on three different corpora; persuasive essays (PE), argumentative microtexts (AMT) Part 1 and Part 2, based on two argumentation mining subtasks: (i) argument component type classi- fication (ACTC), and (ii) argumentative rela- tion classification (ARC). This work aims to assess the argumentation capability of open- weight LLMs, including Mistral 7B, Mixtral 8x7B, LLaMA2 7B and LLaMA3 8B in both, zero-shot and few-shot scenarios. Our results demonstrate that open-weight LLMs can effec- tively tackle argumentation mining subtasks, with context-aware prompting improving re- lation classification performance, though the models’ effectiveness varies across different argumentation patterns and corpus types, sug- gesting potential for specialized adaptation in future argumentation systems. Our analysis advances the assessment of computational ar- gumentation capabilities in open-weight LLMs and provides a foundation for future research.
 
-- Data pre-procssing to get ADU
-- Context aware prompt has been written
-- The zeroshot results on  Llama 2, mistral, Mixtral, Phi has been done!
-- The fewshots results (0-2-4-8-10-12) on Llama 2, mistral has been done!
-- Eval code is there
 
-### TODO
+## Usage
 
-Should: 
-- Get the results of Mixtral (0,2,4,8,10,12 shots)
-- - Get the results of another open LLms with good argumentation asspects (0,2,4,8,10,12 shots)
-- Add more corpra (Part 2 Microtext, Persuasive EssayPE,...)
-- Have another prompt (e.g solve the whole task, on all pragraphs, first function, add lingu hints to prompt, e.g. change input format like BIO, AMR and so on)
+- Clone the repository
 
-Good to have:
-- Solve other subtask of AM (attack, support...)
-- Error analysis
+- Create conda environment from the provided environment.yml:
+```bash
+conda env create -f environment.yml
+```
+
+- Activate the environment:
+```bash
+conda activate openarg
+```
+
+- Run classification:
+
+```bash
+python3 -m classifier --prompt_style=simple --model_name=mistralai/Mistral-7B-Instruct-v0.2 --output_name=mistral_pe_0-8_33 --gen_seed=33 --dataset_name=dfPE_PC.json --shot_num=6 # run ACTC task using PE dataset with 0-6 demonstrations
+python3 -m st_classify --prompt_style=context --model_name=mistralai/Mistral-7B-Instruct-v0.2 --output_name=mistral_pe_st_6shot_context_42 --gen_seed=42 --dataset_name=dfPE_PC_SA_ST.json --shot_num=6 # run ARC task using PE dataset with 0-6 demonstrations
+
+```
