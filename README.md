@@ -1,4 +1,4 @@
-**# OpenArgMinLLM
+# OpenArgMinLLM
 Here is the code, pre-processed data of the project:
 
 **Assessing Open-Weight Large Language Models on Argumentation Mining Subtasks**
